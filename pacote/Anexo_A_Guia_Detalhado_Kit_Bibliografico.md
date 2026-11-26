@@ -150,7 +150,7 @@ python3 fundir_json.py dados_r2.json novos_r3.json -o dados.json --sem-nao-confi
 py -3 fundir_json.py dados_r2.json novos_r3.json -o dados.json --sem-nao-confirmados
 ```
 
-O script mantém o bloco `meta` do primeiro arquivo, acrescenta as referências dos demais e descarta as que tenham o mesmo texto em `md` (ignorando itálicos, espaços extras e maiúsculas). Com `--sem-nao-confirmados`, deixa de fora os itens marcados `NÃO CONFIRMADO`; sem essa opção, apenas os conta. Ele não sobrescreve os arquivos de entrada.
+O script mantém o bloco `meta` do primeiro arquivo, acrescenta as referências dos demais e descarta as que tenham o mesmo texto em `md` (ignorando itálicos, espaços extras e maiúsculas). Com `--sem-nao-confirmados`, deixa de fora os itens marcados `NÃO CONFIRMADO`; sem essa opção, apenas os conta. Ele não altera os arquivos de entrada e não substitui um `dados.json` que já exista: escolha outro nome ou acrescente `--substituir`.
 
 A mesma obra com grafia diferente continua duplicada: revise na aba Resultados totais, onde a ordenação por autor e ano põe as duplicatas lado a lado. Também dá para pedir a fusão a uma IA, com a instrução de distinguir original, tradução e reedição.
 

@@ -129,7 +129,7 @@ Opcionalmente, faça três rodadas: **levantamento**, **verificação independen
 python3 fundir_json.py dados_r2.json novos_r3.json -o dados.json --sem-nao-confirmados
 ```
 
-Revise manualmente títulos com grafias distintas, traduções, reimpressões e edições. Concordância entre duas IAs não substitui a conferência documental. Os prompts de cada rodada estão no **Anexo A**, seção A.6.
+Se `dados.json` já existir, o script não o substitui: escolha outro nome ou acrescente `--substituir`. Revise manualmente títulos com grafias distintas, traduções, reimpressões e edições. Concordância entre duas IAs não substitui a conferência documental. Os prompts de cada rodada estão no **Anexo A**, seção A.6.
 
 ## 1.7. Esquema de dados e solução de problemas
 

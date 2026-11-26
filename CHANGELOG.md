@@ -1,5 +1,11 @@
 # Registro de mudanças
 
+## Correções do kit e das ferramentas (26/11/2026)
+
+- `fundir_json.py`: não substitui mais um arquivo de saída que já exista; para isso, acrescente `--substituir` (o mesmo comportamento do `--esquema` do `gerar_bibliografia.py`). Antes, um `dados.json` corrigido à mão podia ser apagado sem aviso.
+- `tools/verificar_pacote.py`: `--help` mostra a ajuda; antes, a opção era ignorada e a verificação rodava, regravando a auditoria.
+- O verificador passou a testar que a fusão não substitui uma saída existente.
+
 ## Licenças (26/11/2026)
 
 - Textos e documentos sob CC BY 4.0; código do kit e de `tools/` sob MIT (`LICENSE.md` e `LICENSES/`).

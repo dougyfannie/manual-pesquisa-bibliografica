@@ -7,10 +7,13 @@ Mantém o bloco "meta" do primeiro arquivo, acrescenta as referências dos demai
 e descarta repetições cujo campo "md" seja igual depois de ignorar itálicos,
 espaços extras e maiúsculas/minúsculas. A mesma obra escrita de formas
 diferentes continua duplicada: revise-a na aba Resultados totais do HTML.
+Não altera os arquivos de entrada e não substitui um arquivo de saída que já
+exista, a menos que se acrescente --substituir.
 
 Uso (no Windows, troque "python3" por "py -3"):
     python3 fundir_json.py dados_r2.json novos_r3.json -o dados.json
     python3 fundir_json.py dados_r2.json novos_r3.json -o dados.json --sem-nao-confirmados
+    python3 fundir_json.py dados_r2.json novos_r3.json -o dados.json --substituir
 """
 
 import argparse, json, pathlib, re, sys
@@ -45,11 +48,16 @@ def main():
     ap.add_argument("-o", "--saida", required=True, help="arquivo JSON resultante (ex.: dados.json)")
     ap.add_argument("--sem-nao-confirmados", action="store_true",
                     help='deixa de fora as referências com "NÃO CONFIRMADO" em note')
+    ap.add_argument("--substituir", action="store_true",
+                    help="permite substituir o arquivo de saída, se ele já existir")
     args = ap.parse_args()
 
     saida = pathlib.Path(args.saida)
     if any(saida.resolve() == pathlib.Path(e).resolve() for e in args.entradas):
         sys.exit("ERRO: o arquivo de saída não pode ser um dos arquivos de entrada.")
+    if saida.exists() and not args.substituir:
+        sys.exit(f"ERRO: '{saida}' já existe e não foi alterado. "
+                 "Escolha outro nome ou acrescente --substituir.")
 
     base = ler(args.entradas[0])
     resultado = {"meta": base.get("meta", {}), "referencias": []}

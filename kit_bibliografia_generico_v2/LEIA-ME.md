@@ -99,6 +99,8 @@ Para revisar o levantamento com outras IAs e juntar os resultados:
 python3 fundir_json.py dados_r2.json novos_r3.json -o dados.json --sem-nao-confirmados
 ```
 
+Se `dados.json` já existir, o script não o substitui: escolha outro nome ou acrescente `--substituir`.
+
 O procedimento completo das rodadas de revisão está no **Anexo A** do manual.
 
 ## 5. Arquivos produzidos

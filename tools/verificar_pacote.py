@@ -13,6 +13,7 @@ de ambiente PADROES_PRIVADOS, separados por "|".
 Uso:  python3 tools/verificar_pacote.py
 """
 
+import argparse
 import html
 import json
 import os
@@ -265,9 +266,21 @@ def testar_kit():
                             "-o", "fusao.json"], cwd=pasta, capture_output=True, text=True)
         if r.returncode or len(json.loads((pasta / "fusao.json").read_text())["referencias"]) != 3:
             erro(f"kit: fundir_json.py não deduplicou o exemplo: {r.stdout or r.stderr}")
+        antes = (pasta / "fusao.json").read_bytes()
+        r = subprocess.run([sys.executable, "-I", "fundir_json.py", "exemplo-dados.json",
+                            "-o", "fusao.json"], cwd=pasta, capture_output=True, text=True)
+        if r.returncode == 0 or (pasta / "fusao.json").read_bytes() != antes:
+            erro("kit: fundir_json.py substituiu um arquivo de saída existente sem --substituir")
 
 
 def main():
+    argparse.ArgumentParser(
+        prog="verificar_pacote.py",
+        description=__doc__.split("\n\n")[0],
+        epilog=("Grava pacote/" + C.NOME_AUDITORIA + " e termina com código 1 se houver erro. "
+                "Padrões privados: tools/padroes_privados.txt (fora do Git) "
+                "ou a variável de ambiente PADROES_PRIVADOS, separados por \"|\"."),
+    ).parse_args()
     if not C.PACOTE.exists():
         sys.exit("ERRO: pasta pacote/ inexistente; rode tools/construir_pacote.py")
     textos = coletar()
