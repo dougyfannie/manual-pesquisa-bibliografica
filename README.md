@@ -4,9 +4,9 @@ Manual prático, em português do Brasil, para localizar, registrar, obter de fo
 
 ## Para quem vai usar
 
-Baixe o pacote pronto, com todos os arquivos:
+Baixe o pacote pronto, com todos os arquivos, na página da versão mais recente:
 
-- **[`dist/manual_pesquisa_bibliografica_publico_v3.zip`](dist/manual_pesquisa_bibliografica_publico_v3.zip)**
+- **[Releases → Edição pública v3](https://github.com/dougyfannie/manual-pesquisa-bibliografica/releases/latest)** — arquivo `manual_pesquisa_bibliografica_publico_v3.zip` (o mesmo ZIP está em [`dist/`](dist/manual_pesquisa_bibliografica_publico_v3.zip))
 
 ou abra os arquivos diretamente na pasta [`pacote/`](pacote/):
 
