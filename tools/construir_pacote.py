@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """Monta o pacote público a partir das fontes do repositório.
 
 Fontes (editar aqui):
@@ -134,7 +135,7 @@ def montar_kit(data):
         subprocess.run([sys.executable, "-I", "gerar_bibliografia.py", str(entrada),
                         "-o", "exemplo-bibliografia.html", "--exportar-textos"],
                        cwd=C.KIT, check=True, stdout=subprocess.DEVNULL)
-    arquivos = ["LEIA-ME.md", "PROMPT-MESTRE.md", "gerar_bibliografia.py", "fundir_json.py",
+    arquivos = ["LEIA-ME.md", "LICENCA.txt", "PROMPT-MESTRE.md", "gerar_bibliografia.py", "fundir_json.py",
                 "exemplo-dados.json", "exemplo-bibliografia.html", "exemplo-bibliografia_totais.md",
                 "exemplo-bibliografia_totais-simplificada.md", "exemplo-bibliografia_totais-simplificada.txt"]
     C.criar_zip(C.PACOTE / C.NOME_KIT_ZIP, C.RAIZ, [f"{C.KIT.name}/{a}" for a in arquivos], data)
@@ -172,6 +173,7 @@ def main():
 
     shutil.copyfile(C.FONTE / "anexo_a_kit.md", C.PACOTE / f"{C.NOME_ANEXO_A}.md")
     shutil.copyfile(C.RAIZ / "COMO_COMECAR.md", C.PACOTE / "COMO_COMECAR.md")
+    shutil.copyfile(C.RAIZ / "LICENSE.md", C.PACOTE / "LICENCA.md")
     montar_kit(data)
     print(f"OK · {C.NOME_KIT_ZIP}")
     subprocess.run([sys.executable, str(C.RAIZ / "tools" / "gerar_planilha.py"),

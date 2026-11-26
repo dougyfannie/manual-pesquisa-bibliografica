@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """Junta dois ou mais JSONs do Kit Bibliográfico em um só (rodadas de revisão).
 
 Mantém o bloco "meta" do primeiro arquivo, acrescenta as referências dos demais

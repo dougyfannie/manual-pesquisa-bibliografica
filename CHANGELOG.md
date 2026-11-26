@@ -1,5 +1,10 @@
 # Registro de mudanças
 
+## Licenças (26/11/2026)
+
+- Textos e documentos sob CC BY 4.0; código do kit e de `tools/` sob MIT (`LICENSE.md` e `LICENSES/`).
+- `LICENCA.md` no pacote e `LICENCA.txt` no ZIP do kit; identificadores SPDX nos scripts.
+
 ## Edição pública v3 — revisão de consolidação (26/11/2026)
 
 Primeira publicação no repositório. Esta revisão parte do pacote `manual_pesquisa_bibliografica_publico_v3` e corrige lacunas e inconsistências entre o manual, o kit, a planilha e o guia do Telegram.

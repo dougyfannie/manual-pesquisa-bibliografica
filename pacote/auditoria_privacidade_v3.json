@@ -44,6 +44,13 @@
       "telefone": 0,
       "padrao_privado": 0
     },
+    "LICENCA.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
     "Manual_Pesquisa_Bibliografica_Edicao_Publica_v3.html": {
       "email": 0,
       "caminho_usuario": 0,
@@ -73,6 +80,13 @@
       "padrao_privado": 0
     },
     "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/LEIA-ME.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/LICENCA.txt": {
       "email": 0,
       "caminho_usuario": 0,
       "credencial_api_hash": 0,

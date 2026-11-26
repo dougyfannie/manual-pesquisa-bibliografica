@@ -20,6 +20,7 @@ O arquivo `kit_bibliografia_generico_v2.zip` contém uma única pasta, `kit_bibl
 | `fundir_json.py` | Junta os JSONs das rodadas de revisão sem repetir referências idênticas | Python |
 | `exemplo-dados.json` | Três referências fictícias, só para teste | Python |
 | `LEIA-ME.md` | Guia curto de uso | Você |
+| `LICENCA.txt` | Licença MIT dos scripts; os textos do kit seguem a CC BY 4.0 do manual | Você |
 | `exemplo-bibliografia.html` | Exemplo da página gerada | Navegador |
 | `exemplo-bibliografia_totais.md` | Exemplo da exportação completa | Editor de texto |
 | `exemplo-bibliografia_totais-simplificada.md` e `.txt` | Exemplo da lista simples, só as referências | Editor de texto |

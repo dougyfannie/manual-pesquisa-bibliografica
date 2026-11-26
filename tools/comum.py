@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """Constantes e utilitários compartilhados pelas ferramentas de montagem do pacote.
 
 Os valores de acesso e de idioma vêm do próprio `gerar_bibliografia.py`, para que

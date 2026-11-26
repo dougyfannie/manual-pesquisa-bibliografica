@@ -19,6 +19,7 @@ ou abra os arquivos diretamente na pasta [`pacote/`](pacote/):
 | [`modelo-controle-bibliografico.xlsx`](pacote/modelo-controle-bibliografico.xlsx) | Planilha de acompanhamento com os status Indefinido, Não encontrado, Encontrado, Baixado e Indisponível. |
 | [`Como_baixar_documentos_do_Telegram_passo_a_passo.pdf`](pacote/Como_baixar_documentos_do_Telegram_passo_a_passo.pdf) | Guia independente do Telegram File Downloader v1.3.0 (também em `.html` e `.md`). |
 | [`auditoria_privacidade_v3.json`](pacote/auditoria_privacidade_v3.json) | Resultado da verificação automática de privacidade e coerência. |
+| [`LICENCA.md`](pacote/LICENCA.md) | Licenças do material. |
 
 ### Aplicativo externo: Telegram File Downloader
 
@@ -67,3 +68,7 @@ A montagem regenera os exemplos do kit com o script atual, cria a planilha, limp
 Para incluir na verificação nomes ou endereços que não podem aparecer no pacote, liste-os, um por linha, em `tools/padroes_privados.txt`. Esse arquivo é ignorado pelo Git, para que a própria lista não seja publicada.
 
 O histórico de mudanças está em [`CHANGELOG.md`](CHANGELOG.md).
+
+## Licença
+
+Textos e documentos: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Código (kit e `tools/`): [MIT](LICENSES/MIT.txt). Detalhes e forma de crédito em [`LICENSE.md`](LICENSE.md).

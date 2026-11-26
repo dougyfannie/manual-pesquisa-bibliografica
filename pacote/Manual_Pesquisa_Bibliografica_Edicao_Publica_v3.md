@@ -8,6 +8,8 @@ Pesquisa, localização, consulta, registro, tratamento técnico e preservação
 
 **Uso responsável.** A identificação de uma publicação em um site, grupo ou catálogo não significa que exista permissão para reproduzi-la ou redistribuí-la. Observe contratos de assinatura, limites de empréstimo e licenças. Prefira acesso aberto, repositórios oficiais, bibliotecas e solicitações aos autores. Este manual não orienta a remoção de DRM nem o contorno de assinaturas ou de limites de empréstimo.
 
+**Licença.** Os textos deste pacote (manual, guias e planilha-modelo) estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), e os scripts do kit, sob a licença MIT. Detalhes em `LICENCA.md`.
+
 **Nota sobre privacidade.** Esta edição não reproduz capturas de sessões autenticadas, planilhas de pesquisa preenchidas, contas pessoais nem credenciais. Os esquemas e exemplos são independentes dos dispositivos utilizados na preparação do manual.
 
 ## Conteúdo do pacote
@@ -21,6 +23,7 @@ Pesquisa, localização, consulta, registro, tratamento técnico e preservação
 | `modelo-controle-bibliografico.xlsx` | Planilha-modelo de acompanhamento das buscas (Seção 2). |
 | `Como_baixar_documentos_do_Telegram_passo_a_passo` (`.pdf`, `.html`, `.md`) | A Seção 9.3 em arquivo separado: guia do Telegram File Downloader v1.3.0. |
 | `auditoria_privacidade_v3.json` | Relatório da verificação automática de privacidade e coerência do pacote. |
+| `LICENCA.md` | Licenças: CC BY 4.0 para os textos e MIT para os scripts. |
 
 O **Telegram File Downloader** é um aplicativo externo, distribuído pelo seu próprio repositório (`https://github.com/dougyfannie/telegram-file-downloader`); ele não vem dentro deste pacote.
 
@@ -46,6 +49,7 @@ O **Kit Bibliográfico** incluído neste pacote (`kit_bibliografia_generico_v2.z
 | `fundir_json.py` | Script Python 3 que junta os JSONs de várias rodadas de IA sem repetir referências idênticas. |
 | `exemplo-dados.json` | Três registros fictícios para o primeiro teste. |
 | `LEIA-ME.md` | Guia resumido com exemplos de comandos. |
+| `LICENCA.txt` | Licença MIT dos scripts do kit. |
 | `exemplo-bibliografia.html` | Página HTML demonstrativa. |
 | `exemplo-bibliografia_totais.md` | Exemplo de lista completa. |
 | `exemplo-bibliografia_totais-simplificada.md` e `.txt` | Exemplos de lista simples. |
@@ -1592,6 +1596,7 @@ O arquivo `kit_bibliografia_generico_v2.zip` contém uma única pasta, `kit_bibl
 | `fundir_json.py` | Junta os JSONs das rodadas de revisão sem repetir referências idênticas | Python |
 | `exemplo-dados.json` | Três referências fictícias, só para teste | Python |
 | `LEIA-ME.md` | Guia curto de uso | Você |
+| `LICENCA.txt` | Licença MIT dos scripts; os textos do kit seguem a CC BY 4.0 do manual | Você |
 | `exemplo-bibliografia.html` | Exemplo da página gerada | Navegador |
 | `exemplo-bibliografia_totais.md` | Exemplo da exportação completa | Editor de texto |
 | `exemplo-bibliografia_totais-simplificada.md` e `.txt` | Exemplo da lista simples, só as referências | Editor de texto |

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """Gerador genérico de bibliografias a partir de JSON revisado.
 
 Produz uma página HTML interativa, com abas por idioma e três opções de

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """Confere a privacidade e a coerência do pacote montado em `pacote/`.
 
 Grava `pacote/auditoria_privacidade_v3.json` e termina com código 1 se houver erro.

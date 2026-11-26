@@ -10,6 +10,7 @@ Este pacote reúne o manual de pesquisa acadêmica, o Kit Bibliográfico (que ge
 | `modelo-controle-bibliografico.xlsx` | Planilha de acompanhamento das buscas. |
 | `Como_baixar_documentos_do_Telegram_passo_a_passo.pdf` | Guia do Telegram File Downloader v1.3.0 (também em `.html` e `.md`). |
 | `auditoria_privacidade_v3.json` | Resultado da verificação automática de privacidade e coerência do pacote. |
+| `LICENCA.md` | Licenças: CC BY 4.0 para os textos e MIT para os scripts. |
 
 ## 1. Leia o manual principal
 

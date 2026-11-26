@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: MIT
 """Gera a planilha-modelo `modelo-controle-bibliografico.xlsx` (Seção 2 do manual).
 
 Status, valores de acesso e colunas vêm de constantes únicas, as mesmas que o

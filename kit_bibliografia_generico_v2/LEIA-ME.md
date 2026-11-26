@@ -26,6 +26,7 @@ repositórios antes de usar qualquer referência.
 | `exemplo-bibliografia_totais.md` | Exportação completa do exemplo. |
 | `exemplo-bibliografia_totais-simplificada.md` e `.txt` | Lista simples do exemplo (só as referências). |
 | `LEIA-ME.md` | Este guia. |
+| `LICENCA.txt` | Licença MIT dos scripts. Os textos do kit (este guia e o `PROMPT-MESTRE.md`) seguem a licença CC BY 4.0 do manual. |
 
 ## 2. Preparar o computador (uma vez)
 
