@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "tema": "Metodologia de pesquisa (exemplo fictício)",
+    "data": "",
+    "eyebrow": "Levantamento bibliográfico acadêmico",
+    "h1_pre": "Tema: ",
+    "h1_em": "Metodologia de pesquisa (exemplo fictício)",
+    "escopo_html": "<b>Exemplo de funcionamento:</b> dados inventados somente para testar o programa.",
+    "criterios_html": "<b>Aviso:</b> as referências abaixo são fictícias e não devem ser citadas como bibliografia real.",
+    "rodape_html": "Exemplo técnico de uma listagem bibliográfica.",
+    "lang_notes": {},
+    "notas": {},
+    "notas_md": {}
+  },
+  "referencias": [
+    {
+      "sk": "Exemplo",
+      "y": 2022,
+      "lang": "pt",
+      "cat": "Livro",
+      "acc": "fechado",
+      "md": "EXEMPLO, Ana. *Introdução à pesquisa acadêmica*: métodos e procedimentos. Cidade Exemplo: Editora Modelo, 2022.",
+      "note": "Entrada inteiramente fictícia para teste.",
+      "vlang": null,
+      "he": false
+    },
+    {
+      "sk": "Modelo",
+      "y": 2024,
+      "lang": "en",
+      "cat": "Artigo",
+      "acc": "aberto",
+      "md": "MODELO, Bruno. Digital research methods: a practical overview. *Journal of Example Studies*, v. 5, n. 2, p. 10-20, 2024.",
+      "note": "Entrada inteiramente fictícia para teste.",
+      "vlang": null,
+      "he": false
+    },
+    {
+      "sk": "Teste",
+      "y": 2021,
+      "lang": "es",
+      "cat": "Capítulo",
+      "acc": "impresso",
+      "md": "TESTE, Carla. Herramientas de investigación. In: MANUAL, Diego (org.). *Métodos académicos*. Ciudad Ejemplo: Editorial Modelo, 2021. p. 50-67.",
+      "note": "Entrada inteiramente fictícia para teste.",
+      "vlang": null,
+      "he": false
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "edicao": "v3",
+  "data": "2026-11-26",
+  "padroes_no_texto": {
+    "Anexo_A_Guia_Detalhado_Kit_Bibliografico.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "COMO_COMECAR.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Como_baixar_documentos_do_Telegram_passo_a_passo.html": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Como_baixar_documentos_do_Telegram_passo_a_passo.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Como_baixar_documentos_do_Telegram_passo_a_passo.pdf": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Como_baixar_documentos_do_Telegram_passo_a_passo.pdf (metadados)": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Manual_Pesquisa_Bibliografica_Edicao_Publica_v3.html": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Manual_Pesquisa_Bibliografica_Edicao_Publica_v3.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Manual_Pesquisa_Bibliografica_Edicao_Publica_v3.pdf": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "Manual_Pesquisa_Bibliografica_Edicao_Publica_v3.pdf (metadados)": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/LEIA-ME.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/PROMPT-MESTRE.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/exemplo-bibliografia.html": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/exemplo-bibliografia_totais-simplificada.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/exemplo-bibliografia_totais-simplificada.txt": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/exemplo-bibliografia_totais.md": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/exemplo-dados.json": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/fundir_json.py": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "kit_bibliografia_generico_v2.zip:kit_bibliografia_generico_v2/gerar_bibliografia.py": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:docProps/app.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:docProps/core.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/theme/theme1.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/worksheets/sheet1.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/worksheets/sheet2.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/worksheets/sheet3.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/styles.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:_rels/.rels": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/workbook.xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:xl/_rels/workbook.xml.rels": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    },
+    "modelo-controle-bibliografico.xlsx:[Content_Types].xml": {
+      "email": 0,
+      "caminho_usuario": 0,
+      "credencial_api_hash": 0,
+      "telefone": 0,
+      "padrao_privado": 0
+    }
+  },
+  "verificacoes_de_coerencia": [
+    "referências cruzadas a seções e anexos existentes",
+    "guia do Telegram e Anexo A idênticos dentro do manual e nos arquivos separados",
+    "repositório dougyfannie/telegram-file-downloader e versão v1.3.0 em todos os documentos",
+    "instruções para Windows, macOS e Linux",
+    "status e valores de Acesso Original iguais na planilha, no manual e no kit",
+    "arquivos do kit e do pacote documentados",
+    "kit executado a partir do ZIP, como descrito no manual",
+    "metadados de autoria e de software removidos dos PDFs"
+  ],
+  "erros": [],
+  "arquivos_de_sessao_incluidos": false,
+  "observacao": "Verificação automática por padrões conhecidos; não equivale a auditoria forense."
+}

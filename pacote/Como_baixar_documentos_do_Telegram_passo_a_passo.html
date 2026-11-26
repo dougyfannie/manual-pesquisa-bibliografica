@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Como baixar documentos do Telegram passo a passo</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">
+@page { size: A4; margin: 20mm 18mm 19mm 18mm;
+@bottom-left { content: "COMO BAIXAR DOCUMENTOS DO TELEGRAM"; color: #66717d; font-size: 7.5pt; font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif; }
+@bottom-right { content: counter(page); color: #66717d; font-size: 8.5pt; font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif; } }
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+html { color-scheme: light; }
+body { font-family: "Helvetica Neue", Arial, "Segoe UI", "DejaVu Sans", sans-serif; color: #172336; background: #fff;
+font-size: 10.5pt; line-height: 1.5; max-width: 52rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header#title-block-header { padding-top: 10mm; }
+h1.title { font-size: 26pt; color: #123f58; line-height: 1.13; border: 0; margin-bottom: 4pt; }
+p.subtitle { font-size: 12pt; font-weight: bold; color: #14536e; margin-top: 0; }
+h1 { font-size: 17pt; color: #11617c; margin: 18pt 0 12pt; padding-bottom: 8pt; border-bottom: 1px solid #bed9df; line-height: 1.25; }
+h2 { font-size: 12.5pt; color: #14536e; margin: 16pt 0 6pt; }
+h3 { font-size: 11pt; color: #14536e; margin: 12pt 0 5pt; }
+h4 { font-size: 10.5pt; color: #14536e; margin: 10pt 0 4pt; }
+h1, h2, h3, h4 { break-after: avoid; }
+p { margin: 0 0 8pt; } ul, ol { margin: 5pt 0 10pt; padding-left: 18pt; } li { margin-bottom: 3pt; }
+table { width: 100%; border-collapse: collapse; margin: 9pt 0 13pt; font-size: 9pt; }
+.tabela { overflow-x: auto; }
+th, td { border: 1px solid #d6e1e8; padding: 5pt 6pt; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #eef5f8; color: #12445d; } tr { break-inside: avoid; }
+a { color: #11577b; overflow-wrap: anywhere; text-decoration: none; }
+code { font-family: Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 0.86em; background: #f1f4f7; padding: 1pt 3pt; overflow-wrap: anywhere; }
+pre { background: #f1f4f7; border-left: 3pt solid #5492a6; padding: 8pt; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 8.6pt; break-inside: avoid; }
+pre code { background: none; padding: 0; font-size: 1em; }
+blockquote { border-left: 2.5pt solid #8baaba; color: #435b6e; padding: 3pt 10pt; margin: 8pt 0 9pt; }
+strong { color: #173b52; }
+nav#TOC { break-before: page; break-after: page; }
+nav#TOC > ul { list-style: none; padding-left: 0; line-height: 1.8; }
+nav#TOC a { color: #22485b; }
+ul.task-list { list-style: none; padding-left: 4pt; }
+@media print {
+body { max-width: none; padding: 0; font-size: 9.4pt; }
+h1:not(.title) { break-before: page; }
+pre { font-size: 7.8pt; } table { font-size: 7.9pt; }
+}
+</style>
+</head>
+<body>
+<h1 id="como-baixar-documentos-do-telegram-passo-a-passo">Como baixar documentos do Telegram passo a passo</h1>
+<p><strong>Para quem é este guia.</strong> Este procedimento é destinado a quem já usa o Telegram, mas tem pouca experiência com o terminal: <strong>PowerShell</strong> no Windows e <strong>Terminal</strong> no macOS e no Linux. Ele descreve a versão <strong>v1.3.0</strong> do <strong>Telegram File Downloader</strong>, um aplicativo externo e gratuito, publicado em <code>https://github.com/dougyfannie/telegram-file-downloader/tree/v1.3.0</code>. O programa examina os <strong>nomes dos arquivos</strong> publicados em grupos e canais aos quais a sua conta tem acesso e baixa os que correspondem à busca. Baixe somente conteúdos cuja obtenção e utilização sejam permitidas.</p>
+<p><strong>Convenção dos comandos.</strong> Cada bloco indica o sistema a que se destina. Copie e execute <strong>uma linha por vez</strong>, pressionando Enter ao fim de cada uma. No Windows, o Python é chamado com <code>py -3</code>; no macOS e no Linux, com <code>python3</code>. Depois de ativar o ambiente virtual (etapa 1.4), basta <code>python</code> nos três sistemas.</p>
+<h2 id="preparar-o-computador">1. Preparar o computador</h2>
+<h3 id="abrir-o-terminal">1.1. Abrir o terminal</h3>
+<ul>
+<li><strong>Windows 10/11:</strong> menu Iniciar → digite <em>PowerShell</em> (ou <em>Terminal</em>) → abra o aplicativo.</li>
+<li><strong>macOS:</strong> Aplicativos → Utilitários → <strong>Terminal</strong>.</li>
+<li><strong>Linux:</strong> menu de aplicativos → <strong>Terminal</strong>.</li>
+</ul>
+<h3 id="instalar-git-e-python-3.8-ou-superior">1.2. Instalar Git e Python 3.8 ou superior</h3>
+<p>Confira se já estão instalados:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>git <span class="op">--</span>version</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>py <span class="op">-</span><span class="dv">3</span> <span class="op">--</span>version</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">--version</span></span></code></pre></div>
+<p>Se um comando não for reconhecido, instale a ferramenta e <strong>abra um terminal novo</strong>:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Git</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Windows</strong></td>
+<td><code>winget install --id Git.Git -e</code> ou instalador de git-scm.com</td>
+<td><code>winget install Python.Python.3.12</code> ou instalador de python.org (marque <strong>Add python.exe to PATH</strong>)</td>
+</tr>
+<tr>
+<td><strong>macOS</strong></td>
+<td><code>xcode-select --install</code> (o sistema também oferece a instalação ao digitar <code>git</code> pela primeira vez)</td>
+<td>instalador de python.org ou, com Homebrew, <code>brew install python</code></td>
+</tr>
+<tr>
+<td><strong>Linux (Ubuntu/Debian)</strong></td>
+<td><code>sudo apt install git</code></td>
+<td><code>sudo apt install python3 python3-venv python3-pip</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sem Git?</strong> Também é possível baixar o código como ZIP em <code>https://github.com/dougyfannie/telegram-file-downloader/archive/refs/tags/v1.3.0.zip</code>, descompactá-lo e entrar na pasta <code>telegram-file-downloader-1.3.0</code> em vez de clonar.</p>
+<h3 id="instalar-as-ferramentas-de-ocr-e-de-texto-opcional">1.3. Instalar as ferramentas de OCR e de texto (opcional)</h3>
+<p>A busca e o download funcionam sem esta etapa. As opções de <strong>OCR</strong> (tornar pesquisável um PDF digitalizado) e de <strong>extração de texto</strong> usam três programas do sistema: <code>ocrmypdf</code> (cria o PDF com OCR), <code>tesseract</code> (motor de reconhecimento) e <code>pdftotext</code> (extrai o texto; faz parte do Poppler). Se não for usar essas opções, pule para a etapa 1.4 e responda <strong>N</strong> a elas no programa.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS (com Homebrew)</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install ocrmypdf poppler tesseract tesseract-lang</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Linux (Ubuntu/Debian)</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt update</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install ocrmypdf poppler-utils tesseract-ocr tesseract-ocr-por</span></code></pre></div>
+<p><strong>Windows</strong> — instale cada item e, depois, confira os três comandos num PowerShell novo:</p>
+<ol type="1">
+<li><strong>Tesseract:</strong> <code>winget install UB-Mannheim.TesseractOCR</code>, ou o instalador indicado em <code>https://github.com/UB-Mannheim/tesseract/wiki</code>. Durante a instalação, em <em>Additional language data</em>, marque <strong>Portuguese</strong> e os demais idiomas de que precisar.</li>
+<li><strong>Ghostscript</strong> (exigido pelo OCRmyPDF): <code>winget install ArtifexSoftware.GhostScript</code>, ou o instalador de <code>https://ghostscript.com/releases/gsdnld.html</code>.</li>
+<li><strong>Poppler</strong> (fornece o <code>pdftotext</code>): baixe o ZIP mais recente em <code>https://github.com/oschwartz10612/poppler-windows/releases</code>, descompacte-o numa pasta fixa (por exemplo, <code>C:\Programas\poppler</code>) e anote o caminho da subpasta <code>Library\bin</code>.</li>
+<li><strong>Incluir no PATH:</strong> menu Iniciar → digite <em>variáveis de ambiente</em> → <strong>Editar as variáveis de ambiente para sua conta</strong> → selecione <strong>Path</strong> → <strong>Editar</strong> → <strong>Novo</strong>. Acrescente <code>C:\Program Files\Tesseract-OCR</code> e a pasta <code>Library\bin</code> do Poppler. Confirme com <strong>OK</strong> e abra um PowerShell novo.</li>
+<li><strong>OCRmyPDF:</strong> é instalado dentro do ambiente virtual, na etapa 1.4.</li>
+</ol>
+<p>Para conferir (em qualquer sistema): <code>tesseract --version</code>, <code>pdftotext -v</code> e, depois da etapa 1.4 no Windows, <code>ocrmypdf --version</code>. Se preferir, no Windows também é possível usar o <strong>WSL</strong> (Ubuntu dentro do Windows) e seguir as instruções do Linux.</p>
+<h3 id="baixar-o-programa-e-instalar-as-dependências">1.4. Baixar o programa e instalar as dependências</h3>
+<p>O ambiente virtual (<code>.venv</code>) guarda as bibliotecas do programa dentro da própria pasta, sem interferir no restante do computador. Ele também evita o erro <code>externally-managed-environment</code>, comum no macOS e no Linux.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows (PowerShell)</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>git clone <span class="op">--</span>branch v1<span class="op">.</span><span class="dv">3.0</span> <span class="op">--</span>depth <span class="dv">1</span> https<span class="op">://</span>github<span class="op">.</span><span class="fu">com</span><span class="op">/</span>dougyfannie<span class="op">/</span>telegram-file-downloader<span class="op">.</span><span class="fu">git</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> telegram-file-downloader</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>py <span class="op">-</span><span class="dv">3</span> <span class="op">-</span>m venv <span class="op">.</span><span class="fu">venv</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="op">.</span><span class="fu">venv</span>\Scripts\Activate<span class="op">.</span><span class="fu">ps1</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>python <span class="op">-</span>m pip install <span class="st">&quot;Telethon&gt;=1.30&quot;</span> tqdm ocrmypdf</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>python principal<span class="op">.</span><span class="fu">py</span></span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone <span class="at">--branch</span> v1.3.0 <span class="at">--depth</span> 1 https://github.com/dougyfannie/telegram-file-downloader.git</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> telegram-file-downloader</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> venv .venv</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> .venv/bin/activate</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install <span class="st">&quot;Telethon&gt;=1.30&quot;</span> tqdm</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> principal.py</span></code></pre></div>
+<ul>
+<li>O <code>--branch v1.3.0</code> fixa a versão cujo funcionamento foi conferido neste guia. A mensagem do Git sobre <em>detached HEAD</em> é normal e pode ser ignorada.</li>
+<li>Depois da ativação, o início da linha do terminal passa a mostrar <code>(.venv)</code>.</li>
+<li><strong>Windows:</strong> se o PowerShell recusar o <code>Activate.ps1</code> por causa da política de execução, rode <code>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass</code> (vale só para aquela janela) e repita a ativação. Outra opção é usar o <em>Prompt de Comando</em> com <code>.venv\Scripts\activate.bat</code>.</li>
+</ul>
+<p><strong>Por que não usar só <code>pip install -r requirements.txt</code>?</strong> O <code>requirements.txt</code> da v1.3.0 também lista os pacotes Python <code>ocrmypdf</code>, <code>pdftotext</code> e <code>regex</code>. O código dessa versão importa apenas <strong>Telethon</strong> e <strong>tqdm</strong>; o OCR e a extração de texto chamam os programas do sistema instalados na etapa 1.3. O pacote <code>pdftotext</code> precisa ser compilado e costuma falhar sem as bibliotecas de desenvolvimento do Poppler (no Windows, quase sempre). Por isso, os comandos acima instalam somente o necessário (no Windows, também o <code>ocrmypdf</code>, que fornece o comando de OCR). Se quiser tentar o arquivo completo no macOS ou no Linux, instale antes <code>brew install pkg-config poppler</code> ou <code>sudo apt install build-essential pkg-config libpoppler-cpp-dev python3-dev</code>.</p>
+<h2 id="criar-as-credenciais-de-acesso-à-api-do-telegram">2. Criar as credenciais de acesso à API do Telegram</h2>
+<ol type="1">
+<li>No navegador, acesse <code>https://my.telegram.org/apps</code> e entre com o <strong>número de telefone da sua própria conta</strong>, incluindo o código do país.</li>
+<li>Informe o código de confirmação que o Telegram envia ao aplicativo.</li>
+<li>Na área de criação de aplicativo, preencha os campos obrigatórios (por exemplo, um título e um nome curto descritivos) e crie o aplicativo.</li>
+<li>Copie o <strong>API ID</strong> (número) e o <strong>API Hash</strong> (sequência de letras e números). Eles são diferentes do seu nome de usuário do Telegram.</li>
+</ol>
+<p>Ao executar <code>python principal.py</code>, o programa mostra a versão, confere as ferramentas da etapa 1.3 (se faltar alguma, pede um Enter para continuar) e pede outro Enter para começar a configuração. Em seguida, solicita os dados abaixo.</p>
+<p><strong>Exemplo inteiramente fictício, apenas para reconhecer os campos:</strong></p>
+<pre class="text"><code>Digite o API ID: 123456
+Digite o API HASH: hash_ficticio_nao_utilizavel
+Digite seu telefone (com DDI): +5511999990000</code></pre>
+<p>Na primeira conexão, as perguntas de autenticação vêm da biblioteca Telethon e aparecem <strong>em inglês</strong>:</p>
+<pre class="text"><code>Please enter the code you received: 12345
+Please enter your password:</code></pre>
+<p>A primeira pede o código que o Telegram envia ao aplicativo da sua conta. A segunda só aparece se a conta tiver <strong>verificação em duas etapas</strong>: digite a senha (ela não aparece na tela enquanto você digita) e pressione Enter. Forneça esses dados <strong>somente no terminal que você iniciou</strong>.</p>
+<p><strong>Privacidade.</strong> O programa grava API ID, API Hash, telefone e preferências em <code>config.json</code>, e a sessão autenticada em <code>session_name.session</code>, ambos na pasta do programa. Quem tiver esses arquivos pode acessar a sua conta. Não os coloque em capturas de tela, anexos, nuvem compartilhada ou repositórios, e não faça <em>commit</em> deles. Para desconectar o programa, encerre a sessão em Telegram → Configurações → Dispositivos e apague o arquivo <code>.session</code>.</p>
+<h2 id="informar-grupos-e-canais-um-ou-vários-na-mesma-lista">3. Informar grupos e canais — um ou vários na mesma lista</h2>
+<p>A versão 1.3.0 aceita <strong>IDs numéricos, títulos exatos e usernames com ou sem <code>@</code></strong>, inclusive misturados e separados por vírgula. Digite, por exemplo, esta lista <strong>fictícia</strong> no campo <code>Grupos ou canais separados por vírgula (ID, nome ou @username)</code>:</p>
+<pre class="text"><code>1234567890, -1002345678901, Biblioteca de Estudos, @acervo_publico, &quot;Grupo de Pesquisa, turma 2&quot;</code></pre>
+<ul>
+<li>Os números podem ser o <strong>ID exibido</strong> pelo Telegram ou o <strong>ID completo</strong>, com o prefixo negativo (<code>-100...</code>) quando aplicável.</li>
+<li>Os títulos precisam ser idênticos aos nomes das conversas na sua conta; o programa os procura entre os seus diálogos. Confirme que você participa dessas comunidades.</li>
+<li>O <code>@username</code> serve para grupos e canais com identificação pública.</li>
+<li><strong>Coloque entre aspas duplas todo título que contenha vírgula</strong>, como no último item do exemplo.</li>
+<li>A lista é texto digitado no campo do aplicativo, não um arquivo para importar.</li>
+</ul>
+<p><strong>Na próxima execução:</strong> cada campo mostra o valor anterior entre colchetes, inclusive API ID, telefone, lista de fontes e pastas. <strong>Pressione Enter para reutilizá-lo</strong> ou <strong>digite um valor novo para substituí-lo</strong>. Tudo fica registrado no <code>config.json</code>.</p>
+<p><strong>Se aparecer “Nome ambíguo” ou “ID ambíguo”:</strong> duas conversas têm o mesmo nome, ou um ID reduzido corresponde a mais de uma conversa. Use o <strong>ID completo</strong> indicado no aviso ou um <strong><code>@username</code></strong>. Referências diferentes que apontam para a mesma comunidade são agrupadas, para não pesquisar a mesma fonte duas vezes.</p>
+<h2 id="definir-as-pastas-e-as-opções-de-pdf">4. Definir as pastas e as opções de PDF</h2>
+<p>O programa pede a pasta de downloads, a pasta para PDFs com OCR e a pasta para arquivos TXT. Se você aceitar os valores sugeridos (pressionando Enter), a estrutura fica assim, dentro da pasta do programa:</p>
+<pre class="text"><code>telegram-file-downloader/
+  downloads/
+  downloads/ocrpdf/
+  downloads/textospdf/
+  file_cache/
+  config.json                 (privado — não compartilhar)
+  session_name.session        (privado — não compartilhar)</code></pre>
+<p>No Windows, o caminho sugerido aparece com barras invertidas, por exemplo <code>C:\Users\NOME\telegram-file-downloader\downloads</code>.</p>
+<p>Em seguida, o programa pergunta o número de <strong>downloads simultâneos</strong> (para começar, mantenha <strong>1</strong>) e se deve <strong>aplicar OCR</strong> e <strong>extrair texto</strong> dos PDFs, com resposta <strong>S/N</strong> e padrão <strong>S</strong>. Se as ferramentas da etapa 1.3 não estiverem instaladas, responda <strong>N</strong> às duas.</p>
+<p><strong>Quando a lista contém mais de uma referência de fonte</strong>, os arquivos são separados por <strong>ID completo da comunidade</strong>, incluindo o sinal negativo quando aplicável. Exemplo fictício:</p>
+<pre class="text"><code>downloads/-1002345678901/estudos.pdf
+downloads/-1003456789012/estudos.pdf
+downloads/ocrpdf/-1002345678901/estudos_ocr.pdf
+downloads/textospdf/-1002345678901/estudos.txt</code></pre>
+<p>Assim, arquivos com o <strong>mesmo nome</strong> vindos de <strong>fontes diferentes</strong> são preservados. Se a lista contém uma única referência, os documentos ficam diretamente na pasta de downloads. O aplicativo não sobrescreve um arquivo que já exista no destino: avisa que ele já existe e o pula.</p>
+<h2 id="fazer-uma-busca-e-baixar-o-resultado">5. Fazer uma busca e baixar o resultado</h2>
+<p>Depois da autenticação, o aplicativo resolve cada fonte, lista os arquivos dela e salva esse levantamento em <code>file_cache/</code> (um arquivo por fonte). Na primeira vez, a leitura de um grupo grande pode levar vários minutos; nas seguintes, o cache é reutilizado. No campo <code>➤ Termos</code>, digite uma palavra que esteja no <strong>nome do arquivo</strong>. Exemplo fictício:</p>
+<pre class="text"><code>➤ Termos: arqueologia</code></pre>
+<p>O programa compara a palavra, sem diferenciar maiúsculas e minúsculas, com os <strong>nomes de arquivos catalogados</strong> — não com o texto interno dos PDFs nem com as mensagens. Nomes como <code>Introducao_arqueologia.pdf</code> e <code>arqueologia_antiga.epub</code> seriam encontrados.</p>
+<p>Para exigir duas palavras no nome do mesmo arquivo, digite-as separadas por espaço:</p>
+<pre class="text"><code>➤ Termos: arqueologia antiga</code></pre>
+<p><strong>Sintaxe verificada no código da v1.3.0:</strong> <strong>todas as palavras digitadas precisam aparecer no nome, em qualquer ordem</strong>. <code>AND</code> e <code>OR</code> são tratados como palavras comuns, e aspas não formam expressão exata — embora a tela do programa mostre exemplos como <code>isaiah AND scroll</code> e <code>&quot;dead sea&quot;</code>. Digite apenas as palavras, sem operadores e sem aspas. Acentos contam: <code>historia</code> não encontra <code>história</code>; experimente as duas grafias.</p>
+<p><strong>Atenção ao Enter sem texto na busca:</strong> a tela mostra <code>[Enter] = Repetir última busca</code>, mas <strong>isso não está implementado na v1.3.0</strong>. Com o campo vazio, o filtro aceita <strong>todos os arquivos catalogados</strong> e o programa começa a baixar todos eles. Digite sempre um termo específico. Para encerrar, digite <code>sair</code> (em qualquer campo, <code>sair</code> fecha o programa; <code>Ctrl + C</code> também interrompe).</p>
+<p>Ao confirmar uma busca, o aplicativo mostra quantos arquivos encontrou e <strong>começa a baixá-los imediatamente</strong>, sem confirmação individual. O terminal exibe o nome de cada arquivo e uma barra de progresso. No macOS e no Linux, digitar <code>p</code> e Enter durante um download pula o arquivo seguinte; no Windows, esse atalho não funciona.</p>
+<p>Para localizar o resultado, abra a pasta indicada em <strong>Diretório de destino dos downloads</strong> (Windows: Explorador de Arquivos; macOS: Finder; Linux: gerenciador de arquivos). Se a lista tiver várias referências, abra a subpasta com o ID da fonte. Para PDFs, quando as opções estiverem ativadas e concluídas, procure <code>*_ocr.pdf</code> na pasta de OCR e <code>*.txt</code> na pasta de textos, também agrupados por ID. O original permanece na pasta de downloads. Confira se o arquivo abre, se está completo e se corresponde à referência desejada; depois registre a origem e o status na planilha bibliográfica.</p>
+<h2 id="resolver-problemas-frequentes">6. Resolver problemas frequentes</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Situação</th>
+<th>Verificação e procedimento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>git</code>, <code>py</code> ou <code>python3</code> não é reconhecido</strong></td>
+<td>Instale a ferramenta (etapa 1.2) e abra um terminal novo. No Windows, o Python é <code>py -3</code>.</td>
+</tr>
+<tr>
+<td><strong><code>Activate.ps1</code> bloqueado (Windows)</strong></td>
+<td><code>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass</code> e repita a ativação, ou use <code>.venv\Scripts\activate.bat</code> no Prompt de Comando.</td>
+</tr>
+<tr>
+<td><strong><code>externally-managed-environment</code></strong></td>
+<td>Você está fora do ambiente virtual. Ative-o (etapa 1.4) e repita o <code>pip</code>.</td>
+</tr>
+<tr>
+<td><strong>Erro ao instalar <code>pdftotext</code> pelo pip</strong></td>
+<td>Use o comando de instalação da etapa 1.4, que não inclui esse pacote.</td>
+</tr>
+<tr>
+<td><strong><code>ModuleNotFoundError: telethon</code></strong></td>
+<td>O ambiente virtual não está ativo nesta janela. Entre na pasta do programa e ative-o de novo.</td>
+</tr>
+<tr>
+<td><strong>Grupo ou canal inacessível</strong></td>
+<td>Confira se a conta participa dele, se o username ou ID está correto e se o grupo é visível para aquela sessão. Tente o ID completo ou o <code>@username</code>. O programa avisa e continua com as demais fontes. Não há contorno para falta de autorização.</td>
+</tr>
+<tr>
+<td><strong>Título ambíguo</strong></td>
+<td>Use o ID completo informado no aviso ou o <code>@username</code> da comunidade.</td>
+</tr>
+<tr>
+<td><strong>Busca sem resultados</strong></td>
+<td>Experimente um termo mais curto, com e sem acentos, presente no <strong>nome do arquivo</strong>. Não use <code>AND</code>, <code>OR</code> nem aspas.</td>
+</tr>
+<tr>
+<td><strong>Arquivo recém-publicado não aparece</strong></td>
+<td>Encerre com <code>sair</code>. Na pasta <code>file_cache/</code>, apague <strong>somente</strong> o arquivo <code>&lt;ID_COMPLETO_DA_FONTE&gt;.json</code> daquela fonte e reinicie: ela será lida de novo; as demais continuam no cache.</td>
+</tr>
+<tr>
+<td><strong>Não sei qual JSON apagar</strong></td>
+<td>Na inicialização, cada fonte aparece com o nome e o ID completo entre parênteses, por exemplo <code>📂 @acervo_publico (-1002345678901)</code>. O cache dessa fonte é <code>file_cache/-1002345678901.json</code>. Confirme o ID antes de apagar.</td>
+</tr>
+<tr>
+<td><strong>PDF com OCR não foi criado</strong></td>
+<td>Confira <code>ocrmypdf --version</code> e <code>tesseract --version</code> (no Windows, também o Ghostscript). Se o PDF já contém texto, o comando de OCR do programa falha; o original continua em downloads. Para refazer o OCR depois, veja a Seção 16 do manual.</td>
+</tr>
+<tr>
+<td><strong>TXT não foi criado</strong></td>
+<td>Confira <code>pdftotext -v</code> (Poppler). Com OCR ativado, o TXT é extraído do PDF com OCR; se o OCR falhar, o TXT também não é criado.</td>
+</tr>
+<tr>
+<td><strong>Apareceu “já existe. Pulando download”</strong></td>
+<td>O nome já existe na pasta de destino da fonte. Confira o arquivo antes de removê-lo.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="resumo-para-consulta-rápida">7. Resumo para consulta rápida</h2>
+<p><strong>Primeira execução:</strong> instalar Git e Python → (opcional) instalar as ferramentas de OCR e texto → clonar a v1.3.0 → criar e ativar o <code>.venv</code> → instalar Telethon e tqdm → <code>python principal.py</code> → informar API ID, API Hash e telefone → digitar o código (e a senha de duas etapas, se houver) → informar fontes e pastas → escolher OCR/TXT → buscar com um termo explícito → conferir os arquivos.</p>
+<p><strong>Execuções seguintes:</strong></p>
+<div class="sourceCode" id="cb14"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> CAMINHO\telegram-file-downloader</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="op">.</span><span class="fu">venv</span>\Scripts\Activate<span class="op">.</span><span class="fu">ps1</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>python principal<span class="op">.</span><span class="fu">py</span></span></code></pre></div>
+<div class="sourceCode" id="cb15"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> CAMINHO/telegram-file-downloader</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> .venv/bin/activate</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> principal.py</span></code></pre></div>
+<p>Pressione Enter para reutilizar as configurações salvas, pesquise sempre com um termo e confira os downloads. Para atualizar os arquivos de uma fonte, apague <strong>apenas</strong> o JSON daquele ID em <code>file_cache/</code> antes de iniciar.</p>
+<p><strong>Fontes técnicas verificadas:</strong> <code>README.md</code>, <code>requirements.txt</code>, <code>principal.py</code>, <code>modulos/telegram/baixador_telegram.py</code>, <code>modulos/telegram/fontes.py</code>, <code>modulos/core/config.py</code>, <code>modulos/core/dependency_checker.py</code>, <code>modulos/utils/input_utils.py</code>, <code>modulos/utils/pdf_utils.py</code> e <code>tests/test_fontes_busca.py</code>, todos na tag <code>v1.3.0</code> do repositório <code>https://github.com/dougyfannie/telegram-file-downloader</code>. O comportamento do Enter na busca, a falta de operadores e as dependências efetivamente usadas foram determinados pelo código, não apenas pelos textos da interface ou do README.</p>
+</body>
+</html>

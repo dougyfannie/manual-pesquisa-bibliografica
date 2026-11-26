@@ -1,0 +1,13 @@
+# Lista local de padrões privados usada por tools/verificar_pacote.py (não publicar)
+tools/padroes_privados.txt
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Saídas de teste do kit (o leitor as cria ao seguir o manual)
+kit_bibliografia_generico_v2/exemplo.html
+kit_bibliografia_generico_v2/exemplo_totais*.md
+kit_bibliografia_generico_v2/exemplo_totais*.txt
+kit_bibliografia_generico_v2/dados*.json
+kit_bibliografia_generico_v2/novos*.json
+kit_bibliografia_generico_v2/bibliografia*

@@ -1,0 +1,2610 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10.1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Manual prático de pesquisa e organização bibliográfica — edição pública v3</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <style type="text/css">
+@page { size: A4; margin: 20mm 18mm 19mm 18mm;
+@bottom-left { content: "MANUAL DE PESQUISA BIBLIOGRÁFICA"; color: #66717d; font-size: 7.5pt; font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif; }
+@bottom-right { content: counter(page); color: #66717d; font-size: 8.5pt; font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif; } }
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+html { color-scheme: light; }
+body { font-family: "Helvetica Neue", Arial, "Segoe UI", "DejaVu Sans", sans-serif; color: #172336; background: #fff;
+font-size: 10.5pt; line-height: 1.5; max-width: 52rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header#title-block-header { padding-top: 10mm; }
+h1.title { font-size: 26pt; color: #123f58; line-height: 1.13; border: 0; margin-bottom: 4pt; }
+p.subtitle { font-size: 12pt; font-weight: bold; color: #14536e; margin-top: 0; }
+h1 { font-size: 17pt; color: #11617c; margin: 18pt 0 12pt; padding-bottom: 8pt; border-bottom: 1px solid #bed9df; line-height: 1.25; }
+h2 { font-size: 12.5pt; color: #14536e; margin: 16pt 0 6pt; }
+h3 { font-size: 11pt; color: #14536e; margin: 12pt 0 5pt; }
+h4 { font-size: 10.5pt; color: #14536e; margin: 10pt 0 4pt; }
+h1, h2, h3, h4 { break-after: avoid; }
+p { margin: 0 0 8pt; } ul, ol { margin: 5pt 0 10pt; padding-left: 18pt; } li { margin-bottom: 3pt; }
+table { width: 100%; border-collapse: collapse; margin: 9pt 0 13pt; font-size: 9pt; }
+.tabela { overflow-x: auto; }
+th, td { border: 1px solid #d6e1e8; padding: 5pt 6pt; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #eef5f8; color: #12445d; } tr { break-inside: avoid; }
+a { color: #11577b; overflow-wrap: anywhere; text-decoration: none; }
+code { font-family: Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 0.86em; background: #f1f4f7; padding: 1pt 3pt; overflow-wrap: anywhere; }
+pre { background: #f1f4f7; border-left: 3pt solid #5492a6; padding: 8pt; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 8.6pt; break-inside: avoid; }
+pre code { background: none; padding: 0; font-size: 1em; }
+blockquote { border-left: 2.5pt solid #8baaba; color: #435b6e; padding: 3pt 10pt; margin: 8pt 0 9pt; }
+strong { color: #173b52; }
+nav#TOC { break-before: page; break-after: page; }
+nav#TOC > ul { list-style: none; padding-left: 0; line-height: 1.8; }
+nav#TOC a { color: #22485b; }
+ul.task-list { list-style: none; padding-left: 4pt; }
+@media print {
+body { max-width: none; padding: 0; font-size: 9.4pt; }
+h1:not(.title) { break-before: page; }
+pre { font-size: 7.8pt; } table { font-size: 7.9pt; }
+}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Manual prático de pesquisa e organização bibliográfica</h1>
+<p class="subtitle">Edição pública v3 · novembro de 2026</p>
+</header>
+<p>Pesquisa, localização, consulta, registro, tratamento técnico e preservação de publicações acadêmicas.</p>
+<p><strong>Apresentação.</strong> Este manual orienta pesquisadores, docentes e estudantes na organização de uma bibliografia, na busca em fontes acadêmicas e na conferência de arquivos digitais. O roteiro é aplicável a diferentes disciplinas. Os exemplos são didáticos e não exigem acesso a contas ou documentos privados. Todas as instruções com terminal trazem comandos para <strong>Windows</strong>, <strong>macOS</strong> e <strong>Linux</strong>.</p>
+<p><strong>Uso responsável.</strong> A identificação de uma publicação em um site, grupo ou catálogo não significa que exista permissão para reproduzi-la ou redistribuí-la. Observe contratos de assinatura, limites de empréstimo e licenças. Prefira acesso aberto, repositórios oficiais, bibliotecas e solicitações aos autores. Este manual não orienta a remoção de DRM nem o contorno de assinaturas ou de limites de empréstimo.</p>
+<p><strong>Nota sobre privacidade.</strong> Esta edição não reproduz capturas de sessões autenticadas, planilhas de pesquisa preenchidas, contas pessoais nem credenciais. Os esquemas e exemplos são independentes dos dispositivos utilizados na preparação do manual.</p>
+<h2 class="unnumbered unlisted" id="conteúdo-do-pacote">Conteúdo do pacote</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Para que serve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>COMO_COMECAR.md</code></td>
+<td>Roteiro curto para a primeira utilização.</td>
+</tr>
+<tr>
+<td><code>Manual_Pesquisa_Bibliografica_Edicao_Publica_v3</code> (<code>.pdf</code>, <code>.html</code>, <code>.md</code>)</td>
+<td>Este manual: PDF para leitura e impressão, HTML para o navegador, Markdown para editar.</td>
+</tr>
+<tr>
+<td><code>kit_bibliografia_generico_v2.zip</code></td>
+<td>Kit Bibliográfico: prompt para IA e scripts Python que geram a bibliografia (Seção 1 e Anexo A).</td>
+</tr>
+<tr>
+<td><code>Anexo_A_Guia_Detalhado_Kit_Bibliografico.md</code></td>
+<td>O Anexo A em arquivo separado.</td>
+</tr>
+<tr>
+<td><code>modelo-controle-bibliografico.xlsx</code></td>
+<td>Planilha-modelo de acompanhamento das buscas (Seção 2).</td>
+</tr>
+<tr>
+<td><code>Como_baixar_documentos_do_Telegram_passo_a_passo</code> (<code>.pdf</code>, <code>.html</code>, <code>.md</code>)</td>
+<td>A Seção 9.3 em arquivo separado: guia do Telegram File Downloader v1.3.0.</td>
+</tr>
+<tr>
+<td><code>auditoria_privacidade_v3.json</code></td>
+<td>Relatório da verificação automática de privacidade e coerência do pacote.</td>
+</tr>
+</tbody>
+</table></div>
+<p>O <strong>Telegram File Downloader</strong> é um aplicativo externo, distribuído pelo seu próprio repositório (<code>https://github.com/dougyfannie/telegram-file-downloader</code>); ele não vem dentro deste pacote.</p>
+<h2 class="unnumbered unlisted" id="mapa-do-manual">Mapa do manual</h2>
+<ul>
+<li><strong>Parte I — Levantamento e controle bibliográfico:</strong> Seção 1 (kit bibliográfico com IA) e Seção 2 (planilha de controle).</li>
+<li><strong>Parte II — Onde e como pesquisar:</strong> Seções 3 a 7 (diretório de fontes, consultas, catálogos, modalidades de acesso e prioridades) e Seções 8 a 14 (Internet Archive, Telegram, Discord, bibliotecas digitais e plataformas, repositórios institucionais, revistas e Google).</li>
+<li><strong>Parte III — Tratamento e preservação:</strong> Seção 15 (organização dos arquivos), Seção 16 (OCR e conversão) e Seção 17 (catalogação, backup e compartilhamento).</li>
+<li><strong>Anexos:</strong> Anexo A (manual detalhado do kit) e Anexo B (checklist de publicação e privacidade).</li>
+</ul>
+<p><strong>Fluxo resumido:</strong> gerar a bibliografia (Seção 1) → registrá-la na planilha (Seção 2) → pesquisar cada obra nas fontes (Seções 3 a 14) → organizar, tratar e preservar os arquivos (Seções 15 a 17).</p>
+<nav id="TOC" role="doc-toc">
+<h2 id="toc-title">Sumário</h2>
+<ul>
+<li><a href="#seção-1-gerar-a-bibliografia-com-o-kit-reutilizável" id="toc-seção-1-gerar-a-bibliografia-com-o-kit-reutilizável">Seção 1 — Gerar a bibliografia com o kit reutilizável</a></li>
+<li><a href="#seção-2-utilizar-a-planilha-modelo-de-controle-bibliográfico" id="toc-seção-2-utilizar-a-planilha-modelo-de-controle-bibliográfico">Seção 2 — Utilizar a planilha-modelo de controle bibliográfico</a></li>
+<li><a href="#seção-3-onde-pesquisar-diretório-de-fontes-acadêmicas" id="toc-seção-3-onde-pesquisar-diretório-de-fontes-acadêmicas">Seção 3 — Onde pesquisar: diretório de fontes acadêmicas</a></li>
+<li><a href="#seção-4-formular-consultas-bibliográficas" id="toc-seção-4-formular-consultas-bibliográficas">Seção 4 — Formular consultas bibliográficas</a></li>
+<li><a href="#seção-5-conferir-livros-e-artigos-em-catálogos" id="toc-seção-5-conferir-livros-e-artigos-em-catálogos">Seção 5 — Conferir livros e artigos em catálogos</a></li>
+<li><a href="#seção-6-diferenciar-modalidades-de-acesso" id="toc-seção-6-diferenciar-modalidades-de-acesso">Seção 6 — Diferenciar modalidades de acesso</a></li>
+<li><a href="#seção-7-priorizar-fontes-e-registrar-resultados" id="toc-seção-7-priorizar-fontes-e-registrar-resultados">Seção 7 — Priorizar fontes e registrar resultados</a></li>
+<li><a href="#seção-8-pesquisa-e-consulta-no-internet-archive" id="toc-seção-8-pesquisa-e-consulta-no-internet-archive">Seção 8 — Pesquisa e consulta no Internet Archive</a></li>
+<li><a href="#seção-9-pesquisa-bibliográfica-no-telegram" id="toc-seção-9-pesquisa-bibliográfica-no-telegram">Seção 9 — Pesquisa bibliográfica no Telegram</a></li>
+<li><a href="#seção-10-pesquisa-de-materiais-acadêmicos-no-discord" id="toc-seção-10-pesquisa-de-materiais-acadêmicos-no-discord">Seção 10 — Pesquisa de materiais acadêmicos no Discord</a></li>
+<li><a href="#seção-11-pesquisa-em-bibliotecas-digitais-e-plataformas-especializadas" id="toc-seção-11-pesquisa-em-bibliotecas-digitais-e-plataformas-especializadas">Seção 11 — Pesquisa em bibliotecas digitais e plataformas especializadas</a></li>
+<li><a href="#seção-12-repositórios-institucionais-e-portais-acadêmicos" id="toc-seção-12-repositórios-institucionais-e-portais-acadêmicos">Seção 12 — Repositórios institucionais e portais acadêmicos</a></li>
+<li><a href="#seção-13-pesquisa-diretamente-em-revistas-acadêmicas" id="toc-seção-13-pesquisa-diretamente-em-revistas-acadêmicas">Seção 13 — Pesquisa diretamente em revistas acadêmicas</a></li>
+<li><a href="#seção-14-pesquisa-avançada-no-google-para-localizar-publicações-acadêmicas" id="toc-seção-14-pesquisa-avançada-no-google-para-localizar-publicações-acadêmicas">Seção 14 — Pesquisa avançada no Google para localizar publicações acadêmicas</a></li>
+<li><a href="#seção-15-organização-dos-arquivos-bibliográficos-no-windows-macos-e-linux" id="toc-seção-15-organização-dos-arquivos-bibliográficos-no-windows-macos-e-linux">Seção 15 — Organização dos arquivos bibliográficos no Windows, macOS e Linux</a></li>
+<li><a href="#seção-16-ocr-conversão-de-formatos-e-verificação-da-qualidade-dos-documentos" id="toc-seção-16-ocr-conversão-de-formatos-e-verificação-da-qualidade-dos-documentos">Seção 16 — OCR, conversão de formatos e verificação da qualidade dos documentos</a></li>
+<li><a href="#seção-17-catalogação-cópias-de-segurança-e-compartilhamento-da-biblioteca-digital" id="toc-seção-17-catalogação-cópias-de-segurança-e-compartilhamento-da-biblioteca-digital">Seção 17 — Catalogação, cópias de segurança e compartilhamento da biblioteca digital</a></li>
+<li><a href="#anexo-a-manual-detalhado-do-kit-bibliográfico-versão-2" id="toc-anexo-a-manual-detalhado-do-kit-bibliográfico-versão-2">Anexo A — Manual detalhado do Kit Bibliográfico (versão 2)</a></li>
+<li><a href="#anexo-b-checklist-de-publicação-e-privacidade" id="toc-anexo-b-checklist-de-publicação-e-privacidade">Anexo B — Checklist de publicação e privacidade</a></li>
+</ul>
+</nav>
+<h1 id="seção-1-gerar-a-bibliografia-com-o-kit-reutilizável">Seção 1 — Gerar a bibliografia com o kit reutilizável</h1>
+<p>O <strong>Kit Bibliográfico</strong> incluído neste pacote (<code>kit_bibliografia_generico_v2.zip</code>) transforma registros fornecidos por uma IA em uma página HTML com abas por idioma, além de arquivos Markdown e TXT. Ele <strong>não pesquisa, não confere e não baixa publicações</strong>: a investigação bibliográfica é responsabilidade da IA que dispõe de pesquisa na web e, sobretudo, da conferência do pesquisador em fontes documentais. A etapa de formatação é executada por <code>gerar_bibliografia.py</code>.</p>
+<h2 id="conhecer-o-conteúdo-do-kit">1.1. Conhecer o conteúdo do kit</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Utilização</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PROMPT-MESTRE.md</code></td>
+<td>Instruções para uma IA produzir referências bibliográficas estruturadas em JSON, com <code>[TEMA]</code> e <code>[RECORTE]</code>.</td>
+</tr>
+<tr>
+<td><code>gerar_bibliografia.py</code></td>
+<td>Script Python 3 que converte o JSON em HTML e, opcionalmente, em listas MD/TXT.</td>
+</tr>
+<tr>
+<td><code>fundir_json.py</code></td>
+<td>Script Python 3 que junta os JSONs de várias rodadas de IA sem repetir referências idênticas.</td>
+</tr>
+<tr>
+<td><code>exemplo-dados.json</code></td>
+<td>Três registros fictícios para o primeiro teste.</td>
+</tr>
+<tr>
+<td><code>LEIA-ME.md</code></td>
+<td>Guia resumido com exemplos de comandos.</td>
+</tr>
+<tr>
+<td><code>exemplo-bibliografia.html</code></td>
+<td>Página HTML demonstrativa.</td>
+</tr>
+<tr>
+<td><code>exemplo-bibliografia_totais.md</code></td>
+<td>Exemplo de lista completa.</td>
+</tr>
+<tr>
+<td><code>exemplo-bibliografia_totais-simplificada.md</code> e <code>.txt</code></td>
+<td>Exemplos de lista simples.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="preparação-e-primeiro-teste">1.2. Preparação e primeiro teste</h2>
+<ol type="1">
+<li>Descompacte o ZIP numa pasta fixa, por exemplo em <strong>Documentos</strong>, e abra a pasta <code>kit_bibliografia_generico_v2</code>.</li>
+<li>Confira se o <strong>Python 3</strong> está instalado e, se necessário, instale-o:</li>
+</ol>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Abrir o terminal</th>
+<th>Conferir</th>
+<th>Instalar, se faltar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Windows 10/11</strong></td>
+<td>Menu Iniciar → <em>PowerShell</em> (ou <em>Terminal</em>)</td>
+<td><code>py -3 --version</code></td>
+<td>Instalador de python.org (marque <strong>Add python.exe to PATH</strong>) ou <code>winget install Python.Python.3.12</code></td>
+</tr>
+<tr>
+<td><strong>macOS</strong></td>
+<td>Aplicativos → Utilitários → <strong>Terminal</strong></td>
+<td><code>python3 --version</code></td>
+<td>Instalador de python.org ou <code>brew install python</code></td>
+</tr>
+<tr>
+<td><strong>Linux</strong></td>
+<td>Menu de aplicativos → <strong>Terminal</strong></td>
+<td><code>python3 --version</code></td>
+<td>Ubuntu/Debian: <code>sudo apt install python3</code></td>
+</tr>
+</tbody>
+</table></div>
+<ol start="3" type="1">
+<li>Abra o terminal <strong>dentro da pasta do kit</strong>:
+<ul>
+<li><strong>Windows:</strong> no Explorador de Arquivos, clique com o botão direito dentro da pasta e escolha <strong>Abrir no Terminal</strong> (no Windows 10: <code>Shift</code> + botão direito → <strong>Abrir janela do PowerShell aqui</strong>).</li>
+<li><strong>macOS:</strong> digite <code>cd</code> (com espaço) no Terminal, arraste a pasta do Finder para a janela e pressione Enter.</li>
+<li><strong>Linux:</strong> clique com o botão direito dentro da pasta e escolha <strong>Abrir no terminal</strong>.</li>
+</ul></li>
+<li>Execute o teste:</li>
+</ol>
+<div class="sourceCode" id="cb1"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>py <span class="op">-</span><span class="dv">3</span> gerar_bibliografia<span class="op">.</span><span class="fu">py</span> exemplo-dados<span class="op">.</span><span class="fu">json</span> <span class="op">-</span>o exemplo<span class="op">.</span><span class="fu">html</span> <span class="op">--</span>exportar-textos</span></code></pre></div>
+<div class="sourceCode" id="cb2"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> gerar_bibliografia.py exemplo-dados.json <span class="at">-o</span> exemplo.html <span class="at">--exportar-textos</span></span></code></pre></div>
+<p>A execução correta informa <code>OK · 3 referências</code> e lista os quatro arquivos criados: um HTML, um Markdown completo, um Markdown simples e um TXT simples. Abra <code>exemplo.html</code> no navegador.</p>
+<h2 id="solicitar-um-levantamento-bibliográfico-à-ia">1.3. Solicitar um levantamento bibliográfico à IA</h2>
+<ol type="1">
+<li>Abra <code>PROMPT-MESTRE.md</code>, substitua <code>[TEMA]</code> e <code>[RECORTE]</code> e cole o texto em uma IA com pesquisa na web ligada (Claude, ChatGPT, Gemini, Grok, Perplexity ou equivalente).</li>
+<li>Solicite <strong>somente JSON válido</strong>, seguindo os campos definidos no prompt, sem comentários ou blocos de Markdown em torno do JSON.</li>
+<li>Confira cada registro em editora, catálogo, periódico ou repositório. Corrija nomes, edição, ano, DOI, páginas, idiomas e duplicações antes de usar a lista.</li>
+<li>Salve o resultado em UTF-8 com o nome <code>dados.json</code> dentro da pasta do kit (Windows: Bloco de Notas → <strong>Salvar como</strong> → Codificação <strong>UTF-8</strong>; macOS: TextEdit → <strong>Formatar → Converter em Texto Simples</strong> antes de salvar; Linux: qualquer editor de texto).</li>
+</ol>
+<p>Exemplo de solicitação genérica: <code>TEMA: história da escrita. RECORTE: estudos acadêmicos de 2015 a 2026; incluir artigos e livros, indicando DOI quando houver. Devolva somente o JSON no esquema do PROMPT-MESTRE.</code></p>
+<h2 id="gerar-e-exportar-os-resultados">1.4. Gerar e exportar os resultados</h2>
+<p>Na pasta do kit, execute (no Windows, <code>py -3</code> no lugar de <code>python3</code>):</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> gerar_bibliografia.py dados.json <span class="at">-o</span> bibliografia.html <span class="at">--exportar-textos</span></span></code></pre></div>
+<p>O comando produz estes quatro arquivos:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Arquivo de saída</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bibliografia.html</code></td>
+<td>Página navegável, com abas por idioma e botões de exportação.</td>
+</tr>
+<tr>
+<td><code>bibliografia_totais.md</code></td>
+<td>Lista completa com numeração, categoria, condições de acesso e notas.</td>
+</tr>
+<tr>
+<td><code>bibliografia_totais-simplificada.md</code></td>
+<td>Somente as referências bibliográficas, uma por parágrafo.</td>
+</tr>
+<tr>
+<td><code>bibliografia_totais-simplificada.txt</code></td>
+<td>A mesma lista simples em texto puro.</td>
+</tr>
+</tbody>
+</table></div>
+<p>O argumento <code>--exportar-textos</code> salva arquivos correspondentes à aba <em>Resultados totais</em>. Para exportar <strong>um idioma específico</strong>, abra o HTML e utilize os botões da aba correspondente. A exportação simples mantém as informações bibliográficas existentes no campo <code>md</code> (inclusive DOI e URL), sem números, observações, categoria ou condição de acesso.</p>
+<p>O script avisa, sem interromper a geração, quando encontra códigos de idioma ou de acesso fora do previsto, referências vazias ou marcadas <code>NÃO CONFIRMADO</code>. Corrija o JSON e rode o comando de novo.</p>
+<h2 id="usar-o-kit-diretamente-em-claude-chatgpt-ou-outra-ia">1.5. Usar o kit diretamente em Claude, ChatGPT ou outra IA</h2>
+<p>É possível manter o conteúdo do <code>PROMPT-MESTRE.md</code> nas instruções de um projeto de IA, informando tema e recorte a cada pesquisa. Quando o JSON estiver revisado, anexe o ZIP e peça à IA <strong>com ambiente de execução de código</strong> que descompacte o arquivo, grave o JSON como <code>dados.json</code> e execute o mesmo comando Python da seção anterior. Solicite o retorno dos quatro arquivos de saída e do JSON para arquivamento. Se a ferramenta não executar código, faça a geração no computador.</p>
+<p>O projeto pode ser feito no Claude, ChatGPT, Gemini, Grok ou serviço equivalente, desde que disponha dos recursos necessários; a disponibilidade depende da conta e da configuração. O passo a passo completo está no <strong>Anexo A</strong>, seção A.4.</p>
+<h2 id="revisões-em-várias-ias-e-deduplicação">1.6. Revisões em várias IAs e deduplicação</h2>
+<p>Opcionalmente, faça três rodadas: <strong>levantamento</strong>, <strong>verificação independente</strong> e <strong>ampliação de lacunas</strong>. Mantenha <code>dados_r1.json</code>, <code>dados_r2.json</code> e <code>novos_r3.json</code> para comparar resultados. Na fusão, use o <code>fundir_json.py</code>, que elimina referências textualmente idênticas:</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> fundir_json.py dados_r2.json novos_r3.json <span class="at">-o</span> dados.json <span class="at">--sem-nao-confirmados</span></span></code></pre></div>
+<p>Revise manualmente títulos com grafias distintas, traduções, reimpressões e edições. Concordância entre duas IAs não substitui a conferência documental. Os prompts de cada rodada estão no <strong>Anexo A</strong>, seção A.6.</p>
+<h2 id="esquema-de-dados-e-solução-de-problemas">1.7. Esquema de dados e solução de problemas</h2>
+<p>Cada referência JSON usa os campos <code>sk</code> (ordenação), <code>y</code> (ano), <code>lang</code> (idioma), <code>cat</code> (categoria), <code>acc</code> (acesso), <code>md</code> (referência), <code>note</code> (observação), <code>vlang</code> (variante) e <code>he</code> (marcação de texto da direita para a esquerda). O bloco <code>meta</code> reúne o cabeçalho e as notas gerais. O script cria um molde (sem substituir um arquivo existente):</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> gerar_bibliografia.py <span class="at">--esquema</span> <span class="at">-o</span> dados.json</span></code></pre></div>
+<p>No Windows, use sempre <code>-o</code> em vez de <code>&gt; dados.json</code>: no PowerShell 5, o redirecionamento grava o arquivo em UTF-16 e o JSON deixa de ser lido.</p>
+<p>Se ocorrer <code>JSONDecodeError</code>, remova texto fora do JSON e confira vírgulas e aspas. Se faltar o script, descompacte novamente o ZIP completo. Se a página apresentar caracteres errados, confira a codificação UTF-8. Se uma aba estiver vazia, confirme os códigos de idioma nos registros. Para orientação adicional, consulte o <strong>Anexo A — Manual detalhado do Kit Bibliográfico</strong>, incluído também em arquivo separado no pacote.</p>
+<h1 id="seção-2-utilizar-a-planilha-modelo-de-controle-bibliográfico">Seção 2 — Utilizar a planilha-modelo de controle bibliográfico</h1>
+<p>O arquivo <strong><code>modelo-controle-bibliografico.xlsx</code></strong>, incluído no pacote, é uma planilha de acompanhamento da pesquisa. Ele é independente do gerador HTML: <strong>não existe importação automática do JSON ou do HTML na planilha</strong>. A transferência das referências é manual.</p>
+<h2 id="abrir-o-arquivo-e-compreender-suas-abas">2.1. Abrir o arquivo e compreender suas abas</h2>
+<p>Abra a planilha no <strong>Microsoft Excel</strong> (Windows ou macOS), no <strong>LibreOffice Calc</strong> (Windows, macOS e Linux) ou no <strong>Google Planilhas</strong> (navegador). No <strong>Numbers</strong> (macOS), o arquivo abre, mas as listas suspensas e a formatação condicional podem não ser preservadas. As abas são:</p>
+<ul>
+<li><strong>Controle bibliográfico</strong>: modelo principal, com cabeçalho, filtros ativados, listas suspensas e 500 linhas prontas para preencher. As células M1:N9 mostram totais automáticos por status.</li>
+<li><strong>Exemplos fictícios</strong>: demonstra os cinco status de acompanhamento sem utilizar dados pessoais ou publicações reais.</li>
+<li><strong>Instruções</strong>: guia rápido incorporado à planilha.</li>
+</ul>
+<p>Salve imediatamente uma cópia com nome descritivo, por exemplo <code>Controle_Bibliografico_Historia_da_Escrita.xlsx</code>, mantendo o modelo original intacto.</p>
+<h2 id="preencher-as-onze-colunas">2.2. Preencher as onze colunas</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Coluna</th>
+<th>Campo</th>
+<th>O que registrar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Autor (sobrenome)</td>
+<td>Sobrenome ou entrada principal da publicação.</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Título (obra)</td>
+<td>Título e subtítulo; diferencie edições quando necessário.</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Ano</td>
+<td>Ano de publicação.</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Status</td>
+<td>Um dos cinco valores da lista suspensa (Seção 2.4).</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Arquivo Local</td>
+<td>Nome exato do arquivo recebido e conferido, quando houver; de preferência com o caminho relativo (Seção 15).</td>
+</tr>
+<tr>
+<td>F</td>
+<td>Link Remoto / Busca</td>
+<td>URL da editora, catálogo, repositório ou consulta realizada; DOI ou Stable URL.</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Referência Completa (ABNT)</td>
+<td>Referência bibliográfica verificada, proveniente do kit ou da fonte.</td>
+</tr>
+<tr>
+<td>H</td>
+<td>Tipo</td>
+<td>Livro, artigo, capítulo, tese, dissertação etc.</td>
+</tr>
+<tr>
+<td>I</td>
+<td>Língua</td>
+<td>Idioma da publicação.</td>
+</tr>
+<tr>
+<td>J</td>
+<td>Acesso Original</td>
+<td>Condição editorial, pela lista suspensa: <strong>Indefinido</strong>, <strong>Aberto</strong>, <strong>Parcial</strong>, <strong>Fechado</strong> ou <strong>Impresso</strong> (os mesmos valores do campo <code>acc</code> do kit).</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Observações</td>
+<td>DOI, Stable URL, assinatura ou acesso institucional exigido, lacunas, versões, OCR e pendências.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="passar-a-bibliografia-do-kit-para-a-planilha">2.3. Passar a bibliografia do kit para a planilha</h2>
+<ol type="1">
+<li>Abra <code>bibliografia_totais-simplificada.txt</code> (ou <code>.md</code>), gerado no kit.</li>
+<li>Insira <strong>uma obra por linha</strong> na aba <em>Controle bibliográfico</em>.</li>
+<li>Copie a referência completa e revisada para a <strong>coluna G</strong>; preencha A, B, C e H a partir da mesma referência.</li>
+<li>Informe o idioma em I. Na coluna J, use o valor de <code>acc</code> do kit como ponto de partida, mas mantenha <strong>Indefinido</strong> até verificá-lo na fonte original. Condições como assinatura ou acesso institucional vão em <strong>Observações</strong>.</li>
+<li>Inicie a coluna D como <strong>Indefinido</strong>; se a pesquisa já começou, escolha o status real correspondente.</li>
+<li>Ao pesquisar, complete F com a fonte e E com o nome local quando um arquivo for obtido de forma autorizada.</li>
+</ol>
+<p><strong>Importante:</strong> não cole a lista simples inteira numa única célula e não presuma que o gerador preenche as demais colunas. A planilha não converte automaticamente referências textuais em registros estruturados.</p>
+<h2 id="entender-os-cinco-status">2.4. Entender os cinco status</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Status</th>
+<th>Quando utilizar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Indefinido</strong></td>
+<td>Referência cadastrada, busca ainda não iniciada.</td>
+</tr>
+<tr>
+<td><strong>Não encontrado</strong></td>
+<td>Pesquisa realizada, sem localização satisfatória nas fontes verificadas.</td>
+</tr>
+<tr>
+<td><strong>Encontrado</strong></td>
+<td>Registro, referência ou texto consultável identificado, mas sem arquivo local autorizado e conferido.</td>
+</tr>
+<tr>
+<td><strong>Baixado</strong></td>
+<td>Arquivo local obtido legalmente e verificado quanto à integridade e à identidade bibliográfica.</td>
+</tr>
+<tr>
+<td><strong>Indisponível</strong></td>
+<td>Material identificado, mas não acessível nas condições efetivas, por exemplo por restrição de acesso ou retirada.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Uma obra encontrada no Perlego ou em empréstimo temporário não se torna automaticamente <strong>Baixado</strong>. Da mesma forma, <strong>Acesso Original</strong> (coluna J) descreve condições editoriais, enquanto <strong>Status</strong> (coluna D) descreve o andamento da pesquisa. No resumo M1:N9, <strong>Total de pendências</strong> soma tudo o que não está <strong>Baixado</strong>, inclusive as linhas sem status.</p>
+<h2 id="pesquisar-filtrar-e-retomar-a-pesquisa">2.5. Pesquisar, filtrar e retomar a pesquisa</h2>
+<p>Os filtros já vêm ativados no cabeçalho: clique na seta de uma coluna para ver, por exemplo, apenas <code>Indefinido</code>, apenas <code>Não encontrado</code>, um idioma ou um tipo de material. Para exibir novamente todas as obras, limpe os filtros (Excel: <strong>Dados → Limpar</strong>; LibreOffice: <strong>Dados → Mais filtros → Redefinir filtro</strong>; Google Planilhas: menu do filtro → <strong>Selecionar tudo</strong>). Linhas ocultas por filtragem não foram excluídas. Não altere os nomes dos cinco status, para não comprometer as listas suspensas e os totais.</p>
+<h2 id="concluir-e-compartilhar">2.6. Concluir e compartilhar</h2>
+<p>Ao concluir cada linha, confirme os dados da referência, abra e verifique o arquivo quando houver, registre a URL de origem e anote restrições de licença ou de distribuição. Mantenha no compartilhamento público apenas uma <strong>cópia do modelo em branco ou com exemplos fictícios</strong>; a planilha preenchida pelo pesquisador pode incluir registros pessoais ou contextos de pesquisa privada.</p>
+<h1 id="seção-3-onde-pesquisar-diretório-de-fontes-acadêmicas">Seção 3 — Onde pesquisar: diretório de fontes acadêmicas</h1>
+<p>Esta seção reúne fontes para localizar <strong>livros, capítulos, artigos, teses, dissertações, periódicos e documentos históricos</strong>. Nem toda plataforma oferece o texto integral: algumas <strong>indexam referências</strong>, outras <strong>hospedam arquivos</strong>, outras exigem <strong>assinatura ou vínculo institucional</strong>. As Seções 8 a 14 detalham o uso das principais.</p>
+<h2 id="como-escolher-onde-pesquisar">3.1. Como escolher onde pesquisar</h2>
+<ol type="1">
+<li>Abra a planilha de controle bibliográfico e selecione uma referência com status <strong>Indefinido</strong> ou <strong>Não encontrado</strong>.</li>
+<li>Copie o <strong>sobrenome</strong> do autor e <strong>duas ou três palavras distintivas</strong> do título.</li>
+<li>Monte a consulta conforme a <strong>Seção 4</strong>: o padrão geral é <code>&quot;SOBRENOME&quot; AND &quot;PALAVRAS DO TÍTULO&quot;</code>, com <code>AND &quot;ANO&quot;</code> opcional, ajustado à sintaxe de cada plataforma.</li>
+<li>Examine os resultados, conferindo <strong>autor, título, ano, edição, DOI/ISBN</strong> e, quando possível, a fonte editorial.</li>
+<li>Registre a página encontrada na coluna <strong>Link Remoto / Busca</strong> da planilha; depois de obter e conferir um arquivo autorizado, preencha <strong>Arquivo Local</strong> e altere o status para <strong>Baixado</strong>.</li>
+<li>Se não encontrar o texto integral, siga a <strong>Seção 3.9</strong>.</li>
+</ol>
+<h2 id="buscadores-acadêmicos-globais-e-catálogos">3.2. Buscadores acadêmicos globais e catálogos</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Plataforma</th>
+<th>Uso principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://scholar.google.com/">Google Acadêmico</a></td>
+<td>Busca abrangente por artigos, capítulos, livros e citações.</td>
+</tr>
+<tr>
+<td><a href="https://www.semanticscholar.org/">Semantic Scholar</a></td>
+<td>Busca e descoberta de publicações científicas.</td>
+</tr>
+<tr>
+<td><a href="https://www.base-search.net/">BASE</a></td>
+<td>Pesquisa em recursos acadêmicos e repositórios.</td>
+</tr>
+<tr>
+<td><a href="https://core.ac.uk/">CORE</a></td>
+<td>Descoberta de textos depositados em acesso aberto.</td>
+</tr>
+<tr>
+<td><a href="https://openalex.org/">OpenAlex</a></td>
+<td>Catálogo aberto de obras, autores, instituições e citações.</td>
+</tr>
+<tr>
+<td><a href="https://www.dimensions.ai/">Dimensions</a></td>
+<td>Descoberta de publicações e relações entre resultados de pesquisa.</td>
+</tr>
+<tr>
+<td><a href="https://search.worldcat.org/">WorldCat</a></td>
+<td>Localização de exemplares físicos e digitais em bibliotecas.</td>
+</tr>
+<tr>
+<td><a href="https://www.science.gov/">Science.gov</a></td>
+<td>Pesquisa em fontes científicas de órgãos federais dos EUA.</td>
+</tr>
+<tr>
+<td><a href="https://search.crossref.org/">Crossref Metadata Search</a></td>
+<td>Identificação e conferência de DOI e metadados (Seção 13).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bases-e-editoras-com-conteúdo-aberto-eou-por-assinatura">3.3. Bases e editoras com conteúdo aberto e/ou por assinatura</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Plataforma</th>
+<th>Enfoque</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.jstor.org/">JSTOR</a></td>
+<td>Humanidades, ciências sociais, periódicos e livros (Seção 11.1).</td>
+</tr>
+<tr>
+<td><a href="https://www.perlego.com/">Perlego</a></td>
+<td>Biblioteca digital por assinatura, semelhante a um serviço de streaming de livros (Seção 11.2).</td>
+</tr>
+<tr>
+<td><a href="https://www.scopus.com/">Scopus</a></td>
+<td>Indexação, resumos e citações.</td>
+</tr>
+<tr>
+<td><a href="https://www.webofscience.com/">Web of Science</a></td>
+<td>Indexação, citações e análise bibliométrica.</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/">ScienceDirect</a></td>
+<td>Revistas e livros da Elsevier.</td>
+</tr>
+<tr>
+<td><a href="https://link.springer.com/">Springer Nature Link</a></td>
+<td>Revistas, livros e capítulos acadêmicos.</td>
+</tr>
+<tr>
+<td><a href="https://onlinelibrary.wiley.com/">Wiley Online Library</a></td>
+<td>Conteúdo acadêmico multidisciplinar.</td>
+</tr>
+<tr>
+<td><a href="https://ieeexplore.ieee.org/">IEEE Xplore</a></td>
+<td>Engenharia, computação e tecnologia.</td>
+</tr>
+<tr>
+<td><a href="https://dl.acm.org/">ACM Digital Library</a></td>
+<td>Computação, conferências e periódicos.</td>
+</tr>
+<tr>
+<td><a href="https://www.ebsco.com/products/research-databases">EBSCOhost</a></td>
+<td>Busca em bases contratadas por bibliotecas.</td>
+</tr>
+<tr>
+<td><a href="https://www.proquest.com/">ProQuest</a></td>
+<td>Periódicos, jornais, teses e dissertações.</td>
+</tr>
+<tr>
+<td><a href="https://muse.jhu.edu/">Project MUSE</a></td>
+<td>Humanidades e ciências sociais.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Acesso institucional:</strong> o Portal de Periódicos da CAPES reúne recursos disponíveis a instituições participantes. O acesso remoto a conteúdos contratados pode exigir autenticação institucional via CAFe; o acesso ao portal não garante que todas as publicações estejam liberadas para qualquer visitante (Seção 12.3).</p>
+<h2 id="brasil-e-américa-latina">3.4. Brasil e América Latina</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Plataforma</th>
+<th>Uso principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.periodicos.capes.gov.br/">Portal de Periódicos CAPES</a></td>
+<td>Pesquisa e acesso a bases, periódicos e livros, segundo as condições de cada instituição.</td>
+</tr>
+<tr>
+<td><a href="https://scielo.org/">SciELO</a></td>
+<td>Periódicos científicos de diversos países.</td>
+</tr>
+<tr>
+<td><a href="https://bdtd.ibict.br/">BDTD</a></td>
+<td>Teses e dissertações de instituições brasileiras.</td>
+</tr>
+<tr>
+<td><a href="https://oasisbr.ibict.br/">Oasisbr</a></td>
+<td>Produção científica em repositórios e fontes abertas.</td>
+</tr>
+<tr>
+<td><a href="https://www.redalyc.org/">Redalyc</a></td>
+<td>Periódicos de acesso aberto, sobretudo ibero-americanos.</td>
+</tr>
+<tr>
+<td><a href="https://www.lareferencia.info/">LA Referencia</a></td>
+<td>Rede latino-americana de repositórios.</td>
+</tr>
+<tr>
+<td><a href="https://bvsalud.org/">BVS</a></td>
+<td>Literatura científica e técnica em saúde.</td>
+</tr>
+<tr>
+<td><a href="http://www.dominiopublico.gov.br/">Portal Domínio Público</a></td>
+<td>Obras em domínio público ou disponibilizadas com autorização.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="acesso-aberto-preprints-e-diretórios">3.5. Acesso aberto, preprints e diretórios</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Plataforma</th>
+<th>Uso principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/">arXiv</a></td>
+<td>Preprints principalmente de física, matemática e áreas afins.</td>
+</tr>
+<tr>
+<td><a href="https://www.biorxiv.org/">bioRxiv</a> / <a href="https://www.medrxiv.org/">medRxiv</a></td>
+<td>Preprints em biologia e saúde; podem não ter revisão por pares.</td>
+</tr>
+<tr>
+<td><a href="https://www.ssrn.com/">SSRN</a></td>
+<td>Trabalhos em ciências sociais, direito e outras áreas.</td>
+</tr>
+<tr>
+<td><a href="https://doaj.org/">DOAJ</a></td>
+<td>Diretório de periódicos em acesso aberto.</td>
+</tr>
+<tr>
+<td><a href="https://www.doabooks.org/">DOAB</a></td>
+<td>Diretório de livros acadêmicos de acesso aberto.</td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/">PubMed Central</a></td>
+<td>Texto integral de literatura biomédica.</td>
+</tr>
+<tr>
+<td><a href="https://eric.ed.gov/">ERIC</a></td>
+<td>Literatura de pesquisa em educação.</td>
+</tr>
+<tr>
+<td><a href="https://zenodo.org/">Zenodo</a></td>
+<td>Publicações, conjuntos de dados e outros produtos de pesquisa.</td>
+</tr>
+<tr>
+<td><a href="https://hal.science/">HAL</a></td>
+<td>Repositório multidisciplinar, especialmente europeu.</td>
+</tr>
+<tr>
+<td><a href="https://unpaywall.org/">Unpaywall</a></td>
+<td>Indica, a partir do DOI, cópias de acesso aberto em fontes autorizadas.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bibliotecas-digitais-e-acervos-históricos">3.6. Bibliotecas digitais e acervos históricos</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Plataforma</th>
+<th>Uso principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://archive.org/">Internet Archive</a></td>
+<td>Textos, livros digitalizados e outros materiais, com modalidades variáveis de consulta e empréstimo (Seção 8).</td>
+</tr>
+<tr>
+<td><a href="https://scholar.archive.org/">Internet Archive Scholar</a></td>
+<td>Busca no texto integral de artigos e documentos acadêmicos preservados pelo Internet Archive.</td>
+</tr>
+<tr>
+<td><a href="https://web.archive.org/">Wayback Machine</a></td>
+<td>Versões preservadas de páginas e sites; útil para recuperar páginas de revistas ou repositórios que saíram do ar.</td>
+</tr>
+<tr>
+<td><a href="https://www.hathitrust.org/">HathiTrust</a></td>
+<td>Livros digitalizados, com condições de visualização variáveis.</td>
+</tr>
+<tr>
+<td><a href="https://www.gutenberg.org/">Project Gutenberg</a></td>
+<td>Livros eletrônicos, com ênfase em domínio público.</td>
+</tr>
+<tr>
+<td><a href="https://www.europeana.eu/">Europeana</a></td>
+<td>Patrimônio cultural digital europeu.</td>
+</tr>
+<tr>
+<td><a href="https://gallica.bnf.fr/">Gallica</a></td>
+<td>Acervos da Biblioteca Nacional da França.</td>
+</tr>
+<tr>
+<td><a href="https://www.loc.gov/collections/world-digital-library/">World Digital Library — acervo histórico</a></td>
+<td>Coleção hoje hospedada na Library of Congress; o projeto deixou de operar como site independente em 2021.</td>
+</tr>
+</tbody>
+</table></div>
+<p>O Wayback Machine não se confunde com a busca de livros e documentos do acervo principal do Internet Archive: na página inicial de <code>archive.org</code>, são campos de pesquisa diferentes.</p>
+<h2 id="especializadas-em-ciências-humanas">3.7. Especializadas em Ciências Humanas</h2>
+<h3 id="religião-teologia-e-textos-religiosos">Religião, Teologia e textos religiosos</h3>
+<p><a href="https://www.atla.com/">Atla Religion Database</a>, <a href="https://ixtheo.de/">Index Theologicus (IxTheo)</a>, Religious and Theological Abstracts, <a href="https://www.globethics.net/">Globethics</a>, <a href="https://sacred-texts.com/">Sacred Texts</a>, <a href="https://www.sefaria.org/">Sefaria</a>, <a href="https://quran.com/">Quran.com</a>, <a href="https://www.altafsir.com/">Altafsir</a>, <a href="https://www.cbeta.org/">CBETA</a> e Access to Insight. Repositórios institucionais e revistas das faculdades e universidades também devem ser pesquisados.</p>
+<h3 id="literatura-crítica-literária-e-estudos-culturais">Literatura, crítica literária e estudos culturais</h3>
+<p>MLA International Bibliography, Literature Online (LION), Project MUSE, <a href="https://www.persee.fr/">Persée</a>, <a href="https://digital.bbm.usp.br/">Biblioteca Brasiliana Guita e José Mindlin</a>, <a href="https://www.cervantesvirtual.com/">Biblioteca Virtual Miguel de Cervantes</a>, <a href="https://bndigital.bn.gov.br/">Biblioteca Nacional Digital</a> e Portal Domínio Público.</p>
+<h3 id="filologia-linguística-e-estudos-clássicos">Filologia, linguística e estudos clássicos</h3>
+<p>L’Année Philologique, <a href="https://www.perseus.tufts.edu/">Perseus Digital Library</a>, <a href="https://stephanus.tlg.uci.edu/">Thesaurus Linguae Graecae</a>, PHI Latin Texts, LLBA, <a href="https://glottolog.org/">Glottolog</a>, Biblioteca Digital Curt Nimuendajú e <a href="https://www.trismegistos.org/">Trismegistos</a>.</p>
+<h3 id="agregadores-europeus-e-edições-históricas">Agregadores europeus e edições históricas</h3>
+<p><a href="https://www.openedition.org/">OpenEdition</a>, <a href="https://www.digizeitschriften.de/">DigiZeitschriften</a> e <a href="https://www.mgh.de/">Monumenta Germaniae Historica</a>.</p>
+<p><strong>Importante:</strong> algumas bases especializadas identificam referências ou oferecem ferramentas de leitura, mas não disponibilizam o arquivo integral para download.</p>
+<h2 id="redes-acadêmicas-comunidades-e-plataformas-alternativas">3.8. Redes acadêmicas, comunidades e plataformas alternativas</h2>
+<ul>
+<li><strong>Redes de pesquisadores:</strong> <a href="https://www.researchgate.net/">ResearchGate</a> e <a href="https://www.academia.edu/">Academia.edu</a>, onde pode haver versões depositadas pelos autores ou opções para solicitar textos.</li>
+<li><strong>Compartilhamento e publicações digitais:</strong> <a href="https://www.scribd.com/">Scribd</a> (Seção 11.3), <a href="https://www.slideshare.net/">SlideShare</a>, Docero, Passei Direto, <a href="https://issuu.com/">Issuu</a>, <a href="https://www.calameo.com/">Calaméo</a> e <a href="https://www.studocu.com/">Studocu</a>. Verifique qualidade bibliográfica, procedência, direitos e condições de acesso.</li>
+<li><strong>Comunidades:</strong> grupos e canais do Telegram (Seção 9) e servidores do Discord (Seção 10).</li>
+<li><strong>Agregadores não oficiais frequentemente associados a acervos não autorizados:</strong> Anna’s Archive, Sci-Hub, Library Genesis e Z-Library (Seções 11.4 a 11.6). A presença de um título nesses catálogos não prova a legitimidade da disponibilização nem a segurança do arquivo.</li>
+</ul>
+<h2 id="quando-o-arquivo-não-estiver-disponível">3.9. Quando o arquivo não estiver disponível</h2>
+<ol type="1">
+<li>Procure pelo <strong>DOI</strong> ou pelo título no <a href="https://unpaywall.org/">Unpaywall</a>, que indica cópias de acesso aberto disponibilizadas em fontes autorizadas.</li>
+<li>Consulte repositórios da universidade do autor, a página oficial do periódico e o catálogo da biblioteca.</li>
+<li>Verifique se existe uma versão <strong>preprint</strong> ou <strong>postprint</strong> disponibilizada legitimamente.</li>
+<li>Solicite uma cópia ao autor, ou consulte os serviços de empréstimo entre bibliotecas e de empréstimo digital autorizados.</li>
+<li>Se não houver acesso, preserve o registro bibliográfico na planilha, atualizando o status para <strong>Encontrado</strong> ou <strong>Indisponível</strong>, conforme o caso; não registre como <strong>Baixado</strong> um arquivo não obtido.</li>
+</ol>
+<p>A lista completa de alternativas está na Seção 11.8.</p>
+<h2 id="observações-sobre-este-diretório">3.10. Observações sobre este diretório</h2>
+<p>As fontes foram organizadas a partir de uma lista preliminar e conferidas pontualmente; <strong>isso não significa que a operação, a disponibilidade, os preços ou os acervos de todos os serviços tenham sido verificados individualmente</strong>. Endereços e condições de acesso mudam com frequência.</p>
+<p>Fontes oficiais consultadas para pontos específicos (26/11/2026):</p>
+<ul>
+<li><a href="https://support.jstor.org/hc/en-us/articles/360000063528-An-Introduction-to-Searching-on-JSTOR">JSTOR — Introduction to Searching</a></li>
+<li><a href="https://www.periodicos.capes.gov.br/images/documents/Orientacoes_para_o_acesso_remoto_via_CAFe.pdf">Portal CAPES — acesso remoto via CAFe</a></li>
+<li><a href="https://www.bdtd.ibict.br/">BDTD — site do Ibict</a></li>
+<li><a href="https://www.loc.gov/collections/world-digital-library/about-this-collection/">Library of Congress — World Digital Library</a></li>
+<li><a href="https://unpaywall.org/faq">Unpaywall — FAQ</a></li>
+</ul>
+<h1 id="seção-4-formular-consultas-bibliográficas">Seção 4 — Formular consultas bibliográficas</h1>
+<h2 id="pesquisar-com-o-mínimo-necessário">4.1. Pesquisar com o mínimo necessário</h2>
+<p>Comece com o sobrenome do autor + duas ou três palavras distintivas do título. Acrescente o ano quando houver resultados demais. Experimente também o título completo entre aspas, variantes de transliteração e, quando aplicável, palavras em outros idiomas.</p>
+<p><strong>Padrão geral:</strong> <code>&quot;SOBRENOME&quot; AND &quot;PALAVRAS DO TÍTULO&quot;</code> — e, opcionalmente, <code>AND &quot;ANO&quot;</code>.</p>
+<p><strong>Exemplo:</strong> <code>&quot;Cross&quot; AND &quot;Canaanite Myth&quot; AND &quot;1973&quot;</code></p>
+<h2 id="adaptar-o-padrão-a-cada-plataforma">4.2. Adaptar o padrão a cada plataforma</h2>
+<p>O significado de <code>AND</code>, <code>OR</code>, aspas e outros operadores depende de cada plataforma:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Onde</th>
+<th>Como escrever a consulta</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet Archive (Seção 8)</td>
+<td>Aceita aspas e <code>AND</code> em maiúsculas</td>
+<td><code>&quot;Cross&quot; AND &quot;Canaanite Myth&quot;</code></td>
+</tr>
+<tr>
+<td>JSTOR (Seção 11.1)</td>
+<td>Aspas e <code>AND</code> na busca por palavras-chave; ou <strong>Advanced Search</strong></td>
+<td><code>&quot;Cross&quot; AND &quot;Canaanite Myth&quot;</code></td>
+</tr>
+<tr>
+<td>Google e Google Acadêmico (Seção 14)</td>
+<td>Termos separados por espaço; <code>AND</code> é desnecessário</td>
+<td><code>&quot;Cross&quot; &quot;Canaanite Myth&quot; 1973</code></td>
+</tr>
+<tr>
+<td>Repositórios e revistas (Seções 12 e 13)</td>
+<td>Varia; prefira os campos separados de autor e título</td>
+<td>autor: <code>Cross</code> · título: <code>Canaanite Myth</code></td>
+</tr>
+<tr>
+<td>Telegram — pesquisa da conversa (Seção 9.1)</td>
+<td>Uma palavra ou expressão simples</td>
+<td><code>Canaanite</code></td>
+</tr>
+<tr>
+<td>Telegram File Downloader (Seção 9.3)</td>
+<td>Palavras separadas por espaço, <strong>sem</strong> <code>AND</code>, <code>OR</code> ou aspas; todas devem estar no nome do arquivo</td>
+<td><code>canaanite myth</code></td>
+</tr>
+<tr>
+<td>Discord (Seção 10)</td>
+<td>Palavras simples e filtros nativos (<code>in:</code>, <code>has:</code>)</td>
+<td><code>Canaanite has:file</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="refinar-e-conferir">4.3. Refinar e conferir</h2>
+<p>Diferencie livros de resenhas, apresentações, sumários e registros de catálogo. Compare a autoria, o ano, a editora, o ISBN/DOI, a extensão e a edição. Se não localizar o arquivo, registre a referência e continue a busca em um repositório ou biblioteca.</p>
+<h1 id="seção-5-conferir-livros-e-artigos-em-catálogos">Seção 5 — Conferir livros e artigos em catálogos</h1>
+<p>Pesquise em catálogos bibliográficos, Google Acadêmico, WorldCat, OpenAlex ou páginas de editoras para confirmar os metadados. Uma ficha de catálogo pode identificar a obra mesmo quando o texto integral não está disponível.</p>
+<p>Registre o identificador persistente disponível: DOI para artigos, ISBN para livros ou endereço permanente do catálogo. Uma obra <strong>localizada</strong> não deve ser marcada como <strong>Baixado</strong> se você ainda não recebeu e conferiu um arquivo autorizado.</p>
+<h1 id="seção-6-diferenciar-modalidades-de-acesso">Seção 6 — Diferenciar modalidades de acesso</h1>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Modalidade</th>
+<th>O que significa para a pesquisa</th>
+<th>Na planilha (coluna J / Observações)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Acesso aberto</td>
+<td>Consulta e eventual download conforme a licença</td>
+<td><strong>Aberto</strong></td>
+</tr>
+<tr>
+<td>Domínio público</td>
+<td>Uso condicionado à legislação e à edição específica</td>
+<td><strong>Aberto</strong>; anote “domínio público”</td>
+</tr>
+<tr>
+<td>Prévia ou empréstimo digital</td>
+<td>Acesso parcial ou temporário, sujeito a prazo e restrições</td>
+<td><strong>Parcial</strong>; anote a modalidade</td>
+</tr>
+<tr>
+<td>Institucional</td>
+<td>Acesso vinculado a biblioteca ou instituição</td>
+<td><strong>Fechado</strong>; anote “acesso institucional”</td>
+</tr>
+<tr>
+<td>Assinatura</td>
+<td>Leitura disponibilizada mediante contrato</td>
+<td><strong>Fechado</strong>; anote o serviço</td>
+</tr>
+<tr>
+<td>Somente impresso</td>
+<td>Sem cópia digital conhecida</td>
+<td><strong>Impresso</strong></td>
+</tr>
+<tr>
+<td>Registro bibliográfico</td>
+<td>Metadados existentes, sem garantia de texto integral</td>
+<td><strong>Indefinido</strong> até verificar</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ao utilizar serviços com leitura apenas em aplicativo, conserve o link, a referência e a anotação de disponibilidade. Não transforme empréstimos temporários em arquivos permanentes nem redistribua cópias em desacordo com as regras do serviço.</p>
+<h1 id="seção-7-priorizar-fontes-e-registrar-resultados">Seção 7 — Priorizar fontes e registrar resultados</h1>
+<ol type="1">
+<li>Consulte primeiro fontes oficiais e de acesso aberto.</li>
+<li>Procure repositórios institucionais e bibliotecas digitais.</li>
+<li>Verifique catálogos, bases por assinatura e empréstimo.</li>
+<li>Utilize redes acadêmicas, comunidades e plataformas de terceiros apenas conforme suas condições de acesso e direitos de uso.</li>
+<li>Confira os metadados, salve o link de origem e atualize a planilha.</li>
+</ol>
+<p><strong>Regra operacional:</strong> o status deve descrever o resultado efetivamente confirmado, não o resultado esperado.</p>
+<h1 id="seção-8-pesquisa-e-consulta-no-internet-archive">Seção 8 — Pesquisa e consulta no Internet Archive</h1>
+<p><strong>Site:</strong> https://archive.org/</p>
+<h2 id="localizar-a-publicação">8.1. Localizar a publicação</h2>
+<p>Abra o Internet Archive e use o campo de pesquisa do acervo (não o do Wayback Machine). Pesquise pelo sobrenome do autor e parte do título, no padrão da Seção 4 — por exemplo, <code>&quot;Cross&quot; AND &quot;Canaanite Myth&quot;</code>. Examine os resultados e abra o registro correto. Verifique os metadados e compare-os com a referência registrada na planilha.</p>
+<h2 id="identificar-as-opções-disponíveis">8.2. Identificar as opções disponíveis</h2>
+<p>Na página do item, procure <strong>Download Options</strong>. Quando houver PDF ou EPUB de acesso aberto, escolha o formato apropriado. A opção <strong>Show All</strong> exibe a listagem técnica de todos os arquivos do item, sem alterar suas permissões de uso. Muitos livros digitalizados já trazem PDF com OCR.</p>
+<h2 id="diferenciar-acesso-aberto-e-empréstimo">8.3. Diferenciar acesso aberto e empréstimo</h2>
+<p>Os botões <strong>Borrow</strong>, <strong>Borrow for 14 days</strong>, <strong>Return now</strong> e os avisos de indisponibilidade indicam condições distintas:</p>
+<ul>
+<li><strong>Acesso aberto:</strong> o item exibe as opções de download sem exigir empréstimo.</li>
+<li><strong>Empréstimo de 1 hora:</strong> leitura apenas no navegador (BookReader), renovável. Nem todo item oferece essa modalidade.</li>
+<li><strong>Empréstimo de 14 dias:</strong> leitura no navegador ou, quando oferecido, download de um arquivo <strong>criptografado</strong> (LCP) para leitores compatíveis, como o <a href="https://thorium.edrlab.org/">Thorium Reader</a> (Windows, macOS e Linux). O arquivo deixa de abrir quando o empréstimo termina.</li>
+<li><strong>Lista de espera:</strong> quando todas as cópias estão emprestadas.</li>
+</ul>
+<p>É preciso ter uma conta gratuita no Internet Archive para emprestar. Empréstimo não equivale a licença para manter ou distribuir cópias permanentes. Instruções oficiais: https://help.archive.org/help/borrowing-from-the-lending-library/</p>
+<h2 id="extensão-opcional-de-navegador">8.4. Extensão opcional de navegador</h2>
+<p>Há uma extensão de terceiros denominada <strong>Internet Archive Downloader</strong>, documentada em https://github.com/elementdavv/internet_archive_downloader, para Chrome, Edge e Firefox. Seu uso e sua compatibilidade dependem da versão do navegador, das políticas de instalação, do tipo de item e das autorizações de acesso. O manual não exige sua instalação nem detalha seu uso, e não orienta modificações nas políticas de segurança do navegador. Use-a somente nos limites das condições do Internet Archive.</p>
+<h2 id="conferir-o-arquivo">8.5. Conferir o arquivo</h2>
+<p>Se um download autorizado for concluído, abra o PDF ou EPUB e verifique título, número de páginas, legibilidade, presença de páginas ausentes e possibilidade de pesquisar o texto (Seção 16.2). Um PDF selecionável pode conter OCR imperfeito. Registre <strong>Arquivo Local</strong>, <strong>Link Remoto / Busca</strong> e o status correto na planilha. Um item disponível apenas por empréstimo fica como <strong>Encontrado</strong>, com a modalidade anotada em <strong>Observações</strong>.</p>
+<h1 id="seção-9-pesquisa-bibliográfica-no-telegram">Seção 9 — Pesquisa bibliográfica no Telegram</h1>
+<p><strong>Objetivo.</strong> Localizar referências e, quando permitido, documentos publicados em grupos e canais do Telegram e registrar os resultados na planilha de controle bibliográfico. A seção traz a pesquisa manual (9.1), uma lista ilustrativa de comunidades (9.2) e um guia completo, que pode ser lido sozinho, para usar o aplicativo <strong>Telegram File Downloader</strong> no Windows, no macOS ou no Linux (9.3).</p>
+<h2 id="pesquisa-manual-pelo-telegram">9.1. Pesquisa manual pelo Telegram</h2>
+<ol type="1">
+<li>Abra um grupo ou canal ao qual sua conta tenha acesso e use a lupa de pesquisa da conversa (no computador, também <code>Ctrl + F</code> no Windows e no Linux ou <code>Command + F</code> no macOS).</li>
+<li>Procure primeiro pelo sobrenome do autor, depois por palavras distintivas do título ou do nome do arquivo. Nos aplicativos, a aba <strong>Arquivos</strong> (ou <strong>Files</strong>) do perfil do grupo lista apenas os documentos.</li>
+<li>Confira a identificação da publicação em fontes acadêmicas, editoras ou catálogos.</li>
+<li>Quando o arquivo estiver legitimamente disponível, salve-o e confira o conteúdo. Na planilha, registre o endereço da mensagem e o nome do arquivo; use <code>Encontrado</code> para um resultado ainda não baixado e <code>Baixado</code> após conferir o arquivo.</li>
+</ol>
+<h2 id="catálogo-ilustrativo-de-comunidades">9.2. Catálogo ilustrativo de comunidades</h2>
+<p>Os identificadores abaixo foram transcritos de capturas de consulta e servem para orientar a pesquisa; <strong>não são uma lista garantidamente acessível</strong>, e a possibilidade de obter documentos depende das permissões e dos direitos aplicáveis. Os números são os IDs <strong>exibidos</strong> nas capturas, aceitos diretamente pelo Telegram File Downloader. Usernames marcados “—” não constavam das capturas; o da última linha estava cortado e precisa ser confirmado no próprio Telegram.</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Nome exibido</th>
+<th>Tipo</th>
+<th>Username</th>
+<th>ID exibido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LIVROS BÍBLICOS DIGITAIS</td>
+<td>Supergrupo</td>
+<td>livrosbiblicosdigitais</td>
+<td>1413654120</td>
+</tr>
+<tr>
+<td>בית המדרש ספרי קודש</td>
+<td>Supergrupo</td>
+<td>SifreiKodesh</td>
+<td>1274127656</td>
+</tr>
+<tr>
+<td>VEM PARA E.B.D. Escola Bíblica Dominical</td>
+<td>Canal</td>
+<td>vempraescoladominical</td>
+<td>2049946808</td>
+</tr>
+<tr>
+<td>100.000 LIBROS CRISTIANOS</td>
+<td>Canal</td>
+<td>libros_cristianos_Bpb</td>
+<td>1968101143</td>
+</tr>
+<tr>
+<td>Theological Library</td>
+<td>Canal</td>
+<td>—</td>
+<td>2205662427</td>
+</tr>
+<tr>
+<td>druid 1</td>
+<td>Canal</td>
+<td>arteume1</td>
+<td>1290227747</td>
+</tr>
+<tr>
+<td>Biblioteca Teológica apologética escola do deserto 1</td>
+<td>Canal</td>
+<td>cmu1169</td>
+<td>1493414035</td>
+</tr>
+<tr>
+<td>LIVRARIA TEOLÓGICA DIGITAL</td>
+<td>Canal</td>
+<td>—</td>
+<td>1244432180</td>
+</tr>
+<tr>
+<td>Biblioteca de teologia e filosofia 01</td>
+<td>Canal</td>
+<td>bibliotecadorabino</td>
+<td>1112802407</td>
+</tr>
+<tr>
+<td>Biblioteca de teologia e filosofia (nome incompleto na captura)</td>
+<td>Canal</td>
+<td>a confirmar</td>
+<td>1299397506</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Para usar a lista no aplicativo (Seção 9.3, etapa 3):</strong> depois de entrar nas comunidades pela sua conta, copie os IDs separados por vírgula, por exemplo:</p>
+<pre class="text"><code>1413654120, 1274127656, 2049946808, 1968101143, 2205662427</code></pre>
+<p>Se o programa avisar que uma fonte está inacessível, confirme se a sua conta participa dela; se avisar que um ID é ambíguo, use o ID completo indicado na mensagem.</p>
+<h2 id="como-baixar-documentos-do-telegram-passo-a-passo-telegram-file-downloader-v1.3.0">9.3. Como baixar documentos do Telegram passo a passo (Telegram File Downloader v1.3.0)</h2>
+<p><strong>Para quem é este guia.</strong> Este procedimento é destinado a quem já usa o Telegram, mas tem pouca experiência com o terminal: <strong>PowerShell</strong> no Windows e <strong>Terminal</strong> no macOS e no Linux. Ele descreve a versão <strong>v1.3.0</strong> do <strong>Telegram File Downloader</strong>, um aplicativo externo e gratuito, publicado em <code>https://github.com/dougyfannie/telegram-file-downloader/tree/v1.3.0</code>. O programa examina os <strong>nomes dos arquivos</strong> publicados em grupos e canais aos quais a sua conta tem acesso e baixa os que correspondem à busca. Baixe somente conteúdos cuja obtenção e utilização sejam permitidas.</p>
+<p><strong>Convenção dos comandos.</strong> Cada bloco indica o sistema a que se destina. Copie e execute <strong>uma linha por vez</strong>, pressionando Enter ao fim de cada uma. No Windows, o Python é chamado com <code>py -3</code>; no macOS e no Linux, com <code>python3</code>. Depois de ativar o ambiente virtual (etapa 1.4), basta <code>python</code> nos três sistemas.</p>
+<h3 id="preparar-o-computador">1. Preparar o computador</h3>
+<h4 id="abrir-o-terminal">1.1. Abrir o terminal</h4>
+<ul>
+<li><strong>Windows 10/11:</strong> menu Iniciar → digite <em>PowerShell</em> (ou <em>Terminal</em>) → abra o aplicativo.</li>
+<li><strong>macOS:</strong> Aplicativos → Utilitários → <strong>Terminal</strong>.</li>
+<li><strong>Linux:</strong> menu de aplicativos → <strong>Terminal</strong>.</li>
+</ul>
+<h4 id="instalar-git-e-python-3.8-ou-superior">1.2. Instalar Git e Python 3.8 ou superior</h4>
+<p>Confira se já estão instalados:</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>git <span class="op">--</span>version</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>py <span class="op">-</span><span class="dv">3</span> <span class="op">--</span>version</span></code></pre></div>
+<div class="sourceCode" id="cb8"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">--version</span></span></code></pre></div>
+<p>Se um comando não for reconhecido, instale a ferramenta e <strong>abra um terminal novo</strong>:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Git</th>
+<th>Python</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Windows</strong></td>
+<td><code>winget install --id Git.Git -e</code> ou instalador de git-scm.com</td>
+<td><code>winget install Python.Python.3.12</code> ou instalador de python.org (marque <strong>Add python.exe to PATH</strong>)</td>
+</tr>
+<tr>
+<td><strong>macOS</strong></td>
+<td><code>xcode-select --install</code> (o sistema também oferece a instalação ao digitar <code>git</code> pela primeira vez)</td>
+<td>instalador de python.org ou, com Homebrew, <code>brew install python</code></td>
+</tr>
+<tr>
+<td><strong>Linux (Ubuntu/Debian)</strong></td>
+<td><code>sudo apt install git</code></td>
+<td><code>sudo apt install python3 python3-venv python3-pip</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sem Git?</strong> Também é possível baixar o código como ZIP em <code>https://github.com/dougyfannie/telegram-file-downloader/archive/refs/tags/v1.3.0.zip</code>, descompactá-lo e entrar na pasta <code>telegram-file-downloader-1.3.0</code> em vez de clonar.</p>
+<h4 id="instalar-as-ferramentas-de-ocr-e-de-texto-opcional">1.3. Instalar as ferramentas de OCR e de texto (opcional)</h4>
+<p>A busca e o download funcionam sem esta etapa. As opções de <strong>OCR</strong> (tornar pesquisável um PDF digitalizado) e de <strong>extração de texto</strong> usam três programas do sistema: <code>ocrmypdf</code> (cria o PDF com OCR), <code>tesseract</code> (motor de reconhecimento) e <code>pdftotext</code> (extrai o texto; faz parte do Poppler). Se não for usar essas opções, pule para a etapa 1.4 e responda <strong>N</strong> a elas no programa.</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS (com Homebrew)</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">brew</span> install ocrmypdf poppler tesseract tesseract-lang</span></code></pre></div>
+<div class="sourceCode" id="cb10"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Linux (Ubuntu/Debian)</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt update</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt install ocrmypdf poppler-utils tesseract-ocr tesseract-ocr-por</span></code></pre></div>
+<p><strong>Windows</strong> — instale cada item e, depois, confira os três comandos num PowerShell novo:</p>
+<ol type="1">
+<li><strong>Tesseract:</strong> <code>winget install UB-Mannheim.TesseractOCR</code>, ou o instalador indicado em <code>https://github.com/UB-Mannheim/tesseract/wiki</code>. Durante a instalação, em <em>Additional language data</em>, marque <strong>Portuguese</strong> e os demais idiomas de que precisar.</li>
+<li><strong>Ghostscript</strong> (exigido pelo OCRmyPDF): <code>winget install ArtifexSoftware.GhostScript</code>, ou o instalador de <code>https://ghostscript.com/releases/gsdnld.html</code>.</li>
+<li><strong>Poppler</strong> (fornece o <code>pdftotext</code>): baixe o ZIP mais recente em <code>https://github.com/oschwartz10612/poppler-windows/releases</code>, descompacte-o numa pasta fixa (por exemplo, <code>C:\Programas\poppler</code>) e anote o caminho da subpasta <code>Library\bin</code>.</li>
+<li><strong>Incluir no PATH:</strong> menu Iniciar → digite <em>variáveis de ambiente</em> → <strong>Editar as variáveis de ambiente para sua conta</strong> → selecione <strong>Path</strong> → <strong>Editar</strong> → <strong>Novo</strong>. Acrescente <code>C:\Program Files\Tesseract-OCR</code> e a pasta <code>Library\bin</code> do Poppler. Confirme com <strong>OK</strong> e abra um PowerShell novo.</li>
+<li><strong>OCRmyPDF:</strong> é instalado dentro do ambiente virtual, na etapa 1.4.</li>
+</ol>
+<p>Para conferir (em qualquer sistema): <code>tesseract --version</code>, <code>pdftotext -v</code> e, depois da etapa 1.4 no Windows, <code>ocrmypdf --version</code>. Se preferir, no Windows também é possível usar o <strong>WSL</strong> (Ubuntu dentro do Windows) e seguir as instruções do Linux.</p>
+<h4 id="baixar-o-programa-e-instalar-as-dependências">1.4. Baixar o programa e instalar as dependências</h4>
+<p>O ambiente virtual (<code>.venv</code>) guarda as bibliotecas do programa dentro da própria pasta, sem interferir no restante do computador. Ele também evita o erro <code>externally-managed-environment</code>, comum no macOS e no Linux.</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows (PowerShell)</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>git clone <span class="op">--</span>branch v1<span class="op">.</span><span class="dv">3.0</span> <span class="op">--</span>depth <span class="dv">1</span> https<span class="op">://</span>github<span class="op">.</span><span class="fu">com</span><span class="op">/</span>dougyfannie<span class="op">/</span>telegram-file-downloader<span class="op">.</span><span class="fu">git</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> telegram-file-downloader</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>py <span class="op">-</span><span class="dv">3</span> <span class="op">-</span>m venv <span class="op">.</span><span class="fu">venv</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="op">.</span><span class="fu">venv</span>\Scripts\Activate<span class="op">.</span><span class="fu">ps1</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>python <span class="op">-</span>m pip install <span class="st">&quot;Telethon&gt;=1.30&quot;</span> tqdm ocrmypdf</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>python principal<span class="op">.</span><span class="fu">py</span></span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone <span class="at">--branch</span> v1.3.0 <span class="at">--depth</span> 1 https://github.com/dougyfannie/telegram-file-downloader.git</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> telegram-file-downloader</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> venv .venv</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> .venv/bin/activate</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install <span class="st">&quot;Telethon&gt;=1.30&quot;</span> tqdm</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> principal.py</span></code></pre></div>
+<ul>
+<li>O <code>--branch v1.3.0</code> fixa a versão cujo funcionamento foi conferido neste guia. A mensagem do Git sobre <em>detached HEAD</em> é normal e pode ser ignorada.</li>
+<li>Depois da ativação, o início da linha do terminal passa a mostrar <code>(.venv)</code>.</li>
+<li><strong>Windows:</strong> se o PowerShell recusar o <code>Activate.ps1</code> por causa da política de execução, rode <code>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass</code> (vale só para aquela janela) e repita a ativação. Outra opção é usar o <em>Prompt de Comando</em> com <code>.venv\Scripts\activate.bat</code>.</li>
+</ul>
+<p><strong>Por que não usar só <code>pip install -r requirements.txt</code>?</strong> O <code>requirements.txt</code> da v1.3.0 também lista os pacotes Python <code>ocrmypdf</code>, <code>pdftotext</code> e <code>regex</code>. O código dessa versão importa apenas <strong>Telethon</strong> e <strong>tqdm</strong>; o OCR e a extração de texto chamam os programas do sistema instalados na etapa 1.3. O pacote <code>pdftotext</code> precisa ser compilado e costuma falhar sem as bibliotecas de desenvolvimento do Poppler (no Windows, quase sempre). Por isso, os comandos acima instalam somente o necessário (no Windows, também o <code>ocrmypdf</code>, que fornece o comando de OCR). Se quiser tentar o arquivo completo no macOS ou no Linux, instale antes <code>brew install pkg-config poppler</code> ou <code>sudo apt install build-essential pkg-config libpoppler-cpp-dev python3-dev</code>.</p>
+<h3 id="criar-as-credenciais-de-acesso-à-api-do-telegram">2. Criar as credenciais de acesso à API do Telegram</h3>
+<ol type="1">
+<li>No navegador, acesse <code>https://my.telegram.org/apps</code> e entre com o <strong>número de telefone da sua própria conta</strong>, incluindo o código do país.</li>
+<li>Informe o código de confirmação que o Telegram envia ao aplicativo.</li>
+<li>Na área de criação de aplicativo, preencha os campos obrigatórios (por exemplo, um título e um nome curto descritivos) e crie o aplicativo.</li>
+<li>Copie o <strong>API ID</strong> (número) e o <strong>API Hash</strong> (sequência de letras e números). Eles são diferentes do seu nome de usuário do Telegram.</li>
+</ol>
+<p>Ao executar <code>python principal.py</code>, o programa mostra a versão, confere as ferramentas da etapa 1.3 (se faltar alguma, pede um Enter para continuar) e pede outro Enter para começar a configuração. Em seguida, solicita os dados abaixo.</p>
+<p><strong>Exemplo inteiramente fictício, apenas para reconhecer os campos:</strong></p>
+<pre class="text"><code>Digite o API ID: 123456
+Digite o API HASH: hash_ficticio_nao_utilizavel
+Digite seu telefone (com DDI): +5511999990000</code></pre>
+<p>Na primeira conexão, as perguntas de autenticação vêm da biblioteca Telethon e aparecem <strong>em inglês</strong>:</p>
+<pre class="text"><code>Please enter the code you received: 12345
+Please enter your password:</code></pre>
+<p>A primeira pede o código que o Telegram envia ao aplicativo da sua conta. A segunda só aparece se a conta tiver <strong>verificação em duas etapas</strong>: digite a senha (ela não aparece na tela enquanto você digita) e pressione Enter. Forneça esses dados <strong>somente no terminal que você iniciou</strong>.</p>
+<p><strong>Privacidade.</strong> O programa grava API ID, API Hash, telefone e preferências em <code>config.json</code>, e a sessão autenticada em <code>session_name.session</code>, ambos na pasta do programa. Quem tiver esses arquivos pode acessar a sua conta. Não os coloque em capturas de tela, anexos, nuvem compartilhada ou repositórios, e não faça <em>commit</em> deles. Para desconectar o programa, encerre a sessão em Telegram → Configurações → Dispositivos e apague o arquivo <code>.session</code>.</p>
+<h3 id="informar-grupos-e-canais-um-ou-vários-na-mesma-lista">3. Informar grupos e canais — um ou vários na mesma lista</h3>
+<p>A versão 1.3.0 aceita <strong>IDs numéricos, títulos exatos e usernames com ou sem <code>@</code></strong>, inclusive misturados e separados por vírgula. Digite, por exemplo, esta lista <strong>fictícia</strong> no campo <code>Grupos ou canais separados por vírgula (ID, nome ou @username)</code>:</p>
+<pre class="text"><code>1234567890, -1002345678901, Biblioteca de Estudos, @acervo_publico, &quot;Grupo de Pesquisa, turma 2&quot;</code></pre>
+<ul>
+<li>Os números podem ser o <strong>ID exibido</strong> pelo Telegram ou o <strong>ID completo</strong>, com o prefixo negativo (<code>-100...</code>) quando aplicável.</li>
+<li>Os títulos precisam ser idênticos aos nomes das conversas na sua conta; o programa os procura entre os seus diálogos. Confirme que você participa dessas comunidades.</li>
+<li>O <code>@username</code> serve para grupos e canais com identificação pública.</li>
+<li><strong>Coloque entre aspas duplas todo título que contenha vírgula</strong>, como no último item do exemplo.</li>
+<li>A lista é texto digitado no campo do aplicativo, não um arquivo para importar.</li>
+</ul>
+<p><strong>Na próxima execução:</strong> cada campo mostra o valor anterior entre colchetes, inclusive API ID, telefone, lista de fontes e pastas. <strong>Pressione Enter para reutilizá-lo</strong> ou <strong>digite um valor novo para substituí-lo</strong>. Tudo fica registrado no <code>config.json</code>.</p>
+<p><strong>Se aparecer “Nome ambíguo” ou “ID ambíguo”:</strong> duas conversas têm o mesmo nome, ou um ID reduzido corresponde a mais de uma conversa. Use o <strong>ID completo</strong> indicado no aviso ou um <strong><code>@username</code></strong>. Referências diferentes que apontam para a mesma comunidade são agrupadas, para não pesquisar a mesma fonte duas vezes.</p>
+<h3 id="definir-as-pastas-e-as-opções-de-pdf">4. Definir as pastas e as opções de PDF</h3>
+<p>O programa pede a pasta de downloads, a pasta para PDFs com OCR e a pasta para arquivos TXT. Se você aceitar os valores sugeridos (pressionando Enter), a estrutura fica assim, dentro da pasta do programa:</p>
+<pre class="text"><code>telegram-file-downloader/
+  downloads/
+  downloads/ocrpdf/
+  downloads/textospdf/
+  file_cache/
+  config.json                 (privado — não compartilhar)
+  session_name.session        (privado — não compartilhar)</code></pre>
+<p>No Windows, o caminho sugerido aparece com barras invertidas, por exemplo <code>C:\Users\NOME\telegram-file-downloader\downloads</code>.</p>
+<p>Em seguida, o programa pergunta o número de <strong>downloads simultâneos</strong> (para começar, mantenha <strong>1</strong>) e se deve <strong>aplicar OCR</strong> e <strong>extrair texto</strong> dos PDFs, com resposta <strong>S/N</strong> e padrão <strong>S</strong>. Se as ferramentas da etapa 1.3 não estiverem instaladas, responda <strong>N</strong> às duas.</p>
+<p><strong>Quando a lista contém mais de uma referência de fonte</strong>, os arquivos são separados por <strong>ID completo da comunidade</strong>, incluindo o sinal negativo quando aplicável. Exemplo fictício:</p>
+<pre class="text"><code>downloads/-1002345678901/estudos.pdf
+downloads/-1003456789012/estudos.pdf
+downloads/ocrpdf/-1002345678901/estudos_ocr.pdf
+downloads/textospdf/-1002345678901/estudos.txt</code></pre>
+<p>Assim, arquivos com o <strong>mesmo nome</strong> vindos de <strong>fontes diferentes</strong> são preservados. Se a lista contém uma única referência, os documentos ficam diretamente na pasta de downloads. O aplicativo não sobrescreve um arquivo que já exista no destino: avisa que ele já existe e o pula.</p>
+<h3 id="fazer-uma-busca-e-baixar-o-resultado">5. Fazer uma busca e baixar o resultado</h3>
+<p>Depois da autenticação, o aplicativo resolve cada fonte, lista os arquivos dela e salva esse levantamento em <code>file_cache/</code> (um arquivo por fonte). Na primeira vez, a leitura de um grupo grande pode levar vários minutos; nas seguintes, o cache é reutilizado. No campo <code>➤ Termos</code>, digite uma palavra que esteja no <strong>nome do arquivo</strong>. Exemplo fictício:</p>
+<pre class="text"><code>➤ Termos: arqueologia</code></pre>
+<p>O programa compara a palavra, sem diferenciar maiúsculas e minúsculas, com os <strong>nomes de arquivos catalogados</strong> — não com o texto interno dos PDFs nem com as mensagens. Nomes como <code>Introducao_arqueologia.pdf</code> e <code>arqueologia_antiga.epub</code> seriam encontrados.</p>
+<p>Para exigir duas palavras no nome do mesmo arquivo, digite-as separadas por espaço:</p>
+<pre class="text"><code>➤ Termos: arqueologia antiga</code></pre>
+<p><strong>Sintaxe verificada no código da v1.3.0:</strong> <strong>todas as palavras digitadas precisam aparecer no nome, em qualquer ordem</strong>. <code>AND</code> e <code>OR</code> são tratados como palavras comuns, e aspas não formam expressão exata — embora a tela do programa mostre exemplos como <code>isaiah AND scroll</code> e <code>&quot;dead sea&quot;</code>. Digite apenas as palavras, sem operadores e sem aspas. Acentos contam: <code>historia</code> não encontra <code>história</code>; experimente as duas grafias.</p>
+<p><strong>Atenção ao Enter sem texto na busca:</strong> a tela mostra <code>[Enter] = Repetir última busca</code>, mas <strong>isso não está implementado na v1.3.0</strong>. Com o campo vazio, o filtro aceita <strong>todos os arquivos catalogados</strong> e o programa começa a baixar todos eles. Digite sempre um termo específico. Para encerrar, digite <code>sair</code> (em qualquer campo, <code>sair</code> fecha o programa; <code>Ctrl + C</code> também interrompe).</p>
+<p>Ao confirmar uma busca, o aplicativo mostra quantos arquivos encontrou e <strong>começa a baixá-los imediatamente</strong>, sem confirmação individual. O terminal exibe o nome de cada arquivo e uma barra de progresso. No macOS e no Linux, digitar <code>p</code> e Enter durante um download pula o arquivo seguinte; no Windows, esse atalho não funciona.</p>
+<p>Para localizar o resultado, abra a pasta indicada em <strong>Diretório de destino dos downloads</strong> (Windows: Explorador de Arquivos; macOS: Finder; Linux: gerenciador de arquivos). Se a lista tiver várias referências, abra a subpasta com o ID da fonte. Para PDFs, quando as opções estiverem ativadas e concluídas, procure <code>*_ocr.pdf</code> na pasta de OCR e <code>*.txt</code> na pasta de textos, também agrupados por ID. O original permanece na pasta de downloads. Confira se o arquivo abre, se está completo e se corresponde à referência desejada; depois registre a origem e o status na planilha bibliográfica.</p>
+<h3 id="resolver-problemas-frequentes">6. Resolver problemas frequentes</h3>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Situação</th>
+<th>Verificação e procedimento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><code>git</code>, <code>py</code> ou <code>python3</code> não é reconhecido</strong></td>
+<td>Instale a ferramenta (etapa 1.2) e abra um terminal novo. No Windows, o Python é <code>py -3</code>.</td>
+</tr>
+<tr>
+<td><strong><code>Activate.ps1</code> bloqueado (Windows)</strong></td>
+<td><code>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass</code> e repita a ativação, ou use <code>.venv\Scripts\activate.bat</code> no Prompt de Comando.</td>
+</tr>
+<tr>
+<td><strong><code>externally-managed-environment</code></strong></td>
+<td>Você está fora do ambiente virtual. Ative-o (etapa 1.4) e repita o <code>pip</code>.</td>
+</tr>
+<tr>
+<td><strong>Erro ao instalar <code>pdftotext</code> pelo pip</strong></td>
+<td>Use o comando de instalação da etapa 1.4, que não inclui esse pacote.</td>
+</tr>
+<tr>
+<td><strong><code>ModuleNotFoundError: telethon</code></strong></td>
+<td>O ambiente virtual não está ativo nesta janela. Entre na pasta do programa e ative-o de novo.</td>
+</tr>
+<tr>
+<td><strong>Grupo ou canal inacessível</strong></td>
+<td>Confira se a conta participa dele, se o username ou ID está correto e se o grupo é visível para aquela sessão. Tente o ID completo ou o <code>@username</code>. O programa avisa e continua com as demais fontes. Não há contorno para falta de autorização.</td>
+</tr>
+<tr>
+<td><strong>Título ambíguo</strong></td>
+<td>Use o ID completo informado no aviso ou o <code>@username</code> da comunidade.</td>
+</tr>
+<tr>
+<td><strong>Busca sem resultados</strong></td>
+<td>Experimente um termo mais curto, com e sem acentos, presente no <strong>nome do arquivo</strong>. Não use <code>AND</code>, <code>OR</code> nem aspas.</td>
+</tr>
+<tr>
+<td><strong>Arquivo recém-publicado não aparece</strong></td>
+<td>Encerre com <code>sair</code>. Na pasta <code>file_cache/</code>, apague <strong>somente</strong> o arquivo <code>&lt;ID_COMPLETO_DA_FONTE&gt;.json</code> daquela fonte e reinicie: ela será lida de novo; as demais continuam no cache.</td>
+</tr>
+<tr>
+<td><strong>Não sei qual JSON apagar</strong></td>
+<td>Na inicialização, cada fonte aparece com o nome e o ID completo entre parênteses, por exemplo <code>📂 @acervo_publico (-1002345678901)</code>. O cache dessa fonte é <code>file_cache/-1002345678901.json</code>. Confirme o ID antes de apagar.</td>
+</tr>
+<tr>
+<td><strong>PDF com OCR não foi criado</strong></td>
+<td>Confira <code>ocrmypdf --version</code> e <code>tesseract --version</code> (no Windows, também o Ghostscript). Se o PDF já contém texto, o comando de OCR do programa falha; o original continua em downloads. Para refazer o OCR depois, veja a Seção 16 do manual.</td>
+</tr>
+<tr>
+<td><strong>TXT não foi criado</strong></td>
+<td>Confira <code>pdftotext -v</code> (Poppler). Com OCR ativado, o TXT é extraído do PDF com OCR; se o OCR falhar, o TXT também não é criado.</td>
+</tr>
+<tr>
+<td><strong>Apareceu “já existe. Pulando download”</strong></td>
+<td>O nome já existe na pasta de destino da fonte. Confira o arquivo antes de removê-lo.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="resumo-para-consulta-rápida">7. Resumo para consulta rápida</h3>
+<p><strong>Primeira execução:</strong> instalar Git e Python → (opcional) instalar as ferramentas de OCR e texto → clonar a v1.3.0 → criar e ativar o <code>.venv</code> → instalar Telethon e tqdm → <code>python principal.py</code> → informar API ID, API Hash e telefone → digitar o código (e a senha de duas etapas, se houver) → informar fontes e pastas → escolher OCR/TXT → buscar com um termo explícito → conferir os arquivos.</p>
+<p><strong>Execuções seguintes:</strong></p>
+<div class="sourceCode" id="cb20"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cd</span> CAMINHO\telegram-file-downloader</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="op">.</span><span class="fu">venv</span>\Scripts\Activate<span class="op">.</span><span class="fu">ps1</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>python principal<span class="op">.</span><span class="fu">py</span></span></code></pre></div>
+<div class="sourceCode" id="cb21"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> CAMINHO/telegram-file-downloader</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> .venv/bin/activate</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> principal.py</span></code></pre></div>
+<p>Pressione Enter para reutilizar as configurações salvas, pesquise sempre com um termo e confira os downloads. Para atualizar os arquivos de uma fonte, apague <strong>apenas</strong> o JSON daquele ID em <code>file_cache/</code> antes de iniciar.</p>
+<p><strong>Fontes técnicas verificadas:</strong> <code>README.md</code>, <code>requirements.txt</code>, <code>principal.py</code>, <code>modulos/telegram/baixador_telegram.py</code>, <code>modulos/telegram/fontes.py</code>, <code>modulos/core/config.py</code>, <code>modulos/core/dependency_checker.py</code>, <code>modulos/utils/input_utils.py</code>, <code>modulos/utils/pdf_utils.py</code> e <code>tests/test_fontes_busca.py</code>, todos na tag <code>v1.3.0</code> do repositório <code>https://github.com/dougyfannie/telegram-file-downloader</code>. O comportamento do Enter na busca, a falta de operadores e as dependências efetivamente usadas foram determinados pelo código, não apenas pelos textos da interface ou do README.</p>
+<h2 id="registro-na-planilha-e-precauções">9.4. Registro na planilha e precauções</h2>
+<p>Anote o título e o autor verificados, a origem (grupo ou canal), o caminho relativo do arquivo (por exemplo, <code>downloads/-1002345678901/estudos.pdf</code>), o eventual arquivo com OCR e os direitos de uso. Antes de arquivar, mova o documento para a estrutura de pastas da Seção 15. A presença no Telegram não prova licença para redistribuição. Não compartilhe <code>config.json</code> nem arquivos <code>.session</code>, que contêm dados de autenticação. A versão independente deste guia está no pacote como <code>Como_baixar_documentos_do_Telegram_passo_a_passo</code> (<code>.pdf</code>, <code>.html</code> e <code>.md</code>).</p>
+<h1 id="seção-10-pesquisa-de-materiais-acadêmicos-no-discord">Seção 10 — Pesquisa de materiais acadêmicos no Discord</h1>
+<p><strong>Objetivo.</strong> Localizar referências bibliográficas e arquivos de pesquisa compartilhados em servidores do Discord, conferir seus dados e registrar o resultado na planilha de controle bibliográfico. O Discord funciona no navegador e nos aplicativos para Windows, macOS, Linux, Android e iOS.</p>
+<h2 id="servidores-indicados">10.1. Servidores indicados</h2>
+<ul>
+<li>https://discord.gg/wkz8SCtq</li>
+<li>https://discord.gg/SBAmGFvU2</li>
+</ul>
+<p><strong>Observação:</strong> são convites fornecidos como referência. Sua validade, os nomes dos servidores e as permissões atuais não foram confirmados; um convite pode expirar ou exigir aprovação.</p>
+<h2 id="entrar-em-um-servidor">10.2. Entrar em um servidor</h2>
+<p>Abra um dos convites no navegador ou no aplicativo Discord. Entre em sua conta e, se o convite estiver ativo, aceite-o. Leia as regras do servidor e verifique quais canais estão disponíveis para pesquisa.</p>
+<h2 id="escolher-os-termos-de-pesquisa">10.3. Escolher os termos de pesquisa</h2>
+<p>Consulte a planilha e identifique o sobrenome do autor e duas ou três palavras características do título. Comece pelo sobrenome ou por uma expressão distintiva do título, por exemplo, <code>Canaanite Myth</code> ou <code>Cross</code>. Se houver poucos resultados, experimente uma expressão mais ampla.</p>
+<p><strong>Dica:</strong> a sintaxe booleana usada no Internet Archive e no JSTOR não vale no Discord (Seção 4.2). Utilize os filtros nativos.</p>
+<h2 id="utilizar-a-pesquisa-do-discord">10.4. Utilizar a pesquisa do Discord</h2>
+<p>No computador, clique na barra de pesquisa no canto superior direito do servidor (atalho: <code>Ctrl + F</code> no Windows e no Linux, <code>Command + F</code> no macOS). No aplicativo móvel, toque na lupa. Pesquise o termo escolhido e, quando necessário, refine os resultados por canal, autor ou tipo de conteúdo.</p>
+<p>Os filtros incluem <code>in:</code> (canal), <code>from:</code> (autor da mensagem) e <code>has:</code> (tipo de conteúdo). <code>has:file</code> localiza mensagens com anexos e <code>has:link</code>, mensagens com links. Os filtros disponíveis podem variar conforme a versão do aplicativo.</p>
+<h2 id="conferir-a-publicação">10.5. Conferir a publicação</h2>
+<p>Abra a mensagem correspondente e compare autor, título, ano, edição e idioma com a referência na planilha. Verifique se o material é um arquivo anexado, um link para um repositório ou apenas uma indicação bibliográfica.</p>
+<p>Não execute arquivos desconhecidos (<code>.exe</code>, <code>.bat</code>, <code>.scr</code>, <code>.dmg</code>, <code>.app</code>, <code>.sh</code> e similares). Prefira fontes de procedência verificável e baixe somente materiais cujo acesso e uso sejam permitidos.</p>
+<h2 id="atualizar-a-planilha">10.6. Atualizar a planilha</h2>
+<p>Na aba <strong>Controle bibliográfico</strong>, atualize:</p>
+<ul>
+<li><strong>Status:</strong> <code>Encontrado</code> quando houver um registro ou acesso identificado; <code>Baixado</code> quando um arquivo autorizado tiver sido efetivamente obtido e conferido.</li>
+<li><strong>Link Remoto / Busca:</strong> endereço da mensagem (menu da mensagem → <strong>Copiar link da mensagem</strong>) ou da página onde a publicação foi localizada.</li>
+<li><strong>Arquivo Local:</strong> nome do arquivo, se houver um download concluído.</li>
+<li><strong>Observações:</strong> nome do servidor, canal, versão da obra ou limitações de acesso.</li>
+</ul>
+<p>O material pode permanecer com status <code>Não encontrado</code> ou <code>Indisponível</code>, conforme o resultado da pesquisa e as condições de acesso verificadas.</p>
+<h2 id="observações-finais">10.7. Observações finais</h2>
+<p>A pesquisa no Discord depende da participação no servidor e das permissões de leitura concedidas à conta. Arquivos removidos, mensagens apagadas ou canais privados podem não aparecer nos resultados. Links de convite e de anexos podem deixar de funcionar com o tempo.</p>
+<p><strong>Fonte de referência para o funcionamento da pesquisa:</strong> Discord Support, <em>How to Use Search on Discord</em> — https://support.discord.com/hc/en-us/articles/115000468588-How-to-Use-Search-on-Discord</p>
+<h1 id="seção-11-pesquisa-em-bibliotecas-digitais-e-plataformas-especializadas">Seção 11 — Pesquisa em bibliotecas digitais e plataformas especializadas</h1>
+<p><strong>Objetivo:</strong> localizar livros, artigos, teses e outros documentos acadêmicos em bases especializadas, identificar as condições de acesso e atualizar a planilha bibliográfica.</p>
+<blockquote>
+<p><strong>Antes de começar:</strong> tenha aberta a planilha de controle bibliográfico. Para cada publicação, use o sobrenome do autor, duas ou três palavras distintivas do título e, quando disponível, o DOI, o ISBN ou um endereço permanente. Confira sempre os metadados e a edição correta.</p>
+</blockquote>
+<h2 id="jstor-artigos-e-livros-acadêmicos">11.1. JSTOR — Artigos e livros acadêmicos</h2>
+<p><strong>Site:</strong> https://www.jstor.org/</p>
+<p>O JSTOR reúne periódicos, artigos e livros, com forte presença das Ciências Humanas e Sociais. Parte do acervo é aberta; outros documentos exigem acesso institucional ou condições específicas.</p>
+<ol type="1">
+<li>Abra o JSTOR e digite o sobrenome do autor e palavras distintivas do título. Exemplo: <code>&quot;Cross&quot; AND &quot;Canaanite Myth&quot;</code>.</li>
+<li>Se houver muitos resultados, utilize <strong>Advanced Search</strong> ou filtros por tipo, data, disciplina e disponibilidade.</li>
+<li>Abra o resultado mais compatível e confira autor, título, periódico ou livro, ano, volume e páginas.</li>
+<li>Copie o <strong>DOI</strong>, quando houver, ou a <strong>Stable URL</strong> do registro; o endereço permanente tem a forma <code>https://www.jstor.org/stable/IDENTIFICADOR</code>.</li>
+<li>Se a opção <strong>Download PDF</strong> estiver disponível para sua conta ou instituição, use-a para baixar o documento autorizado. Caso contrário, registre a referência e verifique alternativas de acesso institucional ou aberto.</li>
+</ol>
+<p><strong>Planilha:</strong> registre o DOI ou a Stable URL na coluna <strong>Link Remoto / Busca</strong>; use <strong>Encontrado</strong> enquanto não houver arquivo local e <strong>Baixado</strong> apenas após obter e conferir o PDF nas condições permitidas.</p>
+<p>Documentação: https://support.jstor.org/hc/en-us/articles/115004581487-Searching-Finding-Content-You-Have-Access-To</p>
+<h2 id="perlego-biblioteca-digital-por-assinatura">11.2. Perlego — Biblioteca digital por assinatura</h2>
+<p><strong>Site:</strong> https://www.perlego.com/</p>
+<p>O Perlego é pago e funciona como um “Netflix de livros”: o assinante consulta os títulos incluídos no plano sem comprar cada obra separadamente. É uma ótima fonte para <strong>localizar e ler livros acadêmicos e profissionais</strong>, inclusive quando não há versão de acesso aberto.</p>
+<ol type="1">
+<li>Entre no Perlego e pesquise <strong>autor, título ou ISBN</strong>.</li>
+<li>Confira a edição e o idioma antes de abrir a obra.</li>
+<li>Com uma assinatura que inclua o título, utilize a leitura no navegador (Windows, macOS ou Linux) ou as funções de estudo oferecidas.</li>
+<li>Quando houver acesso offline, ele é feito pelo <strong>aplicativo móvel do Perlego</strong>; os livros permanecem dentro do aplicativo e não são fornecidos como PDF ou EPUB transferíveis para a pasta de pesquisa.</li>
+<li>Copie o endereço do registro para manter a localização da obra na planilha.</li>
+</ol>
+<p><strong>Planilha:</strong> quando a obra estiver acessível somente no Perlego, use <strong>Encontrado</strong>, marque <strong>Fechado</strong> em <strong>Acesso Original</strong> e registre em <strong>Observações</strong>: <code>Consulta por assinatura (Perlego); arquivo independente não baixado</code>. Não use <strong>Baixado</strong> apenas porque o aplicativo permite leitura offline.</p>
+<p>Documentação: <a href="https://help.perlego.com/en/articles/16380239-how-does-book-access-work-on-perlego">como funciona o acesso</a> e <a href="https://publishers.perlego.com/en/support/can-users-download-books-on-perlego">limitações do download offline</a>.</p>
+<h2 id="scribd-documentos-compartilhados">11.3. Scribd — Documentos compartilhados</h2>
+<p><strong>Site:</strong> https://pt.scribd.com/</p>
+<p>O Scribd hospeda documentos enviados por usuários. Alguns podem ser lidos ou baixados gratuitamente; outros exigem assinatura, e a permissão de download também depende das configurações do documento.</p>
+<ol type="1">
+<li>Pesquise por título, autor ou palavras características.</li>
+<li>Abra o documento e confira suas informações, a qualidade do material e sua procedência.</li>
+<li>Procure a opção <strong>Download</strong>. Se estiver disponível e o download for autorizado, siga a operação indicada pela plataforma.</li>
+<li>Se o botão não aparecer, não considere que o arquivo está disponível para obtenção direta.</li>
+<li>Registre o endereço da página e o resultado da busca na planilha.</li>
+</ol>
+<p><strong>Planilha:</strong> <code>Encontrado</code> para documento localizado, mas não baixado; <code>Baixado</code> somente depois de conferir um download autorizado; registre a necessidade de assinatura nas observações.</p>
+<p>Documentação: https://support.scribd.com/hc/en-us/articles/30718664900500-Downloading-documents-from-Scribd</p>
+<h2 id="annas-archive-índice-e-agregador-alternativo">11.4. Anna’s Archive — Índice e agregador alternativo</h2>
+<p><strong>Endereço fornecido para consulta:</strong> https://annas-archive.pk/</p>
+<p>A plataforma reúne e indexa registros de livros e outros materiais de diferentes fontes. Pode auxiliar na identificação de <strong>título, autor, edição, idioma e ISBN</strong>, mas a presença de um arquivo no índice não comprova a autorização de sua distribuição. Os domínios desse tipo de serviço mudam com frequência.</p>
+<ol type="1">
+<li>Pesquise os dados bibliográficos da obra.</li>
+<li>Compare as edições e os identificadores encontrados com a referência original.</li>
+<li>Use os metadados para procurar a publicação em editoras, catálogos, bibliotecas universitárias ou repositórios que ofereçam acesso autorizado.</li>
+<li>Registre a localização e eventuais divergências na planilha.</li>
+</ol>
+<p><strong>Atenção:</strong> alguns acervos alternativos incluem obras disponibilizadas sem autorização dos titulares dos direitos. O manual não descreve formas de contornar restrições de acesso.</p>
+<h2 id="sci-hub-artigos-acadêmicos-por-doi-ou-stable-url">11.5. Sci-Hub — Artigos acadêmicos por DOI ou Stable URL</h2>
+<p><strong>Endereço consultado:</strong> https://sci-hub.box/ (acessível na verificação de 26/11/2026; os domínios mudam com frequência).</p>
+<p>O Sci-Hub é usado para <strong>baixar artigos científicos e acadêmicos em PDF</strong>, principalmente de periódicos. A pesquisa é feita pelo identificador do artigo:</p>
+<ul>
+<li>o <strong>DOI</strong>, por exemplo <code>10.xxxx/identificador</code> (padrão ilustrativo, não um DOI real); ou</li>
+<li>a <strong>Stable URL do JSTOR</strong>, por exemplo <code>https://www.jstor.org/stable/IDENTIFICADOR</code> (padrão ilustrativo).</li>
+</ul>
+<ol type="1">
+<li>Identifique o <strong>DOI</strong> na referência bibliográfica ou na página oficial do periódico; se o artigo estiver no JSTOR, copie também a <strong>Stable URL</strong> (Seção 11.1).</li>
+<li>Antes, verifique fontes autorizadas de texto integral: <strong>Unpaywall, Portal CAPES, repositórios institucionais e páginas dos autores</strong> (Seção 11.8).</li>
+<li>Se usar a plataforma, confira se o PDF corresponde exatamente ao artigo desejado (autor, título, periódico, volume, páginas e DOI).</li>
+</ol>
+<p><strong>Atenção:</strong> o Sci-Hub é uma fonte não oficial; disponibiliza textos que as editoras oferecem sob assinatura, sem autorização dos titulares dos direitos autorais, e seu uso pode ser ilegal em diversos países. Não presuma que o arquivo seja licenciado, de acesso aberto ou redistribuível. Na planilha, confirme os metadados na fonte editorial e registre a procedência em <strong>Observações</strong>.</p>
+<h2 id="z-library-catálogo-alternativo-de-livros">11.6. Z-Library — Catálogo alternativo de livros</h2>
+<p><strong>Endereço mencionado:</strong> https://z-lib.gd/</p>
+<p>A Z-Library é conhecida por indexar e distribuir livros digitais. Existem muitos domínios semelhantes e páginas impostoras. O manual a registra como plataforma alternativa, sem recomendar downloads de material protegido sem autorização.</p>
+<p>Para uma obra identificada ali, confira o título, o autor, o ISBN e a edição; utilize essas informações para procurar o exemplar em bibliotecas, editoras, serviços de empréstimo e fontes de acesso aberto.</p>
+<h2 id="docdownloader-e-serviços-externos-de-documentos">11.7. DocDownloader e serviços externos de documentos</h2>
+<p><strong>Endereço informado:</strong> https://docdownloader.com/</p>
+<p>Ferramentas externas que anunciam downloads de documentos de outros serviços não são necessariamente afiliadas a essas plataformas. Seu funcionamento pode mudar, e a divulgação pública de um documento não implica autorização automática para copiá-lo.</p>
+<p>Priorize o botão oficial de download do serviço em que o arquivo está hospedado. Não forneça credenciais de conta a serviços desconhecidos nem instale executáveis ou extensões sem verificar sua procedência.</p>
+<h2 id="alternativas-acadêmicas-antes-de-classificar-uma-obra-como-indisponível">11.8. Alternativas acadêmicas antes de classificar uma obra como indisponível</h2>
+<p>Se não conseguir o documento nas plataformas anteriores, pesquise novamente utilizando <strong>DOI, título entre aspas, autor e ISBN</strong>, preferencialmente em:</p>
+<ul>
+<li><strong>Portal CAPES:</strong> https://www.periodicos.capes.gov.br/ (acesso depende da instituição);</li>
+<li><strong>Unpaywall:</strong> https://unpaywall.org/;</li>
+<li><strong>DOAJ:</strong> https://doaj.org/ (periódicos de acesso aberto);</li>
+<li><strong>DOAB:</strong> https://www.doabooks.org/ (livros acadêmicos de acesso aberto);</li>
+<li><strong>CORE:</strong> https://core.ac.uk/ (agregação de publicações de acesso aberto);</li>
+<li><strong>Internet Archive Scholar:</strong> https://scholar.archive.org/;</li>
+<li><strong>Repositórios institucionais</strong> de universidades e faculdades (Seção 12);</li>
+<li><strong>Páginas dos próprios autores</strong>, que podem disponibilizar versões autorizadas ou aceitar pedidos de cópia para fins acadêmicos.</li>
+</ul>
+<h2 id="registro-final-na-planilha">11.9. Registro final na planilha</h2>
+<p>Após cada pesquisa, atualize a mesma linha da bibliografia:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que registrar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Autor / Título / Ano</strong></td>
+<td>Metadados conferidos na publicação.</td>
+</tr>
+<tr>
+<td><strong>Status</strong></td>
+<td><code>Indefinido</code>, <code>Não encontrado</code>, <code>Encontrado</code>, <code>Baixado</code> ou <code>Indisponível</code>.</td>
+</tr>
+<tr>
+<td><strong>Arquivo Local</strong></td>
+<td>Nome exato do PDF, EPUB ou outro arquivo obtido, quando houver.</td>
+</tr>
+<tr>
+<td><strong>Link Remoto / Busca</strong></td>
+<td>Página do registro, DOI, Stable URL ou link institucional.</td>
+</tr>
+<tr>
+<td><strong>Acesso Original</strong></td>
+<td><code>Aberto</code>, <code>Parcial</code>, <code>Fechado</code> ou <code>Impresso</code>, conforme a fonte (Seção 6).</td>
+</tr>
+<tr>
+<td><strong>Observações</strong></td>
+<td>Fonte consultada, assinatura ou acesso institucional exigido, edição e ressalvas.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Regra prática:</strong> uma publicação <strong>localizada</strong> em um catálogo ou serviço de leitura por assinatura permanece <code>Encontrado</code> se não houver arquivo local obtido; ela só passa a <code>Baixado</code> quando o arquivo tiver sido efetivamente salvo e conferido de forma autorizada.</p>
+<h1 id="seção-12-repositórios-institucionais-e-portais-acadêmicos">Seção 12 — Repositórios institucionais e portais acadêmicos</h1>
+<p><strong>Objetivo.</strong> Localizar, consultar e baixar, quando disponíveis, teses, dissertações, artigos, livros e outros materiais acadêmicos a partir de repositórios universitários, bibliotecas digitais institucionais e portais científicos.</p>
+<h2 id="onde-pesquisar">12.1. Onde pesquisar</h2>
+<h3 id="brasil">Brasil</h3>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Endereço</th>
+<th>Conteúdo e condição de acesso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Portal de Periódicos da CAPES</td>
+<td>https://www.periodicos.capes.gov.br/</td>
+<td>Artigos, periódicos, livros e bases científicas. Há recursos abertos e conteúdos assinados acessíveis por instituições participantes.</td>
+</tr>
+<tr>
+<td>BDTD — Biblioteca Digital Brasileira de Teses e Dissertações</td>
+<td>https://bdtd.ibict.br/</td>
+<td>Registros de teses e dissertações de instituições brasileiras; normalmente encaminha ao repositório institucional que hospeda o documento.</td>
+</tr>
+<tr>
+<td>Oasisbr — Portal Brasileiro de Publicações e Dados Científicos em Acesso Aberto</td>
+<td>https://oasisbr.ibict.br/vufind/</td>
+<td>Publicações científicas, teses, dissertações e dados em acesso aberto reunidos de diferentes instituições.</td>
+</tr>
+<tr>
+<td>SciELO</td>
+<td>https://www.scielo.org/pt-br/search/</td>
+<td>Artigos de revistas científicas em acesso aberto; é uma plataforma de periódicos, não um repositório universitário.</td>
+</tr>
+<tr>
+<td>Repositórios de universidades</td>
+<td>Site oficial de cada instituição</td>
+<td>Teses, dissertações, artigos, livros, relatórios e outros materiais, conforme a política do repositório.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="internacionais-e-regionais">Internacionais e regionais</h3>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Endereço</th>
+<th>Utilidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LA Referencia</td>
+<td>https://www.lareferencia.info/</td>
+<td>Agrega a produção de repositórios de acesso aberto da América Latina e da Espanha.</td>
+</tr>
+<tr>
+<td>CORE</td>
+<td>https://core.ac.uk/</td>
+<td>Busca artigos de pesquisa de acesso aberto em repositórios e outras fontes.</td>
+</tr>
+<tr>
+<td>OpenAIRE Explore</td>
+<td>https://explore.openaire.eu/</td>
+<td>Pesquisa publicações e outros resultados da ciência aberta internacional.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Nota:</strong> nem todo registro possui texto integral disponível. Um serviço pode identificar uma obra, mas encaminhar para uma página externa ou registrar restrições de acesso.</p>
+<h2 id="passo-a-passo-de-pesquisa">12.2. Passo a passo de pesquisa</h2>
+<h3 id="passo-1-selecionar-uma-referência">Passo 1 — Selecionar uma referência</h3>
+<p>Abra a planilha de controle bibliográfico. Escolha um item com status <strong>Indefinido</strong>, <strong>Não encontrado</strong> ou <strong>Encontrado</strong>, sem download concluído. Copie o sobrenome do autor e duas ou três palavras características do título. Se houver, copie também o <strong>DOI</strong>.</p>
+<h3 id="passo-2-escolher-a-fonte-mais-apropriada">Passo 2 — Escolher a fonte mais apropriada</h3>
+<ul>
+<li><strong>Tese ou dissertação brasileira:</strong> comece pela <strong>BDTD</strong> e pelo repositório da universidade de defesa.</li>
+<li><strong>Artigo publicado em periódico:</strong> comece pela <strong>SciELO</strong>, pelo site oficial da revista (Seção 13) e pelo <strong>Portal CAPES</strong>.</li>
+<li><strong>Documento científico brasileiro em acesso aberto:</strong> consulte também o <strong>Oasisbr</strong>.</li>
+<li><strong>Publicação internacional:</strong> tente <strong>CORE</strong>, <strong>OpenAIRE</strong> e <strong>LA Referencia</strong>, conforme a origem e a área do trabalho.</li>
+</ul>
+<h3 id="passo-3-realizar-a-pesquisa">Passo 3 — Realizar a pesquisa</h3>
+<p>Digite o título exato entre aspas, o sobrenome do autor ou palavras distintivas do título. Acrescente o ano somente se necessário. Exemplo genérico: <code>&quot;SOBRENOME&quot; &quot;PALAVRAS DO TÍTULO&quot;</code>.</p>
+<p>Use os campos de pesquisa avançada disponíveis. <strong>Não presuma que todos os portais interpretam <code>AND</code>, aspas e outros operadores da mesma maneira</strong> (Seção 4.2). Se a busca não encontrar a obra, experimente menos termos e os campos separados de autor e título.</p>
+<h3 id="passo-4-filtrar-resultados">Passo 4 — Filtrar resultados</h3>
+<p>Quando o portal oferecer filtros, restrinja os resultados por <strong>tipo de documento, autor, instituição, data, idioma ou área do conhecimento</strong>.</p>
+<h3 id="passo-5-conferir-o-registro-bibliográfico">Passo 5 — Conferir o registro bibliográfico</h3>
+<p>Abra o registro mais provável e confirme o <strong>título integral, a autoria, o ano, a instituição ou revista, a edição</strong> e, quando existir, o <strong>DOI ou identificador permanente</strong>. Cuidado com versões preliminares, edições diferentes e homônimos.</p>
+<h3 id="passo-6-abrir-ou-baixar-o-texto-integral">Passo 6 — Abrir ou baixar o texto integral</h3>
+<p>Se houver um botão oficial como <strong>PDF</strong>, <strong>Download</strong>, <strong>Texto completo</strong>, <strong>Acessar documento</strong> ou equivalente, utilize-o para abrir ou salvar o arquivo, respeitando as condições da fonte. Na <strong>BDTD</strong>, normalmente é necessário seguir o link até o repositório da instituição responsável; o PDF costuma estar hospedado lá.</p>
+<p>No <strong>Portal CAPES</strong>, alguns documentos exigem autenticação institucional. Quando a instituição oferece acesso remoto, utilize <strong>Acesso CAFe</strong> ou o método oficial indicado pela biblioteca (como VPN ou proxy institucional). O acesso à interface do portal não assegura acesso a todos os conteúdos contratados.</p>
+<h3 id="passo-7-conferir-o-arquivo-e-atualizar-a-planilha">Passo 7 — Conferir o arquivo e atualizar a planilha</h3>
+<p>Abra o documento baixado e verifique se está íntegro, se corresponde à referência selecionada e se contém páginas legíveis. Na planilha:</p>
+<ul>
+<li><strong>Link Remoto / Busca:</strong> registre o endereço estável do documento ou de seu registro.</li>
+<li><strong>Arquivo Local:</strong> registre o nome do PDF, EPUB ou outro arquivo realmente salvo.</li>
+<li><strong>Status — Encontrado:</strong> quando o registro ou acesso existir, mas o arquivo ainda não estiver baixado.</li>
+<li><strong>Status — Baixado:</strong> quando o arquivo tiver sido obtido e conferido.</li>
+<li><strong>Status — Não encontrado:</strong> quando a busca não localizar uma correspondência confiável.</li>
+<li><strong>Status — Indisponível:</strong> quando o material foi identificado, mas não há acesso utilizável nas condições verificadas.</li>
+<li><strong>Observações:</strong> indique eventual embargo, autenticação exigida, edição divergente, acesso parcial ou link quebrado.</li>
+</ul>
+<h2 id="casos-específicos">12.3. Casos específicos</h2>
+<h3 id="capes-e-acesso-institucional">CAPES e acesso institucional</h3>
+<ol type="1">
+<li>Acesse https://www.periodicos.capes.gov.br/.</li>
+<li>Faça a pesquisa básica pelo tema, título ou autor.</li>
+<li>Se o texto integral estiver restrito, procure <strong>Acesso CAFe</strong> e selecione a instituição à qual você está vinculado, quando elegível.</li>
+<li>Utilize exclusivamente as credenciais fornecidas por essa instituição.</li>
+<li>Abra o artigo no site do provedor e utilize as opções de acesso ou download disponíveis.</li>
+</ol>
+<h3 id="bdtd-e-tesesdissertações">BDTD e teses/dissertações</h3>
+<ol type="1">
+<li>Acesse https://bdtd.ibict.br/.</li>
+<li>Pesquise por título, autor ou assunto; use a busca avançada quando necessário.</li>
+<li>Abra a ficha da tese ou dissertação.</li>
+<li>Siga o endereço para o repositório da universidade.</li>
+<li>Verifique se o PDF está disponível e registre o link permanente.</li>
+</ol>
+<h3 id="scielo-e-artigos">SciELO e artigos</h3>
+<ol type="1">
+<li>Acesse https://www.scielo.org/pt-br/search/.</li>
+<li>Pesquise pelo título, autor ou termo do assunto.</li>
+<li>Selecione o artigo e confira DOI, revista, volume, número e ano.</li>
+<li>Utilize a opção de texto integral ou PDF disponibilizada pela revista.</li>
+</ol>
+<h2 id="dicas-úteis">12.4. Dicas úteis</h2>
+<ul>
+<li><strong>Pesquise em mais de um idioma</strong> quando o assunto tiver bibliografia internacional.</li>
+<li><strong>Priorize o DOI ou link permanente</strong> para registrar a fonte, em vez da URL provisória de uma página de resultados.</li>
+<li><strong>Não confunda acesso ao registro com acesso ao texto completo.</strong></li>
+<li><strong>Prefira o arquivo do repositório institucional</strong> quando houver múltiplas cópias de procedência incerta.</li>
+<li>Se a publicação não aparecer num agregador, <strong>pesquise diretamente no repositório da instituição ou no site da revista</strong>.</li>
+<li>Caso o trabalho esteja sob embargo, registre essa condição e procure versões autorizadas ou acesso pela biblioteca.</li>
+</ul>
+<h2 id="resultado-esperado-e-referências-de-serviço">12.5. Resultado esperado e referências de serviço</h2>
+<p>Ao concluir esta seção, o pesquisador deverá ser capaz de localizar documentos em fontes institucionais, confirmar os dados bibliográficos, obter arquivos disponíveis e manter a planilha atualizada.</p>
+<ul>
+<li>CAPES — Obter acesso ao Portal de Periódicos: https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/carta-de-servicos-ao-usuario/obter-acesso-ao-portal-de-periodicos-da-capes</li>
+<li>BDTD — Perguntas frequentes: https://bdtd.ibict.br/vufind/faq/home</li>
+<li>Ibict — Apresentação do Oasisbr: https://www.gov.br/ibict/pt-br/site-ibict-2025/assuntos/informacao-cientifica/oasisbr/apresentacao</li>
+<li>SciELO — Pesquisa: https://www.scielo.org/pt-br/search/</li>
+<li>LA Referencia: https://www.lareferencia.info/</li>
+<li>CORE: https://core.ac.uk/</li>
+<li>OpenAIRE Explore: https://explore.openaire.eu/</li>
+</ul>
+<h1 id="seção-13-pesquisa-diretamente-em-revistas-acadêmicas">Seção 13 — Pesquisa diretamente em revistas acadêmicas</h1>
+<p><strong>Objetivo.</strong> Localizar artigos científicos nos próprios sites dos periódicos acadêmicos, incluindo revistas brasileiras e internacionais, sem depender exclusivamente de grandes bases de dados.</p>
+<h2 id="onde-pesquisar-1">13.1. Onde pesquisar</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Fonte</th>
+<th>Endereço</th>
+<th>Utilidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SciELO</td>
+<td>https://www.scielo.org/</td>
+<td>Pesquisa em periódicos e artigos, com ampla cobertura de produção latino-americana em acesso aberto.</td>
+</tr>
+<tr>
+<td>DOAJ</td>
+<td>https://doaj.org/</td>
+<td>Busca de periódicos e artigos de acesso aberto.</td>
+</tr>
+<tr>
+<td>Crossref Metadata Search</td>
+<td>https://search.crossref.org/</td>
+<td>Identificação e verificação de DOI e metadados bibliográficos. Não é um repositório de PDFs.</td>
+</tr>
+<tr>
+<td>Portal oficial do periódico</td>
+<td>Endereço identificado na referência ou em buscador</td>
+<td>Acesso aos artigos, fascículos, volumes e informações editoriais.</td>
+</tr>
+<tr>
+<td>Portal de periódicos de universidade</td>
+<td>Endereço institucional da universidade</td>
+<td>Revistas científicas administradas pela instituição, frequentemente com interface OJS.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="procedimento-geral">13.2. Procedimento geral</h2>
+<p><strong>Passo 1 — Escolher um artigo da planilha.</strong> Consulte as colunas de autor, título, ano, referência ABNT e DOI ou Stable URL, quando disponíveis.</p>
+<p><strong>Passo 2 — Identificar a revista.</strong> Localize o nome do periódico na referência completa. Se houver DOI, consulte <code>https://doi.org/</code> seguido do identificador, ou pesquise no Crossref.</p>
+<p><strong>Passo 3 — Acessar a revista.</strong> Abra o site oficial. Procure os menus <em>Search / Buscar</em>, <em>Archives / Edições anteriores</em>, <em>Issues / Números</em> ou <em>Current / Edição atual</em>. Os nomes variam conforme o portal.</p>
+<p><strong>Passo 4 — Pesquisar por título ou autor.</strong> Comece por uma expressão distintiva entre aspas, quando o sistema aceitar. Alternativamente, digite apenas o sobrenome do autor e duas ou três palavras do título.</p>
+<p><strong>Passo 5 — Navegar por volume e fascículo.</strong> Se o mecanismo de busca falhar, use as informações de ano, volume e número da referência para abrir o fascículo em que o artigo foi publicado.</p>
+<p><strong>Passo 6 — Conferir a referência.</strong> Compare título, autoria, ano, periódico, volume, número, intervalo de páginas e DOI. Nem todos esses campos existem em toda revista; registre somente os efetivamente confirmados.</p>
+<p><strong>Passo 7 — Obter o arquivo.</strong> Se a página oferecer <em>PDF</em>, <em>Download PDF</em> ou outra opção legítima, utilize-a. Algumas revistas disponibilizam apenas HTML para leitura; outras exigem autenticação ou assinatura. Não confunda o link da página do artigo com um link direto para o PDF.</p>
+<p><strong>Passo 8 — Atualizar a planilha.</strong> Registre o URL permanente da página ou o DOI na coluna <strong>Link Remoto / Busca</strong>, o nome do arquivo em <strong>Arquivo Local</strong>, quando houver, e atualize o <strong>Status</strong>:</p>
+<ul>
+<li><strong>Encontrado:</strong> publicação localizada e conferida, mas sem arquivo baixado.</li>
+<li><strong>Baixado:</strong> arquivo efetivamente salvo e conferido.</li>
+<li><strong>Não encontrado:</strong> busca realizada sem localizar a publicação.</li>
+<li><strong>Indisponível:</strong> publicação conhecida, mas sem acesso utilizável nas condições verificadas.</li>
+<li><strong>Indefinido:</strong> pesquisa ainda não realizada.</li>
+</ul>
+<h2 id="caminho-alternativo-pelo-doi">13.3. Caminho alternativo pelo DOI</h2>
+<ol type="1">
+<li>Copie o DOI da referência, por exemplo <code>10.xxxx/identificador</code>.</li>
+<li>Abra <code>https://doi.org/10.xxxx/identificador</code>, substituindo pelo DOI real, ou pesquise-o em <code>https://search.crossref.org/</code>.</li>
+<li>Confirme a página e os metadados correspondentes.</li>
+<li>Procure o texto completo no site do periódico ou em repositório institucional autorizado.</li>
+</ol>
+<p><strong>Importante:</strong> possuir DOI não significa que o texto integral seja gratuito. O Crossref é usado principalmente para identificação e conferência bibliográfica.</p>
+<h2 id="quando-o-site-utiliza-ojs">13.4. Quando o site utiliza OJS</h2>
+<p>Muitas revistas utilizam o <strong>Open Journal Systems (OJS)</strong>. É comum encontrar as seções <em>Atual</em>, <em>Arquivos</em>, <em>Sobre</em>, <em>Buscar</em> e páginas próprias para cada artigo. Para localizar uma publicação antiga, abra <strong>Arquivos</strong>, escolha o fascículo e procure o artigo no sumário. A disposição exata depende da versão e do tema visual utilizado pelo periódico.</p>
+<h2 id="boas-práticas-de-pesquisa">13.5. Boas práticas de pesquisa</h2>
+<ul>
+<li>Prefira o PDF disponibilizado pelo site oficial da revista ou pelo repositório institucional.</li>
+<li>Registre o DOI e o endereço da página do artigo, não apenas o endereço temporário do PDF.</li>
+<li>Quando localizar versões diferentes, confira edição, paginação, data, correções e retratações.</li>
+<li>Preserve o título original do artigo, incluindo diacríticos e caracteres de outros alfabetos.</li>
+<li>Verifique, sempre que possível, a licença e as condições de reutilização.</li>
+<li>Antes de marcar <strong>Baixado</strong>, abra o arquivo, confira se corresponde à referência e teste se o texto está legível.</li>
+</ul>
+<h2 id="resultado-esperado-e-fontes-consultadas">13.6. Resultado esperado e fontes consultadas</h2>
+<p>Ao concluir o procedimento, o leitor terá localizado uma publicação no site oficial de uma revista, conferido seus dados bibliográficos e registrado corretamente sua disponibilidade e, quando permitido, seu arquivo na planilha de acompanhamento.</p>
+<ul>
+<li>SciELO: https://www.scielo.org/</li>
+<li>Directory of Open Access Journals (DOAJ): https://doaj.org/</li>
+<li>Crossref — Looking up metadata and identifiers: https://support.crossref.org/hc/en-us/articles/213420286-Looking-up-metadata-and-identifiers</li>
+<li>Crossref Metadata Search: https://search.crossref.org/</li>
+<li>Public Knowledge Project — documentação OJS: https://docs.pkp.sfu.ca/</li>
+</ul>
+<h1 id="seção-14-pesquisa-avançada-no-google-para-localizar-publicações-acadêmicas">Seção 14 — Pesquisa avançada no Google para localizar publicações acadêmicas</h1>
+<p><strong>Objetivo.</strong> Localizar referências, páginas de editoras e repositórios e arquivos acadêmicos em formatos como PDF, DOCX, DJVU e EPUB. Os comandos desta seção são exemplos de pesquisa, não garantias de que o arquivo esteja disponível ou possa ser baixado. Eles funcionam da mesma forma em qualquer navegador, no Windows, no macOS ou no Linux.</p>
+<h2 id="partir-da-planilha">14.1. Partir da planilha</h2>
+<p>Na planilha de controle bibliográfico, copie o sobrenome do autor (coluna A) e duas ou três palavras características do título (coluna B). Acrescente o ano (coluna C) apenas se ajudar a distinguir edições.</p>
+<pre class="text"><code>&quot;Cross&quot; &quot;Canaanite Myth&quot; &quot;1973&quot;</code></pre>
+<p>No Google, escrever dois termos ou expressões entre aspas já combina os critérios; <strong>não é necessário digitar <code>AND</code></strong>. Aspas exigem correspondência da expressão, o que pode restringir demais a pesquisa quando o título aparece com grafia ou pontuação diferente.</p>
+<h2 id="localizar-pdfs">14.2. Localizar PDFs</h2>
+<p>Acrescente <code>filetype:pdf</code> à consulta:</p>
+<pre class="text"><code>&quot;Cross&quot; &quot;Canaanite Myth&quot; filetype:pdf</code></pre>
+<p>Para artigos, substitua pelo sobrenome e por palavras do título. O filtro de formato é útil para encontrar PDFs indexados pelo Google, mas não garante acesso gratuito nem legitimidade da cópia.</p>
+<h2 id="experimentar-outros-formatos">14.3. Experimentar outros formatos</h2>
+<p>Repita a busca, trocando o formato por um de cada vez:</p>
+<pre class="text"><code>&quot;linguística histórica&quot; filetype:docx
+&quot;história antiga&quot; filetype:epub
+&quot;gramática&quot; filetype:pdf</code></pre>
+<p>O Google documenta a indexação de PDF, DOCX e EPUB. Para <strong>DJVU</strong>, o resultado pode ser irregular: essa extensão não consta da relação principal de formatos indexáveis publicada pelo Google. Quando a consulta <code>filetype:djvu</code> não produzir resultados confiáveis, procure o título sem filtro e examine a página da biblioteca digital.</p>
+<h2 id="restringir-a-busca-a-um-domínio">14.4. Restringir a busca a um domínio</h2>
+<p>Utilize <code>site:</code> para pesquisar apenas em um endereço:</p>
+<pre class="text"><code>&quot;religious texts&quot; site:archive.org
+&quot;linguística&quot; filetype:pdf site:edu.br
+&quot;história&quot; filetype:pdf site:scielo.br</code></pre>
+<p>Não adicione espaço depois de <code>site:</code> ou <code>filetype:</code>. A busca por <code>site:edu.br</code> pode retornar resultados de diferentes instituições com esse domínio; para pesquisar uma universidade, prefira seu domínio completo.</p>
+<h2 id="excluir-resultados-irrelevantes-e-ampliar-consultas">14.5. Excluir resultados irrelevantes e ampliar consultas</h2>
+<p>O sinal de menos exclui um termo específico:</p>
+<pre class="text"><code>&quot;Canaanite Myth&quot; -resenha</code></pre>
+<p>Para ampliar o resultado, retire o ano, remova parte das aspas, experimente uma variante do título ou consulte a forma abreviada do nome do autor. O operador <code>OR</code> (em maiúsculas) serve para alternativas, como <code>&quot;thesis&quot; OR &quot;dissertation&quot;</code>, mas o Google pode interpretar consultas complexas de modo diferente das bases acadêmicas especializadas.</p>
+<h2 id="conferir-a-fonte">14.6. Conferir a fonte</h2>
+<p>Antes de baixar um arquivo, compare <strong>autor, título, edição, ano, editora e paginação</strong>, quando disponíveis. Prefira a página oficial da revista, editora, universidade ou repositório. Não confunda uma resenha, um resumo ou um índice com a publicação integral.</p>
+<p>Se a busca localizar apenas uma referência, o registro bibliográfico ainda pode ser útil: copie o DOI ou o endereço do catálogo e continue a procura em outra fonte.</p>
+<h2 id="atualizar-a-planilha-de-controle">14.7. Atualizar a planilha de controle</h2>
+<ul>
+<li><strong>Link Remoto / Busca (F):</strong> registre a URL da página em que encontrou o documento ou o registro bibliográfico.</li>
+<li><strong>Arquivo Local (E):</strong> informe o nome do arquivo quando ele tiver sido obtido e conferido.</li>
+<li><strong>Status (D):</strong> use <em>Encontrado</em> quando a obra estiver localizada, mas sem arquivo salvo; use <em>Baixado</em> para arquivo efetivamente obtido nas condições de acesso permitidas.</li>
+<li><strong>Observações (K):</strong> indique se o arquivo possui OCR, se é uma edição diferente ou se exige acesso institucional.</li>
+</ul>
+<h2 id="consulta-rápida-operadores-do-google">14.8. Consulta rápida — operadores do Google</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Operador</th>
+<th>Função</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>&quot;...&quot;</code></td>
+<td>Busca expressão exata</td>
+<td><code>&quot;Canaanite Myth&quot;</code></td>
+</tr>
+<tr>
+<td><code>filetype:</code></td>
+<td>Restringe a formato indexado</td>
+<td><code>filetype:pdf</code></td>
+</tr>
+<tr>
+<td><code>site:</code></td>
+<td>Restringe a domínio ou site</td>
+<td><code>site:edu.br</code></td>
+</tr>
+<tr>
+<td><code>-</code></td>
+<td>Exclui palavra</td>
+<td><code>-resenha</code></td>
+</tr>
+<tr>
+<td><code>OR</code></td>
+<td>Aceita uma ou outra alternativa</td>
+<td><code>&quot;thesis&quot; OR &quot;dissertation&quot;</code></td>
+</tr>
+<tr>
+<td><code>after:</code> / <code>before:</code></td>
+<td>Filtra pela data de atualização ou indexação da página, <strong>não necessariamente</strong> pelo ano original da publicação</td>
+<td><code>after:2020</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>A ausência de resultados não significa que a obra não exista: ela pode estar em catálogo não indexado, sob outro título, em outra edição ou disponível apenas por assinatura. Para recuperação bibliográfica completa, complemente a busca com Google Acadêmico, repositórios institucionais, páginas dos periódicos, JSTOR e catálogos de bibliotecas.</p>
+<p><strong>Fontes oficiais consultadas (26/11/2026):</strong></p>
+<ul>
+<li>Google Search Help — Refine Google searches: https://support.google.com/websearch/answer/2466433</li>
+<li>Google Search Central — File types indexable by Google: https://developers.google.com/search/docs/crawling-indexing/indexable-file-types</li>
+</ul>
+<h1 id="seção-15-organização-dos-arquivos-bibliográficos-no-windows-macos-e-linux">Seção 15 — Organização dos arquivos bibliográficos no Windows, macOS e Linux</h1>
+<p><strong>Objetivo.</strong> Organizar os documentos acadêmicos localizados durante a pesquisa para que possam ser recuperados com facilidade, relacionados à planilha de controle bibliográfico e preservados sem perdas ou duplicações desnecessárias. O procedimento vale para livros, artigos, teses, dissertações e materiais complementares obtidos por meios autorizados. Cada etapa pode ser feita pelo gerenciador de arquivos (Explorador de Arquivos, Finder ou o gerenciador do Linux) ou, opcionalmente, pelo terminal (Seção 15.6).</p>
+<h2 id="criar-uma-pasta-principal-de-pesquisa">15.1. Criar uma pasta principal de pesquisa</h2>
+<p>Crie uma pasta denominada <code>Pesquisa_Bibliografica</code> em <strong>Documentos</strong> ou em outro local com espaço suficiente. Dentro dela, organize os documentos por <strong>tipo</strong> ou por <strong>tema/projeto</strong> de pesquisa, conforme a necessidade. Exemplo:</p>
+<pre class="text"><code>Pesquisa_Bibliografica/
+├── 00_Entrada/
+├── 01_Livros/
+├── 02_Artigos/
+├── 03_Teses_Dissertacoes/
+├── 04_Capitulos/
+├── 05_Outros/
+├── 90_Revisar/
+└── Controle_Bibliografico.xlsx</code></pre>
+<p>Para várias pesquisas, repita a estrutura dentro de uma pasta por tema, por exemplo <code>Pesquisa_Bibliografica/Historia_da_Escrita/02_Artigos/</code>. A pasta <code>00_Entrada</code> recebe arquivos recém-obtidos. Os documentos cuja identificação ainda não foi confirmada vão para <code>90_Revisar</code>. Não crie estruturas muito profundas: uma hierarquia simples facilita a busca e a sincronização.</p>
+<ul>
+<li><strong>Windows:</strong> abra o Explorador de Arquivos (<code>Win + E</code>), selecione <strong>Documentos</strong> e pressione <code>Ctrl + Shift + N</code> (ou <strong>Novo → Pasta</strong>).</li>
+<li><strong>macOS:</strong> abra o Finder, entre em <strong>Documentos</strong> e pressione <code>Shift + Command + N</code>.</li>
+<li><strong>Linux:</strong> no gerenciador de arquivos, entre em <strong>Documentos</strong> e pressione <code>Ctrl + Shift + N</code> (ou botão direito → <strong>Nova pasta</strong>).</li>
+</ul>
+<h2 id="padronizar-os-nomes-dos-arquivos">15.2. Padronizar os nomes dos arquivos</h2>
+<p>Formato sugerido, que mantém os arquivos ordenados por <strong>autor</strong>, depois <strong>ano</strong> e <strong>título</strong>:</p>
+<pre class="text"><code>SOBRENOME_Ano_Titulo-abreviado.extensao</code></pre>
+<p>Exemplos fictícios:</p>
+<pre class="text"><code>Silva_2021_Historia-das-religioes.pdf
+Oliveira_2018_Analise-de-manuscritos.pdf
+Pereira_2024_Fontes-documentais.epub</code></pre>
+<p><strong>Recomendações:</strong> mantenha o sobrenome principal, o ano da edição efetivamente consultada e palavras distintivas do título; preserve a extensão original (<code>.pdf</code>, <code>.epub</code>, <code>.docx</code> etc.); evite caracteres incompatíveis entre sistemas (<code>/</code>, <code>\</code>, <code>:</code>, <code>*</code>, <code>?</code>, <code>&quot;</code>, <code>&lt;</code>, <code>&gt;</code>, <code>|</code>); diferencie edições e traduções com um complemento, se necessário (por exemplo, <code>_2ed</code> ou <code>_pt</code>). Atualize a coluna <strong>Arquivo Local</strong> da planilha sempre que renomear um arquivo.</p>
+<p>Para renomear pelo gerenciador de arquivos: selecione o arquivo e pressione <code>F2</code> (Windows e Linux) ou <code>Enter</code> (macOS).</p>
+<h2 id="conferir-cada-documento-antes-de-arquivar">15.3. Conferir cada documento antes de arquivar</h2>
+<ol type="1">
+<li>Abra o arquivo e confirme se ele não está corrompido.</li>
+<li>Compare <strong>autor, título, ano e edição</strong> com a referência procurada.</li>
+<li>No caso de PDFs digitalizados, teste a busca ou a seleção de palavras. Se não houver texto pesquisável, registre essa condição; o OCR é uma etapa opcional (Seção 16).</li>
+<li>Confira se o documento está completo (quando aplicável) e se a fonte permite sua guarda e utilização.</li>
+<li>Mova o arquivo da pasta <code>00_Entrada</code> para a pasta de destino.</li>
+</ol>
+<p>Ao registrar a procedência, prefira a página oficial do documento, o DOI, a Stable URL ou o endereço do repositório, em vez de apenas um endereço temporário de download.</p>
+<h2 id="identificar-duplicatas-sem-excluir-arquivos-precipitadamente">15.4. Identificar duplicatas sem excluir arquivos precipitadamente</h2>
+<p>Duas cópias com nomes diferentes podem ser idênticas, mas também podem corresponder a <strong>edições distintas</strong> ou a versões com qualidade diferente (OCR, paginação, cores, notas). Compare primeiro as propriedades e o conteúdo.</p>
+<ul>
+<li><strong>Windows:</strong> no Explorador, use a pesquisa e ordene por nome, tamanho ou data. Abra os candidatos e compare-os.</li>
+<li><strong>macOS:</strong> no Finder, utilize a busca por nome e a visualização em lista para comparar tamanho e data.</li>
+<li><strong>Linux:</strong> no gerenciador de arquivos, use a busca e a visualização em lista com as colunas de tamanho e data.</li>
+<li><strong>Comparação precisa:</strong> arquivos com o mesmo hash SHA-256 têm os mesmos bytes. Hashes diferentes <strong>não provam</strong> que os documentos sejam obras diferentes (podem conter o mesmo texto com metadados ou digitalização distintos).</li>
+</ul>
+<p>Para conferir o hash de <strong>um</strong> arquivo, sem modificá-lo:</p>
+<div class="sourceCode" id="cb30"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows (PowerShell)</span></span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>Get-FileHash <span class="op">-</span>Algorithm SHA256 <span class="st">&quot;C:\caminho\para\arquivo.pdf&quot;</span></span></code></pre></div>
+<div class="sourceCode" id="cb31"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="ex">shasum</span> <span class="at">-a</span> 256 <span class="st">&quot;/caminho/para/arquivo.pdf&quot;</span></span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Linux</span></span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sha256sum</span> <span class="st">&quot;/caminho/para/arquivo.pdf&quot;</span></span></code></pre></div>
+<p>Não utilize comandos de exclusão em lote como parte do procedimento básico. Mantenha os candidatos a duplicata em <code>90_Revisar</code> até decidir qual versão preservar.</p>
+<h2 id="relacionar-os-arquivos-à-planilha">15.5. Relacionar os arquivos à planilha</h2>
+<p>Na aba <strong>Controle bibliográfico</strong>, atualize os campos já definidos no manual:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Coluna</th>
+<th>Campo</th>
+<th>O que registrar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D</td>
+<td>Status</td>
+<td><code>Encontrado</code> quando apenas localizado; <code>Baixado</code> quando uma cópia autorizada foi efetivamente salva e conferida</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Arquivo Local</td>
+<td>Nome do arquivo e, preferencialmente, o caminho relativo à pasta principal, como <code>02_Artigos/Silva_2021_Historia-das-religioes.pdf</code></td>
+</tr>
+<tr>
+<td>F</td>
+<td>Link Remoto / Busca</td>
+<td>DOI, Stable URL ou endereço da página de origem</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Referência Completa (ABNT)</td>
+<td>Dados bibliográficos consolidados</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Observações</td>
+<td>Edição, condição do OCR, permissões, acesso restrito, link da cópia na nuvem, necessidade de revisão e outras informações</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use barras normais (<code>/</code>) no caminho relativo, que valem nos três sistemas. <strong>Importante:</strong> se o material só puder ser lido em um aplicativo por assinatura ou por empréstimo temporário, não marque <code>Baixado</code> como se houvesse um arquivo independente autorizado para arquivamento. Registre <code>Encontrado</code> e descreva a modalidade de acesso em <strong>Observações</strong>.</p>
+<h2 id="mover-e-renomear-pelo-terminal-opcional">15.6. Mover e renomear pelo terminal (opcional)</h2>
+<p>Os comandos abaixo criam a estrutura da Seção 15.1, trazem os PDFs da pasta <strong>Downloads</strong> para <code>00_Entrada</code>, renomeiam um arquivo e o movem para a pasta definitiva. Eles <strong>não substituem</strong> arquivos que já existam no destino. Troque os nomes de exemplo pelos seus.</p>
+<p><strong>Windows (PowerShell):</strong></p>
+<div class="sourceCode" id="cb32"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="va">$base</span> <span class="op">=</span> <span class="fu">Join-Path</span> <span class="op">([</span>Environment<span class="op">]::</span>GetFolderPath<span class="op">(</span><span class="st">&#39;MyDocuments&#39;</span><span class="op">))</span> <span class="st">&#39;Pesquisa_Bibliografica&#39;</span></span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a><span class="st">&#39;00_Entrada&#39;</span><span class="op">,</span><span class="st">&#39;01_Livros&#39;</span><span class="op">,</span><span class="st">&#39;02_Artigos&#39;</span><span class="op">,</span><span class="st">&#39;03_Teses_Dissertacoes&#39;</span><span class="op">,</span><span class="st">&#39;04_Capitulos&#39;</span><span class="op">,</span><span class="st">&#39;05_Outros&#39;</span><span class="op">,</span><span class="st">&#39;90_Revisar&#39;</span> <span class="op">|</span> <span class="fu">ForEach-Object</span> <span class="op">{</span> <span class="fu">New-Item</span> <span class="op">-</span>ItemType Directory <span class="op">-</span>Force <span class="op">-</span>Path <span class="op">(</span><span class="fu">Join-Path</span> <span class="va">$base</span> <span class="va">$_</span><span class="op">)</span> <span class="op">|</span> <span class="fu">Out-Null</span> <span class="op">}</span></span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Move-Item</span> <span class="op">-</span>Path <span class="st">&quot;</span><span class="va">$HOME</span><span class="st">\Downloads\*.pdf&quot;</span> <span class="op">-</span>Destination <span class="st">&quot;</span><span class="va">$base</span><span class="st">\00_Entrada&quot;</span></span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a><span class="fu">Rename-Item</span> <span class="op">-</span>Path <span class="st">&quot;</span><span class="va">$base</span><span class="st">\00_Entrada\arquivo baixado.pdf&quot;</span> <span class="op">-</span>NewName <span class="st">&#39;Silva_2021_Historia-das-religioes.pdf&#39;</span></span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a><span class="fu">Move-Item</span> <span class="op">-</span>Path <span class="st">&quot;</span><span class="va">$base</span><span class="st">\00_Entrada\Silva_2021_Historia-das-religioes.pdf&quot;</span> <span class="op">-</span>Destination <span class="st">&quot;</span><span class="va">$base</span><span class="st">\02_Artigos&quot;</span></span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a><span class="fu">Get-ChildItem</span> <span class="st">&quot;</span><span class="va">$base</span><span class="st">\02_Artigos&quot;</span> <span class="op">|</span> <span class="fu">Sort-Object</span> Name</span></code></pre></div>
+<p>No Windows, a pasta <strong>Documentos</strong> pode estar sincronizada com o OneDrive; o primeiro comando encontra o local correto em qualquer caso. Se um arquivo de mesmo nome já existir no destino, o <code>Move-Item</code> mostra um erro e não move: confira as duas cópias (Seção 15.4).</p>
+<p><strong>macOS (Terminal):</strong></p>
+<div class="sourceCode" id="cb33"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> ~/Documents</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> Pesquisa_Bibliografica/<span class="dt">{00_Entrada</span><span class="op">,</span><span class="dt">01_Livros</span><span class="op">,</span><span class="dt">02_Artigos</span><span class="op">,</span><span class="dt">03_Teses_Dissertacoes</span><span class="op">,</span><span class="dt">04_Capitulos</span><span class="op">,</span><span class="dt">05_Outros</span><span class="op">,</span><span class="dt">90_Revisar}</span></span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Pesquisa_Bibliografica</span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> <span class="at">-n</span> ~/Downloads/<span class="pp">*</span>.pdf 00_Entrada/</span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> <span class="at">-n</span> <span class="st">&quot;00_Entrada/arquivo baixado.pdf&quot;</span> <span class="st">&quot;00_Entrada/Silva_2021_Historia-das-religioes.pdf&quot;</span></span>
+<span id="cb33-6"><a href="#cb33-6" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> <span class="at">-n</span> 00_Entrada/Silva_2021_Historia-das-religioes.pdf 02_Artigos/</span>
+<span id="cb33-7"><a href="#cb33-7" aria-hidden="true" tabindex="-1"></a><span class="fu">ls</span> <span class="at">-1</span> 02_Artigos</span></code></pre></div>
+<p><strong>Linux (Terminal):</strong></p>
+<div class="sourceCode" id="cb34"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> <span class="st">&quot;</span><span class="va">$(</span><span class="ex">xdg-user-dir</span> DOCUMENTS<span class="va">)</span><span class="st">&quot;</span></span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> <span class="at">-p</span> Pesquisa_Bibliografica/<span class="dt">{00_Entrada</span><span class="op">,</span><span class="dt">01_Livros</span><span class="op">,</span><span class="dt">02_Artigos</span><span class="op">,</span><span class="dt">03_Teses_Dissertacoes</span><span class="op">,</span><span class="dt">04_Capitulos</span><span class="op">,</span><span class="dt">05_Outros</span><span class="op">,</span><span class="dt">90_Revisar}</span></span>
+<span id="cb34-3"><a href="#cb34-3" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> Pesquisa_Bibliografica</span>
+<span id="cb34-4"><a href="#cb34-4" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> <span class="at">-n</span> <span class="st">&quot;</span><span class="va">$(</span><span class="ex">xdg-user-dir</span> DOWNLOAD<span class="va">)</span><span class="st">&quot;</span>/<span class="pp">*</span>.pdf 00_Entrada/</span>
+<span id="cb34-5"><a href="#cb34-5" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> <span class="at">-n</span> <span class="st">&quot;00_Entrada/arquivo baixado.pdf&quot;</span> <span class="st">&quot;00_Entrada/Silva_2021_Historia-das-religioes.pdf&quot;</span></span>
+<span id="cb34-6"><a href="#cb34-6" aria-hidden="true" tabindex="-1"></a><span class="fu">mv</span> <span class="at">-n</span> 00_Entrada/Silva_2021_Historia-das-religioes.pdf 02_Artigos/</span>
+<span id="cb34-7"><a href="#cb34-7" aria-hidden="true" tabindex="-1"></a><span class="fu">ls</span> <span class="at">-1</span> 02_Artigos</span></code></pre></div>
+<p>No macOS e no Linux, a opção <code>-n</code> impede que <code>mv</code> substitua um arquivo existente. Para outros formatos, repita o terceiro comando trocando <code>*.pdf</code> por <code>*.epub</code>, <code>*.djvu</code> ou <code>*.docx</code>. Arquivos baixados pelo Telegram File Downloader ficam na pasta <code>downloads</code> do aplicativo (Seção 9.3); use o mesmo comando, trocando a pasta de origem.</p>
+<h2 id="fazer-cópias-de-segurança">15.7. Fazer cópias de segurança</h2>
+<p>Mantenha pelo menos uma cópia atualizada da pasta de pesquisa em outro dispositivo ou serviço de armazenamento autorizado. Não confie exclusivamente na pasta Downloads. Os sistemas trazem ferramentas próprias: <strong>Histórico de Arquivos</strong> ou <strong>Backup do Windows</strong> (Windows), <strong>Time Machine</strong> (macOS) e <strong>Backups/Déjà Dup</strong> (Linux). A rotina completa está na Seção 17.4.</p>
+<p>Uma rotina simples é atualizar a cópia de segurança após cada sessão relevante de pesquisa e conferir periodicamente se o arquivo <code>Controle_Bibliografico.xlsx</code> pode ser aberto.</p>
+<h2 id="enviar-para-a-nuvem-e-copiar-o-link-de-compartilhamento-opcional">15.8. Enviar para a nuvem e copiar o link de compartilhamento (opcional)</h2>
+<p>Serviços como <strong>Google Drive</strong>, <strong>OneDrive</strong> e <strong>Dropbox</strong> guardam uma cópia fora do computador e permitem gerar um link para colaboradores.</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Serviço</th>
+<th>Enviar a pasta</th>
+<th>Copiar o link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google Drive</strong></td>
+<td>No navegador (drive.google.com), <strong>Novo → Upload de pasta</strong>; no Windows e no macOS, também pelo aplicativo <em>Google Drive para computador</em></td>
+<td>Botão direito no item → <strong>Compartilhar</strong> → <strong>Copiar link</strong></td>
+</tr>
+<tr>
+<td><strong>OneDrive</strong></td>
+<td>No Windows, mova a pasta para <em>OneDrive</em> no Explorador; no macOS, pelo aplicativo OneDrive; no Linux, pelo navegador (onedrive.live.com)</td>
+<td>Botão direito → <strong>Compartilhar</strong> → <strong>Copiar link</strong></td>
+</tr>
+<tr>
+<td><strong>Dropbox</strong></td>
+<td>Aplicativos para Windows, macOS e Linux (pasta <em>Dropbox</em>) ou navegador (dropbox.com)</td>
+<td>Botão direito → <strong>Compartilhar</strong> → <strong>Copiar link</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Antes de enviar o link, confira <strong>quem pode abrir</strong>: prefira o acesso restrito às pessoas indicadas e a permissão de <strong>leitura</strong> (<em>Leitor</em>/<em>Visualizador</em>); evite “qualquer pessoa com o link” para materiais com restrição de direitos. Registre o link da cópia em <strong>Observações</strong> na planilha, se for útil, e siga as regras de compartilhamento da Seção 17.5.</p>
+<h2 id="checklist-de-encerramento-de-uma-sessão">15.9. Checklist de encerramento de uma sessão</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Arquivos recentes conferidos e movidos de <code>00_Entrada</code>.</label></li>
+<li><label><input type="checkbox"></input>Nomes ajustados sem perder a identificação de edição e formato.</label></li>
+<li><label><input type="checkbox"></input>Duplicatas possíveis isoladas para revisão, sem exclusão automática.</label></li>
+<li><label><input type="checkbox"></input>Planilha atualizada com status, arquivo local e link de origem.</label></li>
+<li><label><input type="checkbox"></input>Cópia de segurança atualizada.</label></li>
+</ul>
+<p><strong>Resultado esperado:</strong> cada referência da planilha passa a apontar para uma fonte verificável e, quando houver arquivo local, para uma cópia identificada e organizada. O pesquisador reencontra rapidamente um documento, distingue edições e evita buscas e downloads repetidos.</p>
+<h1 id="seção-16-ocr-conversão-de-formatos-e-verificação-da-qualidade-dos-documentos">Seção 16 — OCR, conversão de formatos e verificação da qualidade dos documentos</h1>
+<p><strong>Objetivo.</strong> Verificar se um arquivo acadêmico está íntegro e legível, reconhecer o texto de PDFs digitalizados quando necessário e converter formatos compatíveis para facilitar a leitura e a pesquisa.</p>
+<blockquote>
+<p>Esta seção pressupõe arquivos obtidos legalmente e conversões permitidas pelos respectivos direitos de uso. Não aborda a remoção de DRM nem a transformação de empréstimos temporários em cópias permanentes.</p>
+</blockquote>
+<h2 id="identificar-o-tipo-de-documento">16.1. Identificar o tipo de documento</h2>
+<ul>
+<li><strong>PDF com texto:</strong> permite selecionar, copiar e localizar palavras; normalmente não precisa de OCR.</li>
+<li><strong>PDF digitalizado (imagem):</strong> exibe páginas como imagens; pode precisar de OCR para pesquisa textual.</li>
+<li><strong>PDF híbrido:</strong> mistura texto eletrônico e imagens; exige avaliação página a página.</li>
+<li><strong>EPUB:</strong> livro eletrônico com texto geralmente refluível; a paginação e o layout variam conforme o leitor.</li>
+<li><strong>DJVU:</strong> formato usado em certas digitalizações de livros, que pode conter uma camada de texto ou apenas imagens.</li>
+<li><strong>DOCX/TXT:</strong> formatos editáveis ou de texto; a conversão para PDF não substitui a conferência do conteúdo.</li>
+</ul>
+<h2 id="primeiro-teste-o-pdf-já-possui-texto-pesquisável">16.2. Primeiro teste: o PDF já possui texto pesquisável?</h2>
+<ol type="1">
+<li>Abra o PDF no visualizador habitual: navegador ou Adobe Acrobat Reader (Windows, macOS), Pré-Visualização (macOS), Visualizador de Documentos/Evince ou Okular (Linux).</li>
+<li>Tente <strong>selecionar uma palavra</strong> do corpo do texto com o cursor.</li>
+<li>Use <strong>Ctrl + F</strong> (Windows e Linux) ou <strong>Command + F</strong> (macOS) e pesquise um termo visível na página.</li>
+<li>Repita o teste em páginas do início, do meio e do fim do arquivo. Confira especialmente notas de rodapé, caracteres especiais, tabelas e páginas com duas colunas.</li>
+<li>Se o texto já for corretamente selecionável e pesquisável, <strong>não execute OCR novamente sem necessidade</strong>.</li>
+</ol>
+<p>Com o Poppler instalado (Seção 16.4), o comando <code>pdffonts &quot;arquivo.pdf&quot;</code> ajuda no diagnóstico: se a lista de fontes vier vazia, o PDF provavelmente contém apenas imagens.</p>
+<p><strong>Atenção:</strong> texto selecionável não significa OCR perfeito. Em publicações acadêmicas, verifique sinais diacríticos, ligaduras, fórmulas e letras gregas e hebraicas.</p>
+<h2 id="aplicar-ocr-pela-interface-gráfica">16.3. Aplicar OCR pela interface gráfica</h2>
+<p>No <strong>Adobe Acrobat</strong> (Windows e macOS), abra uma cópia do PDF digitalizado e procure as ferramentas de <strong>Digitalização e OCR / Reconhecer texto</strong>. Escolha o idioma quando solicitado, execute o reconhecimento e salve com outro nome. As opções exatas variam conforme a versão e o plano do software. No Linux, o aplicativo gráfico <strong>OCRFeeder</strong> ou o OCRmyPDF (Seção 16.4) cumprem essa função.</p>
+<p>Depois, volte ao teste da Seção 16.2. Não sobrescreva o documento original antes de verificar a qualidade do resultado.</p>
+<h2 id="ocr-gratuito-com-ocrmypdf-opcional-windows-macos-e-linux">16.4. OCR gratuito com OCRmyPDF (opcional; Windows, macOS e Linux)</h2>
+<p><strong>Ferramentas:</strong> <a href="https://ocrmypdf.readthedocs.io/">OCRmyPDF</a> e <a href="https://tesseract-ocr.github.io/">Tesseract OCR</a>. O processamento é local, sem enviar o arquivo a terceiros.</p>
+<p><strong>Instalação:</strong></p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Comandos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>macOS</strong> (Homebrew)</td>
+<td><code>brew install ocrmypdf tesseract-lang poppler</code></td>
+</tr>
+<tr>
+<td><strong>Linux</strong> (Ubuntu/Debian)</td>
+<td><code>sudo apt install ocrmypdf tesseract-ocr-por tesseract-ocr-eng poppler-utils</code> (outros idiomas: <code>tesseract-ocr-heb</code>, <code>tesseract-ocr-grc</code> etc.)</td>
+</tr>
+<tr>
+<td><strong>Windows</strong></td>
+<td>Instale o Tesseract (com os idiomas desejados) e o Ghostscript, inclua o Tesseract no PATH e rode <code>py -3 -m pip install ocrmypdf</code>, como na etapa 1.3 da Seção 9.3. Alternativa: WSL com os comandos do Linux.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Exemplo de uso em um terminal, dentro da pasta que contém o PDF (o comando é o mesmo nos três sistemas):</p>
+<div class="sourceCode" id="cb35"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="ex">ocrmypdf</span> <span class="at">--skip-text</span> <span class="at">-l</span> por+eng <span class="st">&quot;arquivo_original.pdf&quot;</span> <span class="st">&quot;arquivo_com_ocr.pdf&quot;</span></span></code></pre></div>
+<ul>
+<li><code>--skip-text</code>: preserva as páginas que já contêm texto, evitando reconhecimento repetido.</li>
+<li><code>-l por+eng</code>: reconhecimento em português e inglês, desde que ambos os pacotes de idioma estejam instalados. Outros códigos: <code>spa</code>, <code>fra</code>, <code>deu</code>, <code>ita</code>, <code>heb</code> (hebraico), <code>grc</code> (grego antigo), <code>ell</code> (grego moderno).</li>
+<li>O segundo nome designa <strong>um arquivo novo</strong>, preservando o original.</li>
+</ul>
+<p>Para conferir os idiomas instalados, rode <code>tesseract --list-langs</code>. Teste os resultados primeiro em um trecho pequeno.</p>
+<p><strong>Não utilize <code>--force-ocr</code> como configuração padrão:</strong> essa opção rasteriza o conteúdo digital, pode prejudicar vetores e altera a qualidade do documento. Quando o OCR existente estiver defeituoso, refaça o OCR sobre <strong>uma cópia</strong>, conforme a documentação da ferramenta (opção <code>--redo-ocr</code>).</p>
+<p><strong>PDFs baixados pelo Telegram File Downloader:</strong> o aplicativo executa o OCR sem <code>--skip-text</code>; por isso, falha em PDFs que já têm texto (o original continua em <code>downloads</code>). Para esses arquivos, use o comando acima.</p>
+<h2 id="conferir-a-qualidade-depois-do-ocr">16.5. Conferir a qualidade depois do OCR</h2>
+<p>Inspecione pelo menos:</p>
+<ol type="1">
+<li><strong>Integridade:</strong> o arquivo abre, o número de páginas foi preservado e não há página ausente ou em branco inesperadamente.</li>
+<li><strong>Leitura visual:</strong> caracteres nítidos, margens completas e páginas sem rotação errada.</li>
+<li><strong>Pesquisa:</strong> palavras reais são encontradas pela função de busca.</li>
+<li><strong>Seleção:</strong> trechos copiados correspondem ao que está impresso.</li>
+<li><strong>Textos complexos:</strong> notas, colunas, índices, numeração, caracteres gregos e hebraicos, diacríticos e fórmulas.</li>
+<li><strong>Tamanho:</strong> tamanho do arquivo compatível com a resolução e a quantidade de páginas.</li>
+</ol>
+<p>Quando a camada de texto for muito defeituosa, anote <strong>OCR a revisar</strong> nas observações da planilha; o status <strong>Baixado</strong> continua apropriado apenas se o arquivo tiver sido efetivamente obtido e verificado.</p>
+<h2 id="converter-formatos-com-o-calibre">16.6. Converter formatos com o Calibre</h2>
+<p>O <a href="https://calibre-ebook.com/">Calibre</a> (Windows, macOS e Linux) organiza e converte diversos formatos de livros digitais sem DRM. O procedimento geral consiste em adicionar o arquivo à biblioteca, selecionar <strong>Converter livros</strong>, escolher o formato de saída e revisar o resultado.</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Origem</th>
+<th>Destino</th>
+<th>Considerações</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EPUB</td>
+<td>PDF</td>
+<td>Útil para impressão ou compartilhamento autorizado; pode alterar a paginação.</td>
+</tr>
+<tr>
+<td>EPUB</td>
+<td>EPUB</td>
+<td>Revisão de metadados e formatação, quando necessário.</td>
+</tr>
+<tr>
+<td>DOCX</td>
+<td>PDF</td>
+<td>Útil para arquivamento; revise fontes, notas e quebras de página.</td>
+</tr>
+<tr>
+<td>DJVU</td>
+<td>PDF</td>
+<td>A qualidade depende da ferramenta e do conteúdo de origem; revise as camadas de texto.</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>EPUB</td>
+<td>Conversão frequentemente problemática em livros com notas, colunas e diagramação complexa.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Importante:</strong> a conversão de PDF para EPUB tende a gerar erros de ordem de leitura e formatação, especialmente em trabalhos acadêmicos. O Calibre não converte livros protegidos por DRM.</p>
+<h2 id="organização-e-registro-na-planilha">16.7. Organização e registro na planilha</h2>
+<p>Sugestão de nomes, mantendo as cópias distintas:</p>
+<pre class="text"><code>SOBRENOME_Ano_Titulo.pdf
+SOBRENOME_Ano_Titulo_OCR.pdf
+SOBRENOME_Ano_Titulo.epub</code></pre>
+<p>Não altere o status para <strong>Baixado</strong> apenas porque uma publicação foi encontrada em um site ou está disponível dentro de um aplicativo de assinatura. Na planilha, atualize:</p>
+<ul>
+<li><strong>Status:</strong> <code>Baixado</code> somente para arquivo disponível localmente e legitimamente obtido; <code>Encontrado</code> se houver apenas link, prévia ou acesso temporário.</li>
+<li><strong>Arquivo Local:</strong> nome exato e, se conveniente, a pasta relativa.</li>
+<li><strong>Link Remoto / Busca:</strong> página de origem ou DOI.</li>
+<li><strong>Observações:</strong> <code>PDF pesquisável</code>, <code>OCR aplicado</code>, <code>OCR a revisar</code>, <code>EPUB convertido</code>, <code>Acesso apenas por assinatura</code> etc.</li>
+</ul>
+<h2 id="checklist-final">16.8. Checklist final</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Documento identificado por autor, título e edição.</label></li>
+<li><label><input type="checkbox"></input>Arquivo abre corretamente e não faltam páginas.</label></li>
+<li><label><input type="checkbox"></input>Texto pesquisável testado em diferentes páginas.</label></li>
+<li><label><input type="checkbox"></input>OCR aplicado somente quando necessário.</label></li>
+<li><label><input type="checkbox"></input>Símbolos e idiomas especiais conferidos.</label></li>
+<li><label><input type="checkbox"></input>Arquivo original preservado.</label></li>
+<li><label><input type="checkbox"></input>Conversão revisada em diferentes páginas.</label></li>
+<li><label><input type="checkbox"></input>Nome e pasta padronizados.</label></li>
+<li><label><input type="checkbox"></input>Planilha atualizada com localização, origem e observações.</label></li>
+</ul>
+<p><strong>Fontes técnicas:</strong></p>
+<ul>
+<li>Adobe Acrobat — Reconhecimento de texto em PDFs: https://helpx.adobe.com/acrobat/desktop/create-documents/scan-documents-to-pdfs/recognize-text.html</li>
+<li>OCRmyPDF — instalação e receitas: https://ocrmypdf.readthedocs.io/en/stable/installation.html e https://ocrmypdf.readthedocs.io/en/stable/cookbook.html</li>
+<li>Tesseract — dados e idiomas suportados: https://tesseract-ocr.github.io/tessdoc/Data-Files-in-different-versions</li>
+<li>Calibre — manual de conversão: https://manual.calibre-ebook.com/conversion.html</li>
+<li>Calibre — gerenciamento de direitos digitais: https://manual.calibre-ebook.com/drm.html</li>
+</ul>
+<h1 id="seção-17-catalogação-cópias-de-segurança-e-compartilhamento-da-biblioteca-digital">Seção 17 — Catalogação, cópias de segurança e compartilhamento da biblioteca digital</h1>
+<p><strong>Objetivo.</strong> Concluir a pesquisa bibliográfica mantendo os documentos identificáveis, localizáveis, íntegros e acessíveis às pessoas autorizadas.</p>
+<h2 id="conferir-a-planilha-de-controle">17.1. Conferir a planilha de controle</h2>
+<p>Abra <code>Controle_Bibliografico.xlsx</code> e revise os registros. Cada linha deve corresponder a <strong>uma publicação ou edição claramente identificada</strong>, evitando criar novas linhas apenas porque o mesmo documento apareceu em sites diferentes.</p>
+<p>Confira os campos essenciais:</p>
+<ul>
+<li><strong>Autor (sobrenome), Título e Ano:</strong> reproduza os dados da edição consultada.</li>
+<li><strong>Status:</strong> <code>Indefinido</code>, <code>Não encontrado</code>, <code>Encontrado</code>, <code>Baixado</code> ou <code>Indisponível</code>.</li>
+<li><strong>Arquivo Local:</strong> nome exato do documento salvo; se útil, o caminho relativo na biblioteca.</li>
+<li><strong>Link Remoto / Busca:</strong> endereço da página do periódico, repositório, catálogo ou registro bibliográfico.</li>
+<li><strong>Referência Completa (ABNT):</strong> a referência revisada.</li>
+<li><strong>Tipo, Língua, Acesso Original e Observações:</strong> detalhes úteis à recuperação, ao acesso e à qualidade.</li>
+</ul>
+<p><strong>Critério:</strong> <code>Encontrado</code> significa que foi localizada uma fonte, um registro ou uma possibilidade de consulta, mas não há cópia local verificada. <code>Baixado</code> significa que um arquivo foi efetivamente obtido, está acessível e foi conferido, respeitadas as condições de uso. Um livro consultável apenas no aplicativo de uma assinatura não deve ser classificado como arquivo local baixado.</p>
+<h2 id="criar-um-inventário-da-biblioteca">17.2. Criar um inventário da biblioteca</h2>
+<p>Além da planilha bibliográfica, mantenha, quando o acervo crescer, um inventário técnico (por exemplo, <code>Inventario_Arquivos.csv</code>) com os campos:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Exemplo</th>
+<th>Finalidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identificador</td>
+<td><code>ART-0042</code></td>
+<td>Referência interna estável</td>
+</tr>
+<tr>
+<td>Nome do arquivo</td>
+<td><code>Silva_2021_Titulo-abreviado.pdf</code></td>
+<td>Identificar rapidamente</td>
+</tr>
+<tr>
+<td>Caminho relativo</td>
+<td><code>02_Artigos/Silva_2021_Titulo-abreviado.pdf</code></td>
+<td>Localizar o arquivo</td>
+</tr>
+<tr>
+<td>Formato</td>
+<td><code>PDF</code></td>
+<td>Identificar o tipo</td>
+</tr>
+<tr>
+<td>Tamanho</td>
+<td><code>8,4 MB</code></td>
+<td>Conferir movimentações</td>
+</tr>
+<tr>
+<td>SHA-256</td>
+<td>sequência hexadecimal</td>
+<td>Detectar alterações e duplicatas exatas</td>
+</tr>
+<tr>
+<td>OCR</td>
+<td><code>Sim / Não / Parcial</code></td>
+<td>Saber se é pesquisável</td>
+</tr>
+<tr>
+<td>Licença ou condição de acesso</td>
+<td><code>CC BY / institucional / assinatura / verificar</code></td>
+<td>Orientar o uso e o compartilhamento</td>
+</tr>
+<tr>
+<td>Data da conferência</td>
+<td><code>AAAA-MM-DD</code></td>
+<td>Rastrear a revisão</td>
+</tr>
+</tbody>
+</table></div>
+<p>O inventário não substitui a referência bibliográfica: ele documenta <strong>o arquivo digital</strong> relacionado à obra.</p>
+<h2 id="verificar-integridade-e-duplicatas">17.3. Verificar integridade e duplicatas</h2>
+<p>Antes de arquivar definitivamente:</p>
+<ol type="1">
+<li>Abra o documento e confirme que corresponde à referência.</li>
+<li>Verifique as páginas iniciais e finais, a legibilidade e a integridade do PDF.</li>
+<li>Confirme, quando necessário, se o texto permite seleção e pesquisa; se o OCR for recente, faça uma amostragem.</li>
+<li>Compare documentos aparentemente duplicados por nome, edição e quantidade de páginas.</li>
+<li>Opcionalmente, calcule o hash SHA-256 para reconhecer cópias <strong>byte a byte idênticas</strong>:</li>
+</ol>
+<div class="sourceCode" id="cb37"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows (PowerShell)</span></span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>Get-FileHash <span class="op">-</span>Algorithm SHA256 <span class="st">&quot;arquivo.pdf&quot;</span></span></code></pre></div>
+<div class="sourceCode" id="cb38"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="ex">shasum</span> <span class="at">-a</span> 256 <span class="st">&quot;arquivo.pdf&quot;</span></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Linux</span></span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sha256sum</span> <span class="st">&quot;arquivo.pdf&quot;</span></span></code></pre></div>
+<p>Hashes iguais identificam cópias exatas; hashes diferentes <strong>não provam</strong> que sejam edições distintas, pois metadados, OCR ou compressão alteram os bytes. Não apague duplicatas automaticamente. Mova as suspeitas para <code>90_Revisar</code> e decida após a conferência.</p>
+<h2 id="fazer-cópias-de-segurança-1">17.4. Fazer cópias de segurança</h2>
+<p>Adote, sempre que possível, o princípio <strong>3-2-1</strong>: três cópias dos dados, em pelo menos dois meios ou sistemas distintos, com uma cópia fora do dispositivo principal.</p>
+<ol type="1">
+<li><strong>Cópia de trabalho:</strong> pasta <code>Pesquisa_Bibliografica</code> no computador.</li>
+<li><strong>Cópia local independente:</strong> SSD ou HD externo, com <strong>Histórico de Arquivos</strong>/<strong>Backup do Windows</strong> (Windows), <strong>Time Machine</strong> (macOS) ou <strong>Backups/Déjà Dup</strong> (Linux).</li>
+<li><strong>Cópia externa:</strong> armazenamento em nuvem (Seção 15.8) ou outro local físico seguro.</li>
+</ol>
+<p>Inclua a planilha, os documentos, o inventário e as notas de pesquisa. A sincronização em nuvem é útil, mas não substitui necessariamente um backup com histórico de versões: exclusões ou alterações acidentais também são sincronizadas.</p>
+<p>Estabeleça uma rotina simples: backup após grandes sessões de pesquisa e teste periódico de restauração. Proteja com criptografia as cópias que contiverem informações pessoais ou confidenciais (BitLocker no Windows, FileVault ou disco criptografado no macOS, LUKS no Linux).</p>
+<h2 id="compartilhar-de-modo-organizado-e-autorizado">17.5. Compartilhar de modo organizado e autorizado</h2>
+<p>Ao disponibilizar resultados a colaboradores:</p>
+<ul>
+<li>Compartilhe primeiro <strong>a bibliografia e a planilha</strong>, indicando o estado de cada item e seus links de origem.</li>
+<li>Prefira URLs permanentes, DOI, repositórios institucionais e páginas oficiais de editoras e periódicos.</li>
+<li>Envie arquivos diretamente apenas quando a licença, a titularidade ou a autorização de uso permitirem.</li>
+<li>Para materiais de assinatura, empréstimo temporário ou acesso institucional, compartilhe o <strong>link de consulta</strong> em vez de redistribuir uma cópia restrita.</li>
+<li>Ao usar armazenamento em nuvem, conceda somente a permissão necessária (<em>Leitor</em>/<em>Visualizador</em> ou <em>Editor</em>), evite links públicos inadvertidos e revise os destinatários.</li>
+<li>Não inclua senhas, tokens, credenciais de plataformas, arquivos de sessão de aplicativos (como <code>config.json</code> e <code>.session</code> do Telegram File Downloader) ou dados pessoais nos pacotes compartilhados.</li>
+</ul>
+<p>Para uma entrega de pesquisa, uma estrutura simples é suficiente:</p>
+<pre class="text"><code>Entrega_Bibliografica/
+├── 00_LEIA-ME.txt
+├── Bibliografia_Simplificada.txt
+├── Controle_Bibliografico.xlsx
+├── Inventario_Arquivos.csv
+└── Documentos_Autorizados/</code></pre>
+<p>O arquivo <code>00_LEIA-ME.txt</code> deve explicar o conteúdo da pasta, a data da entrega, as convenções de nomenclatura e eventuais limitações de acesso. Para enviar a pasta inteira como um arquivo, compacte-a: botão direito → <strong>Compactar para arquivo ZIP</strong> (Windows), <strong>Comprimir</strong> (macOS) ou <strong>Comprimir…</strong> (Linux).</p>
+<h2 id="concluir-a-pesquisa-e-registrar-pendências">17.6. Concluir a pesquisa e registrar pendências</h2>
+<p>Use o filtro <strong>Status</strong> da planilha para revisar os itens ainda não concluídos:</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Status</th>
+<th>Próxima ação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Indefinido</code></td>
+<td>Iniciar ou retomar a pesquisa</td>
+</tr>
+<tr>
+<td><code>Não encontrado</code></td>
+<td>Tentar novas grafias, catálogos, DOI e bases alternativas</td>
+</tr>
+<tr>
+<td><code>Encontrado</code></td>
+<td>Conferir a fonte e as opções autorizadas de acesso</td>
+</tr>
+<tr>
+<td><code>Baixado</code></td>
+<td>Verificar nome, localização, integridade e backup</td>
+</tr>
+<tr>
+<td><code>Indisponível</code></td>
+<td>Registrar o motivo e conservar a referência</td>
+</tr>
+</tbody>
+</table></div>
+<p>Se uma obra for descoberta durante a pesquisa e não constar da bibliografia inicial, acrescente uma nova linha após confirmar sua identidade. Não modifique registros já consolidados sem uma justificativa bibliográfica clara.</p>
+<h2 id="checklist-final-1">17.7. Checklist final</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Todas as referências possuem status atualizado.</label></li>
+<li><label><input type="checkbox"></input>Nomes de arquivos e caminhos correspondem aos documentos existentes.</label></li>
+<li><label><input type="checkbox"></input>PDFs e demais formatos foram abertos e conferidos.</label></li>
+<li><label><input type="checkbox"></input>Arquivos duplicados ou problemáticos foram revisados.</label></li>
+<li><label><input type="checkbox"></input>A planilha, a bibliografia e os documentos estão organizados.</label></li>
+<li><label><input type="checkbox"></input>Há pelo menos uma cópia de segurança independente, testada quando possível.</label></li>
+<li><label><input type="checkbox"></input>Licenças e condições de compartilhamento foram consideradas.</label></li>
+<li><label><input type="checkbox"></input>As pendências foram registradas para a próxima rodada de pesquisa.</label></li>
+</ul>
+<p><strong>Resultado esperado:</strong> uma biblioteca digital pesquisável, com referências confiáveis, arquivos identificados, histórico de localização e condições de acesso claramente documentadas.</p>
+<h1 id="anexo-a-manual-detalhado-do-kit-bibliográfico-versão-2">Anexo A — Manual detalhado do Kit Bibliográfico (versão 2)</h1>
+<h2 id="a.1.-visão-geral">A.1. Visão geral</h2>
+<p>O kit transforma um levantamento bibliográfico feito por IA em uma página HTML com abas por idioma, que exporta listas em Markdown e TXT. Ele tem duas metades, e saber qual é qual evita a maioria dos erros:</p>
+<ul>
+<li><strong>Curadoria</strong> (feita pela IA, varia a cada execução): uma IA com pesquisa na web segue o <code>PROMPT-MESTRE.md</code> e devolve as referências como JSON.</li>
+<li><strong>Formatação</strong> (feita pelo script, sempre igual): o <code>gerar_bibliografia.py</code> lê esse JSON e produz a página e os arquivos de texto.</li>
+</ul>
+<p>O script não pesquisa, não valida e não baixa nada. Ele só organiza o que a IA entregou. Toda referência precisa ser conferida em catálogo, editora ou repositório antes de ser citada.</p>
+<h2 id="a.2.-conteúdo-do-zip">A.2. Conteúdo do ZIP</h2>
+<p>O arquivo <code>kit_bibliografia_generico_v2.zip</code> contém uma única pasta, <code>kit_bibliografia_generico_v2</code>. Todos os comandos deste anexo são executados de dentro dela.</p>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Arquivo</th>
+<th>Função</th>
+<th>Usado por</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PROMPT-MESTRE.md</code></td>
+<td>Instrução para a IA; você troca <code>[TEMA]</code> e <code>[RECORTE]</code></td>
+<td>Você, colando na IA</td>
+</tr>
+<tr>
+<td><code>gerar_bibliografia.py</code></td>
+<td>Converte o JSON em HTML; com <code>--exportar-textos</code> grava também MD e TXT</td>
+<td>Python, no computador ou na IA</td>
+</tr>
+<tr>
+<td><code>fundir_json.py</code></td>
+<td>Junta os JSONs das rodadas de revisão sem repetir referências idênticas</td>
+<td>Python</td>
+</tr>
+<tr>
+<td><code>exemplo-dados.json</code></td>
+<td>Três referências fictícias, só para teste</td>
+<td>Python</td>
+</tr>
+<tr>
+<td><code>LEIA-ME.md</code></td>
+<td>Guia curto de uso</td>
+<td>Você</td>
+</tr>
+<tr>
+<td><code>exemplo-bibliografia.html</code></td>
+<td>Exemplo da página gerada</td>
+<td>Navegador</td>
+</tr>
+<tr>
+<td><code>exemplo-bibliografia_totais.md</code></td>
+<td>Exemplo da exportação completa</td>
+<td>Editor de texto</td>
+</tr>
+<tr>
+<td><code>exemplo-bibliografia_totais-simplificada.md</code> e <code>.txt</code></td>
+<td>Exemplo da lista simples, só as referências</td>
+<td>Editor de texto</td>
+</tr>
+</tbody>
+</table></div>
+<p>O JSON é o contrato entre as duas metades: a IA o escreve no formato do <code>PROMPT-MESTRE.md</code>, e o script o lê sem interpretar nada além dos campos previstos.</p>
+<p><strong>Fluxo resumido:</strong> configurar o tema → obter o JSON → verificar as fontes → gerar o HTML e as listas → conferir as exportações → acompanhar a busca na planilha.</p>
+<p>A conferência fecha o ciclo: um erro achado nela volta para o JSON, e o script é rodado de novo.</p>
+<h2 id="a.3.-pré-requisitos-e-preparação-única">A.3. Pré-requisitos e preparação única</h2>
+<p>Você precisa de três coisas:</p>
+<ul>
+<li>Uma IA com pesquisa na web ativada (Claude, ChatGPT, Gemini, Grok, Perplexity ou equivalente). Sem pesquisa, a IA inventa referências.</li>
+<li>Para gerar a página: Python 3 no computador, ou uma IA com execução de código.</li>
+<li>Um navegador. As fontes tipográficas vêm do Google Fonts; sem internet, o navegador usa fontes substitutas e a página funciona igual.</li>
+</ul>
+<div class="tabela"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Terminal</th>
+<th>Comando do Python</th>
+<th>Conferência</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 10/11</td>
+<td>PowerShell ou Terminal</td>
+<td><code>py -3</code></td>
+<td><code>py -3 --version</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Terminal</td>
+<td><code>python3</code></td>
+<td><code>python3 --version</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td>Terminal</td>
+<td><code>python3</code></td>
+<td><code>python3 --version</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Se o Python não estiver instalado: no <strong>Windows</strong>, use o instalador de python.org (marque <strong>Add python.exe to PATH</strong>) ou <code>winget install Python.Python.3.12</code>; no <strong>macOS</strong>, o instalador de python.org ou <code>brew install python</code>; no <strong>Linux</strong> (Ubuntu/Debian), <code>sudo apt install python3</code>.</p>
+<p>Faça uma vez só:</p>
+<ol type="1">
+<li>Descompacte o ZIP numa pasta fixa. Exemplos: <code>C:\Users\NOME\Documents\kit_bibliografia_generico_v2</code> (Windows), <code>/Users/NOME/Documents/kit_bibliografia_generico_v2</code> (macOS) ou <code>/home/NOME/Documentos/kit_bibliografia_generico_v2</code> (Linux). <code>NOME</code> é o seu usuário no computador.</li>
+<li>Abra o terminal e entre na pasta: <code>cd CAMINHO_DA_PASTA/kit_bibliografia_generico_v2</code>. Atalho: digite <code>cd</code>, arraste a pasta para a janela do terminal e pressione Enter.</li>
+<li>Rode o teste: <code>python3 gerar_bibliografia.py exemplo-dados.json -o exemplo.html --exportar-textos</code> (no Windows, <code>py -3</code> no lugar de <code>python3</code>).</li>
+<li>A resposta esperada começa com <code>OK · 3 referências</code> e lista quatro arquivos criados. Se apareceu isso, o kit está pronto.</li>
+</ol>
+<h2 id="a.4.-passo-a-passo-no-claude.ai">A.4. Passo a passo no Claude.ai</h2>
+<p>No Claude.ai, o caminho mais curto é um Projeto que guarda o prompt, mais o ZIP anexado ao chat quando chega a hora de gerar a página.</p>
+<h3 id="preparar-o-projeto-uma-vez">Preparar o Projeto (uma vez)</h3>
+<ol type="1">
+<li>Crie um Projeto, por exemplo “Levantamentos bibliográficos”.</li>
+<li>Cole o texto do <code>PROMPT-MESTRE.md</code> (da linha <code>---</code> em diante) nas instruções do Projeto. Deixe <code>[TEMA]</code> e <code>[RECORTE]</code> como estão: você os informa a cada chat.</li>
+<li>Nas configurações da conta, confirme que a execução de código e criação de arquivos está ligada. Ela é necessária para o Claude rodar o script.</li>
+</ol>
+<h3 id="cada-nova-pesquisa">Cada nova pesquisa</h3>
+<ol type="1">
+<li>Abra um chat novo dentro do Projeto e ligue a pesquisa na web.</li>
+<li>Escreva o tema e o recorte, por exemplo: <code>TEMA: história da escrita. RECORTE: estudos revisados por pares de 2015 a 2026, incluindo teses. Siga as instruções do Projeto e devolva somente o JSON.</code></li>
+<li>Leia o JSON e peça correções no mesmo chat (referência duplicada, ano errado, idioma mal classificado).</li>
+<li>Anexe o <code>kit_bibliografia_generico_v2.zip</code> e envie o comando abaixo.</li>
+<li>Baixe os arquivos devolvidos, abra o HTML no navegador e confira as abas.</li>
+</ol>
+<pre class="text"><code>Descompacte o ZIP anexado. Salve o JSON da sua última resposta, sem cercas de código, como dados.json dentro da pasta kit_bibliografia_generico_v2. Dentro dessa pasta, execute:
+python3 gerar_bibliografia.py dados.json -o bibliografia.html --exportar-textos
+Me devolva para download: dados.json, bibliografia.html, bibliografia_totais.md, bibliografia_totais-simplificada.md e bibliografia_totais-simplificada.txt.</code></pre>
+<p>O ambiente de execução da IA é Linux, por isso o comando usa <code>python3</code> mesmo que você esteja no Windows. Sem execução de código, copie o JSON, salve-o como <code>dados.json</code> na pasta do kit e siga a seção seguinte.</p>
+<h2 id="a.5.-no-computador-e-em-outras-ias">A.5. No computador e em outras IAs</h2>
+<h3 id="no-computador">No computador</h3>
+<ol type="1">
+<li>Salve o JSON devolvido pela IA como <code>dados.json</code>, em UTF-8, dentro da pasta do kit. No <strong>Windows</strong>, use o Bloco de Notas → <strong>Salvar como</strong> → Codificação <strong>UTF-8</strong>. No <strong>macOS</strong>, use o TextEdit em <strong>Formatar → Converter em Texto Simples</strong> antes de salvar. No <strong>Linux</strong>, qualquer editor de texto salva em UTF-8 por padrão.</li>
+<li>Entre na pasta: <code>cd CAMINHO_DA_PASTA/kit_bibliografia_generico_v2</code>.</li>
+<li>Rode: <code>python3 gerar_bibliografia.py dados.json -o bibliografia.html --exportar-textos</code> (Windows: <code>py -3 gerar_bibliografia.py ...</code>).</li>
+<li>Abra <code>bibliografia.html</code> no navegador.</li>
+</ol>
+<p>O comando grava quatro arquivos na pasta: <code>bibliografia.html</code>, <code>bibliografia_totais.md</code> (completo, com numeração, categoria, acesso e notas), <code>bibliografia_totais-simplificada.md</code> e <code>bibliografia_totais-simplificada.txt</code> (só as referências, uma por parágrafo). Sem <code>--exportar-textos</code>, sai apenas o HTML.</p>
+<p>O <code>--exportar-textos</code> só exporta a aba Resultados totais. As exportações de cada idioma saem dos botões de cada aba no HTML: Markdown completo, lista simples <code>.md</code> e lista simples <code>.txt</code>.</p>
+<p>Ao gerar, o script também avisa (sem interromper) quando uma referência tem <code>lang</code> ou <code>acc</code> fora dos valores previstos, <code>md</code> vazio ou a marca <code>NÃO CONFIRMADO</code> em <code>note</code>.</p>
+<h3 id="em-outras-ias">Em outras IAs</h3>
+<ul>
+<li><strong>ChatGPT, Gemini e Grok</strong>: cole o <code>PROMPT-MESTRE.md</code> com o tema, ligue a navegação e peça só o JSON. Para gerar a página, anexe o ZIP e use o mesmo comando da seção do Claude.ai, desde que a execução de código esteja disponível na sua conta.</li>
+<li><strong>Perplexity e IAs sem execução de código</strong>: use-as só para o JSON e gere a página no computador.</li>
+<li>Em qualquer uma, se a IA não conseguiu navegar, ela deve dizer isso. Não aceite uma lista apresentada como verificada sem consulta a fontes.</li>
+</ul>
+<h2 id="a.6.-ressubmeter-os-resultados-a-novas-ias">A.6. Ressubmeter os resultados a novas IAs</h2>
+<p>Uma IA sozinha deixa lacunas e erros. Passar o JSON por outras IAs, cada uma com uma tarefa diferente, amplia a cobertura e pega erros. O JSON circula entre elas sem mudar de formato, porque todas seguem o mesmo esquema.</p>
+<h3 id="as-rodadas">As rodadas</h3>
+<ol type="1">
+<li><strong>Levantamento base</strong> (IA A, ex.: Claude): <code>PROMPT-MESTRE.md</code> com o tema. Salve como <code>dados_r1.json</code>.</li>
+<li><strong>Verificação</strong> (IA B, ex.: ChatGPT com navegação): envie <code>dados_r1.json</code> com o prompt de verificação abaixo. Salve como <code>dados_r2.json</code>.</li>
+<li><strong>Ampliação</strong> (IA C, ex.: Gemini, Grok ou Perplexity): envie <code>dados_r2.json</code> com o prompt de ampliação. Salve só os itens novos como <code>novos_r3.json</code>.</li>
+<li><strong>Verificação dos novos</strong>: passe <code>novos_r3.json</code> pela rodada 2 numa IA diferente da que os encontrou.</li>
+<li><strong>Fusão</strong>: junte <code>dados_r2.json</code> e os novos conferidos em <code>dados.json</code> com o <code>fundir_json.py</code> (abaixo) e revise as duplicatas que sobrarem.</li>
+<li><strong>Geração</strong>: rode o <code>gerar_bibliografia.py</code> sobre o <code>dados.json</code> final.</li>
+</ol>
+<p>Quando o JSON for longo, anexe o arquivo em vez de colar o texto. Guarde todas as versões na pasta do kit para comparar e voltar atrás.</p>
+<h3 id="prompt-de-verificação-rodada-2">Prompt de verificação (rodada 2)</h3>
+<pre class="text"><code>Anexo um JSON de levantamento bibliográfico sobre [TEMA], no esquema do PROMPT-MESTRE. Com pesquisa na web, confira cada referência em catálogo, editora, periódico ou repositório.
+Corrija autor, título, editora, ano, páginas, DOI e o campo acc quando a fonte mostrar outro dado. Não acrescente itens e não reescreva referências corretas.
+Em note, registre &quot;Conferido em: &lt;fonte&gt;&quot; ou &quot;NÃO CONFIRMADO: &lt;motivo&gt;&quot;. Não apague itens não confirmados; apenas marque-os.
+Mantenha todos os campos do esquema. Devolva somente o JSON completo, sem cercas de código.</code></pre>
+<h3 id="prompt-de-ampliação-rodada-3">Prompt de ampliação (rodada 3)</h3>
+<pre class="text"><code>Anexo um JSON já conferido sobre [TEMA] ([RECORTE]), no esquema do PROMPT-MESTRE. Com pesquisa na web, procure o que falta:
+- idiomas com poucos ou nenhum item (campo lang);
+- tipos ausentes: teses, dissertações, edições críticas, artigos dos últimos cinco anos;
+- obras citadas com frequência pelos itens já listados.
+Não repita nenhuma referência do arquivo. Não invente dados; registre incertezas em note.
+Devolva somente um JSON com os itens novos, no mesmo esquema, copiando o bloco meta do original.</code></pre>
+<h3 id="fusão-no-computador">Fusão no computador</h3>
+<p>Na pasta do kit:</p>
+<div class="sourceCode" id="cb43"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="co"># macOS e Linux</span></span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> fundir_json.py dados_r2.json novos_r3.json <span class="at">-o</span> dados.json <span class="at">--sem-nao-confirmados</span></span></code></pre></div>
+<div class="sourceCode" id="cb44"><pre class="sourceCode powershell"><code class="sourceCode powershell"><span id="cb44-1"><a href="#cb44-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Windows</span></span>
+<span id="cb44-2"><a href="#cb44-2" aria-hidden="true" tabindex="-1"></a>py <span class="op">-</span><span class="dv">3</span> fundir_json<span class="op">.</span><span class="fu">py</span> dados_r2<span class="op">.</span><span class="fu">json</span> novos_r3<span class="op">.</span><span class="fu">json</span> <span class="op">-</span>o dados<span class="op">.</span><span class="fu">json</span> <span class="op">--</span>sem-nao-confirmados</span></code></pre></div>
+<p>O script mantém o bloco <code>meta</code> do primeiro arquivo, acrescenta as referências dos demais e descarta as que tenham o mesmo texto em <code>md</code> (ignorando itálicos, espaços extras e maiúsculas). Com <code>--sem-nao-confirmados</code>, deixa de fora os itens marcados <code>NÃO CONFIRMADO</code>; sem essa opção, apenas os conta. Ele não sobrescreve os arquivos de entrada.</p>
+<p>A mesma obra com grafia diferente continua duplicada: revise na aba Resultados totais, onde a ordenação por autor e ano põe as duplicatas lado a lado. Também dá para pedir a fusão a uma IA, com a instrução de distinguir original, tradução e reedição.</p>
+<h3 id="regras-para-as-rodadas">Regras para as rodadas</h3>
+<ul>
+<li>Use IAs diferentes em cada rodada. A mesma IA tende a repetir os próprios erros.</li>
+<li>Concordância entre IAs não prova nada: duas podem copiar o mesmo erro. A palavra final é da fonte.</li>
+<li>Itens marcados <code>NÃO CONFIRMADO</code> ficam fora do <code>dados.json</code> final até você confirmá-los.</li>
+<li>Pare quando uma rodada de ampliação trouxer pouco ou só itens marginais.</li>
+</ul>
+<h2 id="a.7.-referência-do-esquema-json">A.7. Referência do esquema JSON</h2>
+<p>O JSON tem dois blocos: <code>meta</code> (cabeçalho da página) e <code>referencias</code> (uma entrada por obra). Para obter um molde vazio, rode <code>python3 gerar_bibliografia.py --esquema -o dados.json</code> (Windows: <code>py -3 ...</code>). O script não substitui um arquivo que já exista, a menos que você acrescente <code>--substituir</code>.</p>
+<p><strong>Windows:</strong> evite <code>--esquema &gt; dados.json</code> no PowerShell 5, porque o redirecionamento com <code>&gt;</code> grava o arquivo em UTF-16 e o JSON deixa de ser lido. Use sempre <code>-o</code>.</p>
+<h3 id="campos-de-cada-referência">Campos de cada referência</h3>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Campo</th>
+<th>O que vai</th>
+<th>Valores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sk</code></td>
+<td>Chave de ordenação, normalmente o sobrenome</td>
+<td>Texto</td>
+</tr>
+<tr>
+<td><code>y</code></td>
+<td>Ano; desempata obras do mesmo autor</td>
+<td>Número</td>
+</tr>
+<tr>
+<td><code>lang</code></td>
+<td>Língua do texto erudito; define a aba</td>
+<td><code>pt</code>, <code>en</code>, <code>es</code>, <code>de</code>, <code>it</code>, <code>fr</code>, <code>he</code>, <code>other</code></td>
+</tr>
+<tr>
+<td><code>cat</code></td>
+<td>Tipo de publicação</td>
+<td>Livro, Artigo, Capítulo, Tese, Dissertação etc.</td>
+</tr>
+<tr>
+<td><code>acc</code></td>
+<td>Condição de acesso, só com evidência</td>
+<td><code>aberto</code>, <code>parcial</code>, <code>fechado</code>, <code>impresso</code></td>
+</tr>
+<tr>
+<td><code>md</code></td>
+<td>Referência ABNT completa; <code>*asteriscos*</code> marcam itálico</td>
+<td>Texto</td>
+</tr>
+<tr>
+<td><code>note</code></td>
+<td>Observação; não entra na lista simples</td>
+<td>Texto ou vazio</td>
+</tr>
+<tr>
+<td><code>vlang</code></td>
+<td>Idioma ou versão específica, se houver</td>
+<td>Texto ou <code>null</code></td>
+</tr>
+<tr>
+<td><code>he</code></td>
+<td><code>true</code> só se <code>md</code> tiver marcação HTML para texto da direita para a esquerda (o HTML de <code>md</code> é então mantido)</td>
+<td><code>true</code> ou <code>false</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="campos-de-meta">Campos de <code>meta</code></h3>
+<p><code>tema</code>, <code>data</code> (vazio usa a data do dia), <code>eyebrow</code>, <code>h1_pre</code>, <code>h1_em</code>, <code>escopo_html</code>, <code>criterios_html</code>, <code>rodape_html</code>, <code>lang_notes</code>, <code>notas</code> e <code>notas_md</code>. Os três últimos são opcionais: <code>lang_notes</code> troca a frase explicativa de uma aba, <code>notas</code> põe uma caixa de aviso numa aba (chave = código do idioma ou <code>all</code>) e <code>notas_md</code> acrescenta o mesmo aviso na exportação Markdown. Campos de crédito (<code>autor</code>, <code>instituicao</code>) são opcionais e só aparecem se você os incluir.</p>
+<h3 id="como-a-página-organiza">Como a página organiza</h3>
+<ul>
+<li>Abas: Resultados totais, Português, Inglês, Espanhol, Alemão, Italiano, Francês, Hebraico, Outras línguas.</li>
+<li>Ordem: alfabética por <code>sk</code>, depois por <code>y</code>; no mesmo autor e ano, pela categoria (Edição crítica, Comentário, Livro/Monografia, Manual, Coletânea, Capítulo, Tradução, Artigo, Tese, Dissertação e, por fim, as demais).</li>
+<li>Exportação completa: numeração, categoria, acesso, versão e nota.</li>
+<li>Lista simples: só o texto de <code>md</code>, sem itálico, uma referência por parágrafo, com o DOI ou a URL que estiverem nele.</li>
+</ul>
+<h2 id="a.8.-problemas-comuns-e-limites">A.8. Problemas comuns e limites</h2>
+<div class="tabela"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Sintoma</th>
+<th>Causa provável</th>
+<th>Solução</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>JSONDecodeError</code> ao rodar o script</td>
+<td>Texto ou erro de sintaxe dentro do JSON</td>
+<td>Apague tudo fora das chaves <code>{ }</code> e confira vírgulas e aspas. Cercas <code>```json</code> isoladas são ignoradas pelo script, com aviso</td>
+</tr>
+<tr>
+<td><code>py</code> ou <code>python3</code> não é reconhecido</td>
+<td>Python não instalado ou fora do PATH</td>
+<td>Instale o Python (A.3) e abra um terminal novo. No Windows, use <code>py -3</code></td>
+</tr>
+<tr>
+<td><code>arquivo &#39;dados.json&#39; não encontrado</code></td>
+<td>O comando foi rodado fora da pasta do kit</td>
+<td>Entre na pasta com <code>cd</code> ou informe o caminho completo do JSON</td>
+</tr>
+<tr>
+<td>Acentos ou hebraico quebrados</td>
+<td>Arquivo salvo fora de UTF-8</td>
+<td>Salve o <code>dados.json</code> em UTF-8</td>
+</tr>
+<tr>
+<td>Aba de um idioma vazia</td>
+<td>Nenhum item com aquele <code>lang</code></td>
+<td>Confira o <code>lang</code>; se faltar material, registre a lacuna em <code>notas</code></td>
+</tr>
+<tr>
+<td>Referências que parecem boas demais</td>
+<td>A IA não navegou</td>
+<td>Exija pesquisa ativada; não aceite lista “verificada” sem fontes</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="limites-do-kit">Limites do kit</h3>
+<ul>
+<li>O script não pesquisa, não valida e não baixa publicações.</li>
+<li>“Acesso fechado” descreve a condição editorial; não quer dizer que a obra esteja indisponível para você.</li>
+<li>Acesso aberto informado pela IA deve ser conferido na fonte original.</li>
+<li>A fusão só reconhece repetições com o mesmo texto de referência; variações de grafia exigem revisão manual.</li>
+</ul>
+<h2 id="a.9.-checklist-por-nova-pesquisa">A.9. Checklist por nova pesquisa</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Pesquisa na web ligada na IA</label></li>
+<li><label><input type="checkbox"></input><code>[TEMA]</code> e <code>[RECORTE]</code> preenchidos, com os critérios que valem para esta pesquisa</label></li>
+<li><label><input type="checkbox"></input>JSON da rodada 1 salvo como <code>dados_r1.json</code></label></li>
+<li><label><input type="checkbox"></input>Rodada de verificação feita em outra IA (<code>dados_r2.json</code>)</label></li>
+<li><label><input type="checkbox"></input>Rodada de ampliação feita, e os itens novos conferidos</label></li>
+<li><label><input type="checkbox"></input>Fusão em <code>dados.json</code>, sem itens <code>NÃO CONFIRMADO</code></label></li>
+<li><label><input type="checkbox"></input>Script rodado com <code>--exportar-textos</code>, sem avisos pendentes</label></li>
+<li><label><input type="checkbox"></input>HTML aberto; abas e contagens conferidas; duplicatas revisadas</label></li>
+<li><label><input type="checkbox"></input>Amostra de referências conferida na fonte antes de citar</label></li>
+<li><label><input type="checkbox"></input>Exportações por idioma baixadas pelos botões das abas, se necessário</label></li>
+</ul>
+<p><strong>Relação com a planilha:</strong> após gerar e conferir as referências, copie os registros da lista simples, um a um, para a aba <em>Controle bibliográfico</em>, conforme a Seção 2 do manual. Não existe integração automática entre o JSON do kit e a planilha.</p>
+<h1 id="anexo-b-checklist-de-publicação-e-privacidade">Anexo B — Checklist de publicação e privacidade</h1>
+<p>Use esta lista antes de compartilhar a sua pesquisa ou uma versão adaptada deste pacote.</p>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Referências conferidas e sem dados de contas pessoais.</label></li>
+<li><label><input type="checkbox"></input>Planilhas exemplificativas preenchidas somente com dados fictícios.</label></li>
+<li><label><input type="checkbox"></input>Capturas de tela de sessões autenticadas excluídas ou devidamente anonimizadas.</label></li>
+<li><label><input type="checkbox"></input>Campos de API, senhas, tokens, cookies, arquivos de sessão e números de telefone removidos (inclusive <code>config.json</code> e <code>*.session</code> do Telegram File Downloader).</label></li>
+<li><label><input type="checkbox"></input>Links de acesso privado, caminhos locais (como <code>C:\Users\NOME</code> ou <code>/Users/NOME</code>) e nomes de usuários excluídos.</label></li>
+<li><label><input type="checkbox"></input>Documentos compartilhados apenas nos limites de suas licenças e permissões.</label></li>
+<li><label><input type="checkbox"></input>Cópias de segurança testadas e inventário atualizado.</label></li>
+<li><label><input type="checkbox"></input>Metadados dos arquivos finais revisados: autor e empresa em PDF, DOCX e XLSX (Windows: botão direito → <strong>Propriedades → Detalhes → Remover propriedades e informações pessoais</strong>; Microsoft Office: <strong>Arquivo → Informações → Verificar problemas → Inspecionar documento</strong>; macOS e Linux: inspecione no aplicativo que gerou o arquivo).</label></li>
+</ul>
+<p><strong>Nota editorial.</strong> Os identificadores públicos de grupos presentes em exemplos de pesquisa não comprovam que os grupos estejam ativos nem que os materiais oferecidos neles possam ser redistribuídos. A referência técnica ao Telegram File Downloader aponta para o repositório público <code>dougyfannie/telegram-file-downloader</code>, na versão documentada (v1.3.0). Este pacote passa por uma verificação automática de privacidade e coerência a cada nova geração; o resultado está em <code>auditoria_privacidade_v3.json</code>.</p>
+</body>
+</html>

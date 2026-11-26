@@ -1,0 +1,36 @@
+/* Estilo do manual e do guia (HTML e PDF). Baseado na edição pública v3. */
+@page { size: A4; margin: 20mm 18mm 19mm 18mm;
+  @bottom-left { content: "MANUAL DE PESQUISA BIBLIOGRÁFICA"; color: #66717d; font-size: 7.5pt; font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif; }
+  @bottom-right { content: counter(page); color: #66717d; font-size: 8.5pt; font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif; } }
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+html { color-scheme: light; }
+body { font-family: "Helvetica Neue", Arial, "Segoe UI", "DejaVu Sans", sans-serif; color: #172336; background: #fff;
+  font-size: 10.5pt; line-height: 1.5; max-width: 52rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+header#title-block-header { padding-top: 10mm; }
+h1.title { font-size: 26pt; color: #123f58; line-height: 1.13; border: 0; margin-bottom: 4pt; }
+p.subtitle { font-size: 12pt; font-weight: bold; color: #14536e; margin-top: 0; }
+h1 { font-size: 17pt; color: #11617c; margin: 18pt 0 12pt; padding-bottom: 8pt; border-bottom: 1px solid #bed9df; line-height: 1.25; }
+h2 { font-size: 12.5pt; color: #14536e; margin: 16pt 0 6pt; }
+h3 { font-size: 11pt; color: #14536e; margin: 12pt 0 5pt; }
+h4 { font-size: 10.5pt; color: #14536e; margin: 10pt 0 4pt; }
+h1, h2, h3, h4 { break-after: avoid; }
+p { margin: 0 0 8pt; } ul, ol { margin: 5pt 0 10pt; padding-left: 18pt; } li { margin-bottom: 3pt; }
+table { width: 100%; border-collapse: collapse; margin: 9pt 0 13pt; font-size: 9pt; }
+.tabela { overflow-x: auto; }
+th, td { border: 1px solid #d6e1e8; padding: 5pt 6pt; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #eef5f8; color: #12445d; } tr { break-inside: avoid; }
+a { color: #11577b; overflow-wrap: anywhere; text-decoration: none; }
+code { font-family: Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 0.86em; background: #f1f4f7; padding: 1pt 3pt; overflow-wrap: anywhere; }
+pre { background: #f1f4f7; border-left: 3pt solid #5492a6; padding: 8pt; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 8.6pt; break-inside: avoid; }
+pre code { background: none; padding: 0; font-size: 1em; }
+blockquote { border-left: 2.5pt solid #8baaba; color: #435b6e; padding: 3pt 10pt; margin: 8pt 0 9pt; }
+strong { color: #173b52; }
+nav#TOC { break-before: page; break-after: page; }
+nav#TOC > ul { list-style: none; padding-left: 0; line-height: 1.8; }
+nav#TOC a { color: #22485b; }
+ul.task-list { list-style: none; padding-left: 4pt; }
+@media print {
+  body { max-width: none; padding: 0; font-size: 9.4pt; }
+  h1:not(.title) { break-before: page; }
+  pre { font-size: 7.8pt; } table { font-size: 7.9pt; }
+}
