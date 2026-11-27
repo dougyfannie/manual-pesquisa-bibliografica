@@ -10,6 +10,12 @@ Baixe o pacote pronto, com todos os arquivos, na página da versão mais recente
 
 ou abra os arquivos diretamente na pasta [`pacote/`](pacote/):
 
+### Qual opção de download escolher?
+
+- **Releases ou pasta [`dist/`](dist/):** entrega o **pacote pronto** (`manual_pesquisa_bibliografica_publico_v3.zip`), contendo apenas os arquivos finais para leitura e uso (manual em PDF/HTML/Markdown, guia do Telegram, Kit Bibliográfico em ZIP, planilha e roteiro inicial). O arquivo em `dist/` é exatamente o mesmo ZIP publicado na página de **Releases** — esta é a opção recomendada para quem vai apenas usar o material.
+- **Pasta [`pacote/`](pacote/):** contém os **mesmos arquivos do pacote já descompactados** no repositório. Útil para visualizar o conteúdo direto no navegador ou baixar apenas um arquivo específico (por exemplo, só o PDF ou só a planilha) sem baixar o ZIP inteiro.
+- **Botão `Code` → `Download ZIP`:** baixa uma cópia completa de **todo o repositório** no estado atual do branch `main` — além de `pacote/` e `dist/`, inclui os arquivos-fonte (`fonte/`, `kit_bibliografia_generico_v2/`) e os scripts de montagem (`tools/`). Só é necessário para quem quer inspecionar as fontes, adaptar o material ou reconstruir o pacote localmente.
+
 | Arquivo | Para que serve |
 | --- | --- |
 | [`COMO_COMECAR.md`](pacote/COMO_COMECAR.md) | Roteiro da primeira utilização — comece por aqui. |
